@@ -33,7 +33,7 @@ const REGION_CONFIGS = {
     multiplier: 1.25,
     h1: "Online Quran Classes in the USA for Kids & Adults",
     seoTitle: "Online Quran Classes in USA | 1-on-1 Quran Tutors for Kids & Adults",
-    seoDesc: "Learn Quran online in the USA with one-to-one lessons for children and adults. Discuss class times aligned with US time zones and ask about the three free lessons before enrolling.",
+    seoDesc: "Explore one-to-one online Quran lessons for children and adults in the USA. Contact Almaas Academy to confirm available class times, current fees and introductory lesson arrangements.",
     keywords: ["online quran academy usa", "learn quran online usa", "hifz classes online usa", "online quran classes for kids in usa with tajweed", "best online quran tutor new york", "affordable quran classes monthly fee usd", "Online Quran Academy USA", "Online Quran Teacher New York", "Quran Academy for Kids in Texas", "Arabic Teacher for Kids in USA", "Online Quran Center Chicago", "Quran Classes Houston"],
     langCode: "en-us",
     slug: "usa"
@@ -47,7 +47,7 @@ const REGION_CONFIGS = {
     multiplier: 1,
     h1: "Online Quran Classes in the UK for Kids & Adults",
     seoTitle: "Online Quran Classes UK | One-to-One Quran Tutors",
-    seoDesc: "Learn Quran online in the UK with one-to-one lessons for children and adults. Choose flexible class times around school and work, with schedules aligned to UK time.",
+    seoDesc: "Explore one-to-one online Quran lessons for children and adults in the UK. Contact Almaas Academy to confirm available class times, current fees and introductory lesson arrangements.",
     keywords: ["online quran classes uk", "quran teacher london", "quran classes for kids uk", "online quran classes uk fees", "one to one quran lessons manchester", "Best Quran Classes in London", "Learn Quran Online Manchester", "Quran Tutor for Kids in Birmingham"],
     langCode: "en-gb",
     slug: "uk"
@@ -61,7 +61,7 @@ const REGION_CONFIGS = {
     multiplier: 4.6,
     h1: "Online Quran Classes in the UAE for Kids & Adults",
     seoTitle: "Online Quran Classes UAE | One-to-One Quran Tutors",
-    seoDesc: "Learn Quran online in the UAE with one-to-one lessons for children and adults. Choose flexible class times aligned with UAE time and explore Quran reading, Tajweed and Hifz.",
+    seoDesc: "Explore one-to-one online Quran lessons for children and adults in the UAE, including Quran reading, Tajweed and Hifz. Contact the academy to confirm available class times and current fees.",
     keywords: ["online quran classes uae", "quran tutor dubai", "learn quran with tajweed abu dhabi", "personalized quran classes dubai for adults", "online quran teacher sharjah", "quran and islamic studies for kids uae"],
     langCode: "en-ae",
     slug: "uae"
@@ -76,7 +76,7 @@ const REGION_CONFIGS = {
     langCode: "en-ca",
     slug: "quran-classes-canada",
     seoTitle: "Online Quran Classes Canada | One-to-One Quran Tutors",
-    seoDesc: "Learn Quran online in Canada with one-to-one lessons for children and adults. Explore Quran reading, Tajweed and Hifz with flexible class times.",
+    seoDesc: "Explore one-to-one online Quran lessons for children and adults in Canada, including Quran reading, Tajweed and Hifz. Contact the academy to confirm available class times and current fees.",
     keywords: ["quran tutor canada", "online islamic classes toronto", "learn quran online canada", "best quran teacher canada"]
   },
   'Australia': { 
@@ -89,7 +89,7 @@ const REGION_CONFIGS = {
     langCode: "en-au",
     slug: "quran-classes-australia",
     seoTitle: "Online Quran Classes Australia | One-to-One Quran Tutors",
-    seoDesc: "Learn Quran online in Australia with one-to-one lessons for children and adults. Explore Quran reading, Tajweed and Hifz with flexible class times.",
+    seoDesc: "Explore one-to-one online Quran lessons for children and adults in Australia, including Quran reading, Tajweed and Hifz. Contact the academy to confirm available class times and current fees.",
     keywords: ["online quran school australia", "quran learning sydney", "learn quran online australia", "online quran classes melbourne"]
   },
   'Europe': { name: 'Europe', currency: 'EUR', symbol: '€', timezones: 'CET/EET', paymentMethods: 'IBAN/Stripe', multiplier: 1.15, langCode: "en-eu", seoTitle: "Online Quran Academy Europe | English Speaking Quran Tutor Online", seoDesc: "Leading Online Quran Academy for students in Europe. Learn with English speaking tutors at your own pace. Start your Quran journey today!", keywords: ["online quran academy europe", "english speaking quran tutor online", "learn quran online europe"] }
@@ -132,7 +132,7 @@ const COURSES = [
 ];
 
 const FAQS = [
-  { q: "What are the best online Quran classes for kids in the USA?", a: "The best classes are those that combine expert Tajweed instruction with engaging, child-friendly methods. At Almaas Academy, our USA-focused program offers 1-on-1 sessions scheduled for EST/PST, ensuring your child learns at their own pace without the pressure of a group setting." },
+  { q: "What are the best online Quran classes for kids in the USA?", a: "When comparing online Quran classes, ask about the assigned teacher’s Tajweed training, lesson format, available class times and how progress is discussed with parents. Contact Almaas Academy to confirm which arrangements are currently available for your time zone." },
   { q: "Is learning Quran online effective for adults in Dubai?", a: "Absolutely. Our online platform provides high-quality video and audio, making it feel like the teacher is right next to you. For busy professionals in UAE, we offer flexible timings that work around work schedules and GST time zones." },
   { q: "What is the best way to choose an online Quran academy?", a: "Look for clear course information, teacher credentials you can verify, transparent fees, and class arrangements that suit your needs. Ask the academy about the assigned teacher and teaching approach before enrolling." },
   { q: "Who can enroll in our online Quran lessons?", a: "The academy lists Quran learning options for children aged 4 and above and for adults. Contact the academy to discuss the learner’s age, current level and suitable course." },
@@ -2321,11 +2321,10 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
   const currentRegion = REGION_CONFIGS[selectedRegion] || REGION_CONFIGS['USA'];
   const regionalReviews = reviews.filter(review => review.location && review.location.toLowerCase() === currentRegion.name.toLowerCase());
 
-  const tierRates = TIER_PRICES_GBP[1];
   const pricingPlans = [
-    { id: "2-days", name: "2 Days/Week", price: getRegionalPrice(tierRates["2 Days/Week"], selectedRegion, exchangeRates, REGION_CONFIGS), tag: "Weekday Lite", features: ["2 classes/week", "30 min each", "One-on-One"] },
-    { id: "3-days", name: "3 Days/Week", price: getRegionalPrice(tierRates["3 Days/Week"], selectedRegion, exchangeRates, REGION_CONFIGS), tag: "Weekday Standard", popular: true, features: ["3 classes/week", "30 min each", "Regular Feedback"] },
-    { id: "4-days", name: "4 Days/Week", price: getRegionalPrice(tierRates["4 Days/Week"], selectedRegion, exchangeRates, REGION_CONFIGS), tag: "Weekday Intensive", features: ["4 classes/week", "30 min each", "Flexible Timing"] }
+    { id: "2-days", name: "2 Days/Week", price: "Contact for fees", tag: "Weekday Lite", features: ["Ask about 2 lessons per week", "One-to-one lesson format"] },
+    { id: "3-days", name: "3 Days/Week", price: "Contact for fees", tag: "Weekday Standard", popular: true, features: ["Ask about 3 lessons per week", "One-to-one lesson format"] },
+    { id: "4-days", name: "4 Days/Week", price: "Contact for fees", tag: "Weekday Intensive", features: ["Ask about 4 lessons per week", "One-to-one lesson format"] }
   ];
 
   const regionalSchema = {
@@ -2369,10 +2368,10 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
                 {currentRegion.h1 || `Online Quran Classes in ${currentRegion.name}`}
               </h1>
               <p className="text-xl mb-8 opacity-80 leading-relaxed max-w-2xl">
-                Classes are scheduled according to your local <strong>{currentRegion.timezones}</strong> time zone. One-on-one sessions with affordable pricing in {currentRegion.currency}.
+                Explore one-to-one online Quran lessons for students in {currentRegion.name}. Share your time zone and preferred schedule so the academy can confirm whether suitable class times are available.
               </p>
               <div className="flex flex-wrap gap-4 mb-10">
-                <div className="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-xl backdrop-blur-sm border border-white/10"><Globe className="w-5 h-5 text-gold" /> <span>Local Time: {currentRegion.timezones}</span></div>
+                <div className="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-xl backdrop-blur-sm border border-white/10"><Globe className="w-5 h-5 text-gold" /> <span>Share your time zone when enquiring</span></div>
                 <div className="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-xl backdrop-blur-sm border border-white/10"><CreditCard className="w-5 h-5 text-gold" /> <span>Ask about available payment options</span></div>
               </div>
               <div className="flex flex-col sm:flex-row gap-4">
@@ -2436,7 +2435,7 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-5xl font-black text-navy mb-4">Online Quran Class Plans for {currentRegion.name}</h2>
-            <p className="text-darkgray text-lg">Review the available one-to-one lesson schedules and monthly plan options.</p>
+            <p className="text-darkgray text-lg">Lesson frequency options are shown for enquiry purposes. Confirm current fees, currency, class duration and availability directly with the academy before payment.</p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {pricingPlans.slice(0, 3).map((plan, idx) => (
@@ -2446,7 +2445,7 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
                 <div className="text-4xl font-black text-navy mb-6">{plan.price}<span className="text-sm opacity-60">/mo</span></div>
                 <ul className="space-y-3 mb-8 flex-1">
                   {plan.features.map((f, i) => <li key={i} className="flex items-center gap-2 text-darkgray text-sm"><CheckCircle className="w-4 h-4 text-gold" /> {f}</li>)}
-                  <li className="flex items-center gap-2 text-darkgray text-sm font-bold"><Clock className="w-4 h-4 text-navy" /> {currentRegion.timezones} Adjusted</li>
+                  <li className="flex items-center gap-2 text-darkgray text-sm font-bold"><Clock className="w-4 h-4 text-navy" /> Confirm available time slots</li>
                 </ul>
                 <button onClick={() => setShowPopup(true)} className="w-full py-4 rounded-xl font-black bg-navy text-white mt-auto hover:bg-gold hover:text-navy transition-colors">Book Three Free Lessons</button>
               </div>
