@@ -181,7 +181,7 @@ const BLOGS = [
       { type: "h2", text: "Section 9: Common Mistakes to Avoid" },
       { type: "p", text: "Mistake 1: Memorizing too much too fast." },
       { type: "p", text: "Mistake 2: Ignoring the \"Mutashabihat\" (similar-sounding verses across different Surahs)." },
-      { type: "p", text: "Mistake 3: Sinning. Classical scholars state: \"Knowledge is a light, and the light of Allah is not given to a sinner.\"" },
+      { type: "p", text: "Mistake 3: Neglecting good study habits. Avoid presenting an unattributed saying as a verified statement from classical scholars. Focus instead on sincerity, consistency, respectful conduct and regular revision." },
       { type: "h2", text: "Section 10: Conclusion & The Path to 'Ijazah'" },
       { type: "p", text: "Hifz is the beginning, not the end. The final goal is to completely internalize the Quran and reach the elite level of Ijazah, where your unbroken chain of narration connects directly back to the Prophet ﷺ." },
       { type: "p", text: "Are you ready to take the first step? Join our specialized [Hifz Course Registration](/courses/hifz-memorization) today." }
@@ -351,7 +351,7 @@ const BLOGS = [
       { type: "h2", text: "1. The Mindset Shift: Priority Mapping" },
       { type: "p", text: "The first step to balance is understanding that the Quran is not just another \"subject\" to fit into a busy day; it is the foundation of a successful life. When you honor Allah’s words, He makes your other tasks, like complex math or science, easier to manage." },
       { type: "h2", text: "2. Utilize the \"Golden Hours\" (Post-Fajr)" },
-      { type: "p", text: "Scientific research and Islamic tradition both agree that the early morning is the most productive time for the human brain. Dedicate 20 to 30 minutes immediately after Fajr prayer to your Quranic studies. Your mind is fresh, and the retention rate for memorization is at its peak." },
+      { type: "p", text: "Some learners prefer studying after Fajr because the time is quiet and can fit their daily routine. There is no single best study time for everyone, and this article does not claim that research proves a universal peak in memory or retention after Fajr. Choose a realistic time, practise consistently and adjust the schedule around sleep, school and family commitments." },
       { type: "h2", text: "3. The Power of \"Micro-Learning\"" },
       { type: "p", text: "You don’t always need a 60-minute block of time to make progress. Use \"dead time\"—the small gaps in your day. Recite a few verses during your school lunch break or review your Sabaq for 10 minutes before starting your school homework." },
       { type: "h2", text: "4. Audio Immersion During Commute" },
