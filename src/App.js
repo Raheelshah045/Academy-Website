@@ -134,23 +134,23 @@ const COURSES = [
 const FAQS = [
   { q: "What are the best online Quran classes for kids in the USA?", a: "The best classes are those that combine expert Tajweed instruction with engaging, child-friendly methods. At Almaas Academy, our USA-focused program offers 1-on-1 sessions scheduled for EST/PST, ensuring your child learns at their own pace without the pressure of a group setting." },
   { q: "Is learning Quran online effective for adults in Dubai?", a: "Absolutely. Our online platform provides high-quality video and audio, making it feel like the teacher is right next to you. For busy professionals in UAE, we offer flexible timings that work around work schedules and GST time zones." },
-  { q: "What is the best way to choose an online Quran academy?", a: "Look for academies that offer qualified teachers with Ijazah, flexible scheduling in your local time zone, and a transparent pricing structure. Always start with a free trial to ensure the teaching style matches your learning needs." },
+  { q: "What is the best way to choose an online Quran academy?", a: "Look for clear course information, teacher credentials you can verify, transparent fees, and class arrangements that suit your needs. Ask the academy about the assigned teacher and teaching approach before enrolling." },
   { q: "Who can enroll in our online Quran lessons?", a: "Our classes are open to everyone, including toddlers (starting age 4), school-going children, university students, and busy adults. We have specialized modules for both beginners and advanced students." },
   { q: "How do I schedule classes around my UK school or work hours?", a: "Class times can be discussed around your preferred days and local time zone. Contact the academy with your availability to confirm suitable slots." },
   { q: "Are your teachers qualified to teach Tajweed and Tarteel?", a: "Teacher qualifications can vary by instructor and course. Contact the academy before enrolling to confirm the assigned teacher’s Tajweed training and relevant credentials." },
   { q: "Do I need a laptop for my online Quran classes?", a: "You can join using any device—laptop, tablet, or smartphone. However, for the best learning experience, we recommend a tablet or laptop with a stable internet connection and a pair of headphones." },
   { q: "What if I miss a class?", a: "Missed classes can be rescheduled depending on prior notice provided to the teacher or academy." },
-  { q: "What time zones do you cover?", a: "Classes are available worldwide including the USA, UK, Canada, Australia, and Middle East. We adapt to your local time zone." },
-  { q: "Do you offer a free trial class?", a: "Yes, we offer a free trial class so students can experience our teaching method before committing to enrollment." },
+  { q: "What time zones do you cover?", a: "Contact the academy to confirm whether classes can be arranged for your location and preferred time zone." },
+  { q: "Do you offer a free trial class?", a: "The academy currently advertises three free introductory lessons. Contact us to confirm availability and scheduling before enrolling." },
   { q: "What are the monthly fees?", a: "Fees vary depending on classes per week and course type. Please check our pricing section or contact us for a detailed fee structure." },
   { q: "How can I make payment?", a: "Payments can be made via bank transfer, online transfer, or various international payment methods." },
-  { q: "Is online Quran learning safe for kids?", a: "Parents can contact the academy before enrolling to discuss lesson arrangements, teacher details and any supervision preferences." },
+  { q: "Is online Quran learning safe for kids?", a: "Parents should discuss teacher identity, lesson platform, communication arrangements, supervision and privacy expectations with the academy before enrolling." },
   { q: "How do you keep children engaged?", a: "We use interactive teaching, gentle correction, motivation techniques, and structured lesson plans tailored for younger minds." },
-  { q: "Is learning the Quran online permissible in Islam?", a: "Yes. Seeking knowledge is obligatory in Islam. As long as proper Tajweed and teacher supervision are maintained, online learning is highly beneficial." },
-  { q: "Will students learn proper Tajweed?", a: "Absolutely. Tajweed rules are applied and corrected live during every session to ensure accurate and beautiful recitation." },
-  { q: "How long will it take to become fluent in Urdu?", a: "The duration depends on the student’s pace and starting level; typically, it takes between 3 to 12 months to achieve significant fluency." },
+  { q: "Is learning the Quran online permissible in Islam?", a: "Online lessons are a way to deliver instruction remotely. For a personal religious ruling about a particular learning arrangement, consult a qualified scholar." },
+  { q: "Will students learn proper Tajweed?", a: "Tajweed instruction and correction can be discussed with the assigned teacher based on the course and lesson plan." },
+  { q: "How long will it take to become fluent in Urdu?", a: "Progress depends on the learner’s starting level, practice, attendance and learning goals. We do not promise a fixed fluency timeline." },
   { q: "Are the Urdu classes suitable for children?", a: "Yes, our Urdu Language Course is specifically designed for both children and adults, with personalized lessons for every age group." },
-  { q: "What resources are provided for the Urdu course?", a: "We provide interactive exercises, reading and writing worksheets, vocabulary guides, and continuous teacher support for practical conversation." }
+  { q: "What resources are provided for the Urdu course?", a: "Ask the academy which learning materials and practice resources are included with the selected Urdu course." }
 ];
 
 const COURSES_DETAILED = [
@@ -201,7 +201,7 @@ const COURSES_DETAILED = [
   {
     title: "Quran Memorization (Hifz)",
     slug: "hifz-memorization",
-    shortDesc: "A structured course that helps students memorize the Holy Quran with accuracy, daily revision plans, and expert guidance to retain and recite confidently.",
+    shortDesc: "A structured course that helps students memorize the Holy Quran with accuracy, daily revision plans, and teacher guidance to retain and recite confidently.",
     fullDesc: "This structured course is designed to help students memorize the Holy Quran accurately and effectively. A disciplined system of daily lessons, revision plans, and continuous supervision ensures strong memorization and retention. Suitable for children and adults aspiring to become Hafiz or Hafiza.\n\n**Learning Guides:** Discover our proven [Memorizing Quran: Complete Step-by-Step Guide](/blog/3) or learn [How to Balance Secular Education and Quranic Studies](/blog/8) to fast-track your Hifz journey.",
     image: "/images/online-quran-memorization-hifz-classes.webp",
     altText: "Online Hifz Program – Online Quran Memorization for Kids at Home",
@@ -440,8 +440,8 @@ const COURSES_DETAILED = [
     ],
     duration: "Flexible (3–12 Months)",
     level: "Beginner to Advanced",
-    summary: "A complete journey from the first letter to advanced fluency. Master the beauty of Urdu with expert native teachers.",
-    cta: "Enroll Now and join the thousands of students mastering the language of poetry and grace",
+    summary: "Learn Urdu through lessons covering speaking, reading and writing. Ask about the course level and teaching approach before enrolling.",
+    cta: "Enquire about Urdu lessons and course arrangements",
     whoFor: "This course is specifically curated for English-speaking students, including children who want to connect with their cultural roots and adults who require Urdu for personal interest, travel, or career advancement. It is perfect for those who have zero prior experience with the Arabic/Urdu script, as we start from the very foundation. It is also highly beneficial for students of Islamic history and South Asian literature who wish to access original texts.",
     curriculumDepth: "The curriculum is divided into three major phases: Foundations (Alphabet, basic sounds, and simple words), Intermediate (Grammar, sentence formation, and daily dialogs), and Advanced (Complex literature, poetry analysis, and formal presentation). Each phase is supported by digital worksheets, audio-visual aids, and real-time feedback. We emphasize practical application, so students start speaking simple sentences from the very first week.",
     benefitsExt: "Beyond linguistic proficiency, this course enhances cognitive flexibility and memory. For children, it builds a bridge to their family heritage and identity. For professionals, it opens doors to communication in one of the most widely spoken languages in South Asia. Graduates will not only be able to communicate effectively but will also gain a deep appreciation for the rich cultural nuances and beautiful literature that Urdu offers."
@@ -673,7 +673,7 @@ const EnrollPopup = ({ showPopup, setShowPopup, handleSubmit, formStatus, COURSE
         </button>
         <div className="text-center mb-8">
           <h2 className="text-3xl font-black text-white mb-2">Start Your Journey</h2>
-          <p className="text-white/60">Fill the form for 3 FREE trial classes</p>
+          <p className="text-white/60">Fill the form for 3 free lessons</p>
         </div>
         <form onSubmit={handleSubmit} className="space-y-4">
           <input type="text" name="_honeypot" style={{ display: 'none' }} />
@@ -1401,7 +1401,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
                     : 'bg-navy text-white hover:bg-gold hover:text-navy hover:scale-105'
                   }`}
                 >
-                  Start 3 Free Trials
+                  Start 3 Free Lessons
                 </button>
                 
                 <p className={`mt-6 text-center text-[10px] font-black uppercase tracking-widest opacity-40`}>No Registration Fee Required</p>
@@ -1538,7 +1538,7 @@ const COURSE_SEO = {
   },
   'quran-translation': {
     title: 'Online Quran Translation Course | Word-by-Word Meaning – Almaas Academy',
-    description: 'Learn the meaning of the Quran with our word-by-word translation course. Understand every verse with clarity under expert guidance. Online classes for kids and adults worldwide.',
+    description: 'Learn the meaning of the Quran with our word-by-word translation course. Understand every verse with clarity under teacher guidance. Online classes for kids and adults worldwide.',
     faqs: [
       { q: 'What language is the translation taught in?', a: 'Translation is primarily taught in English and Urdu, catering to our global student base.' },
       { q: 'Will I be able to understand Salah after this course?', a: 'Yes. A core goal of this course is that you understand the Surahs and duas recited in daily prayers, greatly improving your Khushu (focus) in Salah.' },
@@ -1628,7 +1628,7 @@ const COURSE_SEO = {
   },
   'urdu-language': {
     title: 'Online Urdu Language Course | Beginner to Advanced – Almaas Academy',
-    description: 'Learn Urdu online with our comprehensive language course. Master speaking, reading, writing, and grammar under expert guidance. Structured classes for kids and adults worldwide.',
+    description: 'Learn Urdu online with our comprehensive language course. Master speaking, reading, writing, and grammar under teacher guidance. Structured classes for kids and adults worldwide.',
     faqs: [
       { q: 'Is this course suitable for someone who has no prior knowledge of Urdu?', a: 'Yes, our course is designed to take you from absolute basics (the alphabet and sounds) to advanced levels. No prior knowledge is required for beginners.' },
       { q: 'Will I be able to read and write Urdu after this course?', a: 'Yes. Our curriculum emphasizes all four components of language learning: speaking, reading, writing, and comprehension, ensuring you develop full literacy.' },
@@ -1722,7 +1722,7 @@ const CourseDetailPage = ({ COURSES_DETAILED, navigateTo, setShowPopup }) => {
           <div className="flex flex-wrap gap-3">
             <span className="bg-white/15 backdrop-blur text-white px-4 py-1.5 rounded-full text-sm font-semibold flex items-center gap-2"><Clock className="w-4 h-4" />{course.duration}</span>
             <span className="bg-white/15 backdrop-blur text-white px-4 py-1.5 rounded-full text-sm font-semibold flex items-center gap-2"><Award className="w-4 h-4" />{course.level}</span>
-            <span className="bg-gold text-navy px-4 py-1.5 rounded-full text-sm font-bold flex items-center gap-2"><Star className="w-4 h-4 fill-navy" />3 Free Trial Classes</span>
+            <span className="bg-gold text-navy px-4 py-1.5 rounded-full text-sm font-bold flex items-center gap-2"><Star className="w-4 h-4 fill-navy" />3 Free Lessons</span>
           </div>
         </div>
         <Link className="absolute top-6 left-6 bg-white/20 backdrop-blur text-white px-4 py-2 rounded-xl flex items-center gap-2 hover:bg-white/30 transition font-semibold text-sm" to={'/courses'}>
@@ -1832,7 +1832,7 @@ const CourseDetailPage = ({ COURSES_DETAILED, navigateTo, setShowPopup }) => {
             <p className="text-white/70 mb-8 text-lg">{course.cta}</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => setShowPopup(true)} className="bg-gold text-navy px-12 py-4 rounded-xl font-black text-xl hover:scale-105 transition shadow-2xl">
-                Book 3 Free Trial Classes
+                Book 3 Free Lessons
               </button>
               <a href="https://wa.me/923350277160" target="_blank" rel="noopener noreferrer" className="bg-white/10 border-2 border-white/20 px-12 py-4 rounded-xl font-black text-xl text-white hover:bg-white/20 transition flex items-center justify-center gap-3">
                 <MessageCircle className="w-6 h-6" /> WhatsApp Us
@@ -2329,7 +2329,7 @@ const TermsConditionsPage = () => (
         <section>
           <h2 className="text-2xl font-bold text-navy mb-4 border-b-2 border-gold/20 pb-2">1. Enrollment & Trial Period</h2>
           <ul className="list-disc ml-6 space-y-2">
-            <li><strong>3 Free Demo Classes:</strong> Every new student is entitled to three trial sessions to evaluate our teaching.</li>
+            <li><strong>3 Free Lessons:</strong> Every new student is entitled to three trial sessions to evaluate our teaching.</li>
             <li><strong>Advance Payment:</strong> Following the trial, monthly fees must be paid in advance before the start of the billing cycle.</li>
           </ul>
         </section>
@@ -2345,7 +2345,7 @@ const TermsConditionsPage = () => (
 
         <section>
           <h2 className="text-2xl font-bold text-navy mb-4 border-b-2 border-gold/20 pb-2">3. Refund Policy</h2>
-          <p>We offer a <strong>7-Day Money-Back Guarantee</strong>. If you are not satisfied with your experience during the first week of your paid subscription, we will issue a full refund, no questions asked.</p>
+          <p>We offer a <strong>Refund requests</strong> should be discussed with the academy before payment. Please obtain the applicable eligibility rules, timeframe and conditions in writing before subscribing.</p>
         </section>
 
         <section>
@@ -2664,7 +2664,7 @@ const QuickChat = ({ navigateTo, setShowPopup, isOpen, onToggle }) => {
         {
           category: 'demo',
           patterns: ['demo', 'trial', 'free', 'test', 'how to join', 'how to start', 'register', 'enroll'],
-          response: "Starting is easy! We offer **3 Free Demo Classes** with no commitment. You can click the 'Book Free Demo' button at the top of the chat, fill out our contact form, or message us on WhatsApp to schedule your first session today."
+          response: "Starting is easy! We offer **3 Free Lessons** with no commitment. You can click the 'Book Free Demo' button at the top of the chat, fill out our contact form, or message us on WhatsApp to schedule your first session today."
         },
         {
           category: 'pricing',
