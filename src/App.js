@@ -422,7 +422,7 @@ const COURSES_DETAILED = [
     title: "Urdu Language Course",
     slug: "urdu-language",
     shortDesc: "An Urdu language course for learners interested in developing their speaking, reading or writing skills. Contact the academy to confirm the current syllabus, learner levels and lesson arrangements.",
-    fullDesc: "The Urdu course may cover speaking, reading, writing and comprehension, depending on the current syllabus and learner level. Contact the academy to confirm which skills, materials and assessments are included. \n\nStarting with the unique Urdu script and phonetics, learners progress to building complex sentences, mastering essential grammar rules, and developing a rich vocabulary for daily use. All sessions are 1-on-1, allowing the teacher to adapt the pace and style to the student's individual learning curve. Whether you are a child starting from scratch or an adult looking to polish your formal Urdu skills, our teachers provide guidance tailored to the student's learning needs.\n\n**Learning Guides:** Includes our exclusive [Complete Urdu Language Guide – Master Urdu Fast](/contact) which provides step-by-step instructions for effective retention and daily practice routines.",
+    fullDesc: "The Urdu course may cover speaking, reading, writing and comprehension, depending on the current syllabus and learner level. Contact the academy to confirm which skills, materials and assessments are included. \n\nStarting with the unique Urdu script and phonetics, learners progress to building complex sentences, mastering essential grammar rules, and developing a rich vocabulary for daily use. All sessions are 1-on-1, allowing the teacher to adapt the pace and style to the student's individual learning curve. Whether you are a child starting from scratch or an adult looking to polish your formal Urdu skills, our teachers provide guidance tailored to the student's learning needs.\n\n**Learning Guides:** Ask the academy for the current Urdu syllabus, suggested practice materials and available lesson arrangements.",
     image: "/images/urdu-language-course-online.webp",
     bannerImage: "/images/urdu-language-course-banner.webp",
     altText: "Urdu Language Course for Kids and Adults – Learn to Speak, Read, and Write Urdu Online at Almaas Academy",
@@ -444,7 +444,7 @@ const COURSES_DETAILED = [
     cta: "Enquire about Urdu lessons and course arrangements",
     whoFor: "This course is specifically curated for English-speaking students, including children who want to connect with their cultural roots and adults who require Urdu for personal interest, travel, or career advancement. It is perfect for those who have zero prior experience with the Arabic/Urdu script, as we start from the very foundation. It is also highly beneficial for students of Islamic history and South Asian literature who wish to access original texts.",
     curriculumDepth: "The curriculum is divided into three major phases: Foundations (Alphabet, basic sounds, and simple words), Intermediate (Grammar, sentence formation, and daily dialogs), and Advanced (Complex literature, poetry analysis, and formal presentation). Each phase is supported by digital worksheets, audio-visual aids, and real-time feedback. We emphasize practical application, so students start speaking simple sentences from the very first week.",
-    benefitsExt: "Beyond linguistic proficiency, this course enhances cognitive flexibility and memory. For children, it builds a bridge to their family heritage and identity. For professionals, it opens doors to communication in one of the most widely spoken languages in South Asia. Graduates will not only be able to communicate effectively but will also gain a deep appreciation for the rich cultural nuances and beautiful literature that Urdu offers."
+    benefitsExt: "Learning Urdu can help learners explore communication, literature and language used by family or community. Outcomes depend on prior knowledge, practice and the course content."
   }
 ];
 const LogoImage = ({ className }) => (
@@ -1090,7 +1090,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
         <meta name="description" content="Join Almaas Online Quran Academy for one-to-one online Quran lessons with Tajweed for children and adults. Explore Quran reading, Hifz, Islamic studies and Arabic learning. Contact the academy to confirm available class arrangements." />
         <link rel="canonical" href="https://www.almaasonlinequranacademy.online/" />
         <meta name="robots" content="index, follow" />
-        <meta name="keywords" content="Online Quran Academy, Learn Quran Online, Best Online Quran Classes, Online Quran Tutor, Quran Teaching Online, Quran Classes for Kids, Quran Classes for Adults, One-on-One Quran Lessons, Professional Quran Teacher, Online Quran School, Live Quran Classes, Affordable Quran Classes" />
+        <meta name="keywords" content="Online Quran Academy, Learn Quran Online, Best Online Quran Classes, Online Quran Tutor, Quran Teaching Online, Quran Classes for Kids, Quran Classes for Adults, One-on-One Quran Lessons, Professional Quran Teacher, Online Quran School, Live Quran Classes" />
         <meta property="og:title" content="Online Quran Academy | One-to-One Quran Lessons with Tajweed" />
         <meta property="og:description" content="Join Almaas Online Quran Academy for one-to-one online Quran lessons with Tajweed for children and adults. Explore Quran reading, Hifz, Islamic studies and Arabic learning. Contact the academy to confirm available class arrangements." />
         <meta property="og:image" content="https://www.almaasonlinequranacademy.online/images/almaas-online-quran-academy-logo.webp" />
@@ -2549,7 +2549,7 @@ const RamadanPage = ({ navigateTo, setShowPopup }) => {
         <div className="grid md:grid-cols-2 gap-8 text-left">
           <div className="bg-white p-8 rounded-2xl border border-navy/5 shadow-sm">
             <h3 className="text-2xl font-black text-navy mb-4">Intensive Ramadan Courses</h3>
-            <p className="text-darkgray mb-6">Fast-track your Quran journey with daily sessions designed for spiritual growth during the holy month.</p>
+            <p className="text-darkgray mb-6">Ask about Quran learning options during Ramadan and confirm the current lesson format, schedule and availability.</p>
             <ul className="space-y-4">
               <li className="flex items-center gap-3 text-sm font-medium"><CheckCircle className="w-5 h-5 text-gold flex-shrink-0" /> Daily Recitation Practice</li>
               <li className="flex items-center gap-3 text-sm font-medium"><CheckCircle className="w-5 h-5 text-gold flex-shrink-0" /> Focus on Taraweeh Surahs</li>
