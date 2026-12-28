@@ -1855,13 +1855,13 @@ const CourseDetailPage = ({ COURSES_DETAILED, navigateTo, setShowPopup }) => {
 const PricingPage = ({ pricingPlans, navigateTo, setShowPopup, COURSES, selectedPricingCourse, setSelectedPricingCourse }) => (
   <div className="min-h-screen bg-offwhite pt-24 pb-20 px-4">
     <Helmet>
-      <title>Affordable Quran Class Pricing | Monthly Plans & Fees</title>
-      <meta name="description" content="Check our flexible and affordable pricing plans for online Quran classes. Choose from 2 to 5 days a week schedules." />
+      <title>Quran Class Fees & Enrolment | Almaas Online Quran Academy</title>
+      <meta name="description" content="Ask Almaas Online Quran Academy about current one-to-one Quran lesson fees, available weekly schedules, course options and what is included before enrolling." />
       <link rel="canonical" href="https://www.almaasonlinequranacademy.online/pricing" />
     </Helmet>
     <div className="max-w-7xl mx-auto">
       <h1 className="text-5xl font-black text-navy text-center mb-4">Tuition Fees</h1>
-      <p className="text-darkgray text-lg text-center mb-8">Invest in your spiritual future with our flexible plans</p>
+      <p className="text-darkgray text-lg text-center mb-8">Contact the academy to confirm current fees, available lesson frequency and what is included before enrolling.</p>
 
       {/* Course Selection for Pricing */}
       <div className="max-w-md mx-auto mb-16 px-4">
