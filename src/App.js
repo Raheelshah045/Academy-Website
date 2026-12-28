@@ -1673,27 +1673,8 @@ const CourseDetailPage = ({ COURSES_DETAILED, navigateTo, setShowPopup }) => {
       "sameAs": "https://www.almaasonlinequranacademy.online"
     },
     "educationalLevel": course.level,
-    "timeRequired": course.duration,
     "url": `https://www.almaasonlinequranacademy.online/courses/${slug}`,
     "image": `https://www.almaasonlinequranacademy.online${course.image}`,
-    "educationalCredentialAwarded": "Certificate of Completion",
-    "occupationalCategory": "Religious Education",
-    "offers": {
-      "@type": "Offer",
-      "category": "Education",
-      "price": "25.00",
-      "priceCurrency": "USD",
-      "description": "3 Free Trial Classes Available on Microsoft Teams",
-      "offeredBy": {
-        "@type": "Organization",
-        "name": "Almaas Online Quran Academy"
-      }
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "24"
-    }
   };
 
   return (
@@ -2025,19 +2006,6 @@ const BlogDetailPage = ({ BLOGS, navigateTo, setShowPopup }) => {
   const blog = BLOGS.find(b => b.id === parseInt(id));
   if (!blog) return <Navigate to="/blogs" />;
 
-  const faqSchema = blog.faqs ? {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": blog.faqs.map(f => ({
-      "@type": "Question",
-      "name": f.q,
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": f.a
-      }
-    }))
-  } : null;
-
   return (
     <div className="min-h-screen bg-offwhite">
       <Helmet>
@@ -2047,7 +2015,6 @@ const BlogDetailPage = ({ BLOGS, navigateTo, setShowPopup }) => {
         <meta property="og:title" content={blog.title} />
         <meta property="og:description" content={blog.excerpt} />
         <meta property="og:image" content="https://www.almaasonlinequranacademy.online/images/almaas-online-quran-academy-logo.webp" />
-        {faqSchema && <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>}
       </Helmet>
       <Link className="fixed bottom-6 left-6 z-50 bg-navy text-white p-3.5 rounded-xl shadow-2xl hover:bg-navy/90 hover:scale-110 transition-all flex items-center justify-center group" aria-label="Back to Blogs" to={'/blogs'}>
         <ArrowLeft className="w-6 h-6 group-hover:-translate-x-1 transition-transform" />
@@ -2405,13 +2372,13 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
 
   const regionalSchema = {
     "@context": "https://schema.org",
-    "@type": "EducationOrganization",
+    "@type": "EducationalOrganization",
     "name": `Almaas Online Quran Academy - ${currentRegion.name}`,
     "url": `https://www.almaasonlinequranacademy.online/${currentRegion.slug}/`,
     "description": currentRegion.seoDesc,
-    "address": {
-      "@type": "PostalAddress",
-      "addressCountry": currentRegion.name
+    "areaServed": {
+      "@type": "Country",
+      "name": currentRegion.name
     }
   };
 
@@ -2619,49 +2586,20 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
 };
 
 const RamadanPage = ({ navigateTo, setShowPopup }) => {
-  const [timeLeft, setTimeLeft] = useState({ days: 0, hours: 0, minutes: 0, seconds: 0 });
-
-  useEffect(() => {
-    const targetDate = new Date('March 18, 2026 00:00:00').getTime();
-    const timer = setInterval(() => {
-      const now = new Date().getTime();
-      const distance = targetDate - now;
-      if (distance < 0) {
-        clearInterval(timer);
-        return;
-      }
-      setTimeLeft({
-        days: Math.floor(distance / (1000 * 60 * 60 * 24)),
-        hours: Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)),
-        minutes: Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60)),
-        seconds: Math.floor((distance % (1000 * 60)) / 1000)
-      });
-    }, 1000);
-    return () => clearInterval(timer);
-  }, []);
 
   return (
     <div className="min-h-screen bg-offwhite pt-24 pb-20 px-4">
       <Helmet>
-        <title>Intensive Online Ramadan Quran Classes 2026 – Register Now</title>
-        <meta name="description" content="Join our intensive online Ramadan Quran classes 2026. Special focus on Tajweed, Hifz, and spiritual growth. Online courses for kids and adults. 3-day free trial!" />
+        <title>Online Ramadan Quran Classes for Kids & Adults | Almaas Academy</title>
+        <meta name="description" content="Prepare for Ramadan with online Quran lessons for children and adults. Strengthen Quran reading, recitation and understanding with flexible learning sessions." />
         <link rel="canonical" href="https://www.almaasonlinequranacademy.online/ramadan-quran-classes/" />
       </Helmet>
 
       <div className="max-w-4xl mx-auto text-center">
         <div className="bg-navy text-white rounded-3xl p-8 md:p-16 shadow-2xl relative overflow-hidden mb-12">
           <div className="absolute top-0 right-0 w-64 h-64 bg-gold/10 rounded-full -mr-32 -mt-32 blur-3xl opacity-50" />
-          <h1 className="text-4xl md:text-6xl font-black mb-6">Ramadan Intensive Program 2026</h1>
-          <p className="text-xl text-white/80 mb-12 max-w-2xl mx-auto italic font-medium">Capture the massive spike in search traffic during the Islamic holy months with our specialized intensive courses.</p>
-
-          <div className="grid grid-cols-4 gap-2 md:gap-4 max-w-xl mx-auto mb-12">
-            {Object.entries(timeLeft).map(([label, value]) => (
-              <div key={label} className="bg-white/10 backdrop-blur-sm rounded-2xl p-4 border border-white/20">
-                <div className="text-2xl md:text-4xl font-black text-gold uppercase">{value}</div>
-                <div className="text-[8px] md:text-xs font-bold uppercase tracking-widest text-white/60 mt-1">{label}</div>
-              </div>
-            ))}
-          </div>
+          <h1 className="text-4xl md:text-6xl font-black mb-6">Online Quran Learning for Ramadan</h1>
+          <p className="text-xl text-white/80 mb-12 max-w-2xl mx-auto italic font-medium">Build a consistent Quran learning routine during Ramadan with focused lessons in recitation, memorization and understanding.</p>
 
           <button onClick={() => setShowPopup(true)} className="bg-gold text-navy px-8 py-4 md:px-12 md:py-5 rounded-xl font-black text-xl md:text-2xl hover:scale-105 transition shadow-2xl flex items-center gap-3 mx-auto">
             Book Ramadan Free Trial
@@ -3281,13 +3219,6 @@ const AlmaasQuranAcademy = () => {
         <link rel="icon" href="/favicon.ico?v=2" type="image/x-icon" />
         <link rel="apple-touch-icon" href="/images/almaas-online-quran-academy-logo.webp?v=2" />
 
-        {/* Global Hreflang Tags for SEO */}
-        <link rel="alternate" hrefLang="en-us" href="https://www.almaasonlinequranacademy.online/usa/" />
-        <link rel="alternate" hrefLang="en-gb" href="https://www.almaasonlinequranacademy.online/uk/" />
-        <link rel="alternate" hrefLang="en-ae" href="https://www.almaasonlinequranacademy.online/uae/" />
-        <link rel="alternate" hrefLang="en-ca" href="https://www.almaasonlinequranacademy.online/quran-classes-canada/" />
-        <link rel="alternate" hrefLang="en-au" href="https://www.almaasonlinequranacademy.online/quran-classes-australia/" />
-        <link rel="alternate" hrefLang="x-default" href="https://www.almaasonlinequranacademy.online/" />
       </Helmet>
       <Header scrolled={scrolled} menuOpen={menuOpen} setMenuOpen={setMenuOpen} navigateTo={navigateTo} setShowPopup={setShowPopup} />
 
