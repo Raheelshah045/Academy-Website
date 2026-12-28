@@ -3,11 +3,11 @@ const paragraphs = [
   
   { type: "h2", text: "1. Learning and Teaching the Quran" },
   { type: "quote", text: "“The best of you are those who learn the Quran and teach it.”", source: "Sahih al-Bukhari 5027 — Narrated by Uthman (RA)", url: "https://sunnah.com/bukhari:5027" },
-  { type: "p", text: "Islam places great value on learning and teaching the Quran. In Sahih al-Bukhari 5027, the Prophet ﷺ is reported to have said: “The best among you are those who learn the Quran and teach it.” This encouragement applies to learners and teachers at every stage. A beginner who is learning the Arabic letters and an experienced reader who helps others both take part in Quran learning. The hadith encourages humility, steady study and sharing beneficial knowledge; it should not be used to rank particular individuals or compare their worldly status." },
+  { type: "p", text: "Islam places great value on learning and teaching the Quran. Sahih al-Bukhari 5027 reports the Prophet ﷺ saying that the best among people are those who learn the Quran and teach it. This narration encourages humility, steady study and sharing beneficial knowledge. It is a reminder to focus on learning and service rather than comparing people’s worldly status." },
 
   { type: "h2", text: "2. The Quran and Intercession on the Day of Judgment" },
   { type: "quote", text: "“Read the Quran, for it will come as an intercessor for its reciters on the Day of Resurrection.”", source: "Sahih Muslim 804 — Narrated by Abu Umamah al-Bahili (RA)", url: "https://sunnah.com/muslim:804" },
-  { type: "p", text: "Sahih Muslim 804 reports that the Quran will come as an intercessor for its companions on the Day of Resurrection. This hadith is commonly cited to explain the virtue of regular recitation and companionship with the Quran. The article should not add detailed descriptions of the unseen beyond what the narration itself states. Muslims may take encouragement from the narration while remembering that matters of the Hereafter belong to Allah’s knowledge." },
+  { type: "p", text: "Sahih Muslim 804 reports that the Quran will come as an intercessor for its companions on the Day of Resurrection. This narration highlights the virtue of regular recitation and companionship with the Quran. Muslims may take encouragement from it while remembering that matters of the Hereafter belong to Allah’s knowledge." },
 
   { type: "h2", text: "3. The Quran and the Hereafter" },
   { type: "quote", text: "“It will be said to the companion of the Quran: Recite and rise in status, recite as you used to recite in the world, for your status will be at the last verse that you recite.”", source: "Sunan Abi Dawud 1464 — Narrated by Abdullah ibn Amr (RA)", url: "https://sunnah.com/abudawud:1464" },
@@ -19,25 +19,25 @@ const paragraphs = [
 
   { type: "h2", text: "5. Quran Recitation and Spiritual Comfort" },
   { type: "quran", text: "“Those who have believed and whose hearts find rest in the remembrance of Allah. Unquestionably, by the remembrance of Allah hearts find rest.”", ref: "Surah Ar-Ra’d 13:28" },
-  { type: "p", text: "Allah says that hearts find comfort in the remembrance of Allah (Quran 13:28). For many Muslims, reciting and reflecting on the Quran is an important act of worship and a source of spiritual comfort. Experiences differ from person to person, and this spiritual benefit should not be presented as a medical treatment or a guaranteed way to reduce anxiety, depression, cortisol or heart rate. Anyone experiencing mental or physical health concerns should seek appropriate professional support alongside their personal religious practices." },
+  { type: "p", text: "Allah says that hearts find comfort in the remembrance of Allah (Quran 13:28). For many Muslims, reciting and reflecting on the Quran is an act of worship and may bring spiritual comfort. It is not a substitute for medical care. Anyone experiencing mental or physical health concerns should seek appropriate professional support alongside personal religious practices." },
 
   { type: "h2", text: "6. The Reward of Quran Recitation" },
   { type: "quote", text: "“Whoever recites a letter from the Book of Allah will receive a good deed, and that good deed will be multiplied by ten. I do not say that Alif-Laam-Meem is a single letter, but Alif is a letter, Laam is a letter, and Meem is a letter.”", source: "Jami at-Tirmidhi 2910", url: "https://sunnah.com/tirmidhi:2910" },
-  { type: "p", text: "Jami‘ at-Tirmidhi 2910 reports that reciting a letter from the Book of Allah brings a good deed multiplied tenfold, and explains that Alif, Lam and Mim are separate letters. The narration encourages regular recitation, including for people who are still learning. Avoid turning this report into unsupported numerical calculations about particular phrases or guaranteed personal totals. Its central message is the virtue of reciting the Quran and the generosity described in the hadith." },
+  { type: "p", text: "Jami‘ at-Tirmidhi 2910 reports that reciting a letter from the Book of Allah brings a good deed multiplied tenfold, and explains that Alif, Lam and Mim are separate letters. The hadith encourages regular recitation. Muslims can take encouragement from this narration while leaving the exact reward and acceptance to Allah." },
 
   { type: "h2", text: "7. Seeking Refuge in Allah Through Quranic Recitation" },
-  { type: "p", text: "Muslims recite Quranic passages as part of worship, remembrance and seeking refuge in Allah. The virtues of particular passages are described in hadith, including narrations about Surah Al-Baqarah and Ayat al-Kursi. These teachings should be presented with their references and without promising that recitation guarantees protection from every harm or replaces practical safety, medical care or advice from qualified scholars. For personal questions about ruqyah or religious practice, consult a trusted, qualified scholar." },
+  { type: "p", text: "Muslims may recite Quranic passages as part of worship, remembrance and seeking refuge in Allah. The virtues of particular passages are described in hadith, including narrations about Surah Al-Baqarah and Ayat al-Kursi. Recitation should not be treated as a guarantee against every harm or as a substitute for practical safety, medical care or advice from qualified scholars." },
 
   { type: "h2", text: "8. The Virtue of Quran Study in Gatherings" },
   { type: "quote", text: "“No people gather in a house of Allah, reciting the Book of Allah and studying it together, except that tranquility descends upon them, mercy envelops them, the angels surround them, and Allah mentions them to those who are with Him.”", source: "Sahih Muslim 2699", url: "https://sunnah.com/muslim:2699" },
-  { type: "p", text: "Sahih Muslim 2699 describes a gathering in one of the houses of Allah in which people recite and study the Book of Allah together; tranquility, mercy and the angels are mentioned in the narration. The wording refers to a gathering in a mosque. It should not be extended as a definite promise about every online lesson or private home session unless supported by a reliable scholarly explanation. The narration still offers a powerful encouragement for communal Quran study." },
+  { type: "p", text: "Sahih Muslim 2699 describes a gathering in one of the houses of Allah in which people recite and study the Book of Allah together; tranquility, mercy and the angels are mentioned in the narration. The report specifically refers to a mosque gathering. Online lessons may support Quran learning, but the narration does not directly describe every online session." },
 
   { type: "h2", text: "9. The Quran in Muslim Learning and Community Life" },
   { type: "quote", text: "“Indeed, Allah raises some people by this Book and lowers others by it.”", source: "Sahih Muslim (817), Narrated by 'Umar ibn Al-Khattab (R.A)" },
-  { type: "p", text: "Sahih Muslim 817 reports that Allah raises some people by this Book and lowers others by it. The narration is a reminder of the Quran’s importance in Muslim life. It should not be used to make sweeping claims about particular nations, historical groups or guaranteed social outcomes. Individuals and communities may reflect on how learning and acting upon the Quran can shape values, conduct and shared responsibilities." },
+  { type: "p", text: "Sahih Muslim 817 reports that Allah raises some people by this Book and lowers others by it. The narration reminds Muslims of the importance of the Quran in their lives. Learning and acting upon its teachings can shape personal conduct and community values; its meaning should be considered with the narration’s context and qualified scholarly guidance." },
 
   { type: "h2", text: "10. Sharing Beneficial Quran Knowledge" },
-  { type: "p", text: "Islamic teachings place value on beneficial knowledge and passing it on to others. Learning the Quran can prepare a person to share what they have learned with family or students, provided they teach within their knowledge and qualifications. Do not present teaching as an automatic guarantee of a particular reward or describe it as a loophole; religious matters of reward belong to Allah. For teaching or explaining the Quran, seek appropriate learning and guidance from qualified teachers." }
+  { type: "p", text: "Islamic teachings place value on beneficial knowledge and passing it on to others. Learning the Quran can prepare a person to share what they have learned with family or students, provided they teach within their knowledge and qualifications. The exact reward for an individual’s actions belongs to Allah. Those who wish to teach or explain the Quran should seek appropriate learning and guidance from qualified teachers." }
 ];
 
 const BLOGS = [
@@ -252,7 +252,7 @@ const BLOGS = [
       { type: "h2", text: "2. The Foundation: Why Noorani Qaida is Mandatory" },
       { type: "p", text: "Don't rush to read verses. Master the alphabet and basic pronunciation (Makharij) first. This is the foundation of everything. As an adult, you might be tempted to skip 'childish' books, but Noorani Qaida is a scientific method of phonetic training." },
       { type: "h3", text: "Mastering Makharij (Articulation)" },
-      { type: "p", text: "The biggest challenge for non-Arabs is distinguishing between letters like 'Ain' and 'Alif', or 'Haa' (ح) and 'Ha' (ه). An adult brain can understand the logic behind where these sounds originate, making the learning process faster than for children who rely purely on imitation." },
+      { type: "p", text: "Learners may find that understanding where Arabic sounds are produced helps them practise pronunciation. Adults and children can benefit from different teaching approaches; progress depends on the learner, the teacher’s feedback and regular practice." },
       { type: "h2", text: "3. Time Management for Busy Professionals" },
       { type: "p", text: "Adults are busy with work, family, and social obligations. Instead of one long session once a week, try 20-30 minutes of focused learning 3 times a week." },
       { type: "h3", text: "The 'Micro-Learning' Strategy" },
@@ -321,8 +321,8 @@ const BLOGS = [
       { type: "p", text: "Without formal Tajweed training, the deep throat letters and unique Arabic sounds can be lost, potentially changing the meanings of the verses. Tajweed acts as a phonetic shield, preserving the linguistic integrity of the Divine Word." },
       { type: "h2", text: "2. Enhancing Arabic Phonetics and Linguistic Cognitive Ability" },
       { type: "p", text: "Tajweed practice gives children structured opportunities to recognise and produce Arabic sounds. It can support their Quran recitation skills, but it does not guarantee broader language ability or improved academic performance." },
-      { type: "h3", text: "The Brain-Boost of Tajweed" },
-      { type: "p", text: "Learning Tajweed gives children structured practice in recognising and producing Arabic sounds. This can support their Quran recitation skills, but this article does not claim that Tajweed instruction improves general intelligence, cognitive flexibility or school grades. Those outcomes would require specific, reliable research evidence." },
+      { type: "h3", text: "Tajweed Practice and Quran Recitation" },
+      { type: "p", text: "Tajweed practice gives children structured opportunities to recognise and produce Arabic sounds. This can support Quran recitation, while wider language and academic outcomes depend on many factors and should not be assumed." },
       { type: "h2", text: "3. Building Spiritual Confidence and Identity" },
       { type: "p", text: "When a child knows they are reciting correctly, their confidence in [Salah (Prayer)](/courses/qaida-basics) grows. They take pride in their Islamic identity and feel a deeper spiritual connection to the message of Allah. This confidence is a vital armor against the peer pressure and identity crises often faced by Muslim youth in the West." },
       { type: "h3", text: "The Beauty of Recitation" },
