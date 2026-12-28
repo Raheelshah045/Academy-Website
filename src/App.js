@@ -2225,49 +2225,32 @@ const PrivacyPolicyPage = () => (
   <div className="min-h-screen bg-offwhite py-32 px-4">
     <div className="max-w-4xl mx-auto bg-white rounded-3xl p-8 md:p-12 shadow-xl border border-navy/5">
       <h1 className="text-4xl font-black text-navy mb-2">Privacy Policy</h1>
-      <p className="text-gold font-bold mb-8">Last Updated: February 2026</p>
+      <p className="text-gold font-bold mb-8">Last Updated: December 28, 2026</p>
 
       <div className="space-y-8 text-darkgray leading-relaxed">
         <section>
           <h2 className="text-2xl font-bold text-navy mb-4 border-b-2 border-gold/20 pb-2">1. Information We Collect</h2>
-          <p>We collect only the information necessary to provide you with the best educational experience. This includes:</p>
-          <ul className="list-disc ml-6 mt-3 space-y-2">
-            <li>Parent/Guardian Name and contact details</li>
-            <li>Student Name and Age (for age-appropriate teaching)</li>
-            <li>Email Address and WhatsApp Number for class coordination</li>
-            <li>Timezone information to ensure accurate scheduling</li>
-          </ul>
+          <p>Information may be collected when you choose to submit an enquiry or review through this website. Depending on the form, this may include your name, contact details, course interest and the message or feedback you provide. Please share only information needed to respond to your request and do not submit passwords, payment-card details or other sensitive information through website forms.</p>
         </section>
 
         <section>
           <h2 className="text-2xl font-bold text-navy mb-4 border-b-2 border-gold/20 pb-2">2. Child Safety & Protection</h2>
-          <p>As an academy catering to minors, safety is our top priority. We implement strict protocols:</p>
-          <ul className="list-disc ml-6 mt-3 space-y-2">
-            <li>All teachers undergo thorough background checks and training.</li>
-            <li>We do not share student data with any third-party marketing agencies.</li>
-            <li>We maintain a modest online environment consistent with Islamic values.</li>
-          </ul>
+          <p>Parents and guardians should confirm the assigned teacher’s identity, relevant qualifications, communication arrangements, lesson platform and supervision expectations with the academy before a child begins lessons. This website does not make a claim that every instructor has completed a particular background-check or safeguarding process.</p>
         </section>
 
         <section>
           <h2 className="text-2xl font-bold text-navy mb-4 border-b-2 border-gold/20 pb-2">3. Class Recordings</h2>
-          <p>Sessions may be recorded for quality control, teacher evaluation, and student safety. These recordings are:</p>
-          <ul className="list-disc ml-6 mt-3 space-y-2">
-            <li>Stored securely on encrypted servers.</li>
-            <li>Accessed only by authorized management personnel.</li>
-            <li>Never used for promotional purposes without written parental consent.</li>
-          </ul>
+          <p>This website does not specify whether live lessons are recorded, how any recordings are stored, who may access them or how long they are retained. Ask the academy for its current recording and consent policy before lessons begin, especially when a student is a minor.</p>
         </section>
 
         <section>
           <h2 className="text-2xl font-bold text-navy mb-4 border-b-2 border-gold/20 pb-2">4. Data Security</h2>
-          <p><strong>Payments:</strong> We use industry-standard encrypted processors (PayPal/Stripe). Your full credit card details are never stored on our servers.</p>
-          <p className="mt-4"><strong>Cookies:</strong> We use minimal functional cookies to improve your user experience and remember your preferences.</p>
+          <p>Do not enter payment-card or banking details into website enquiry or review forms. Before making any payment, confirm the payee, accepted payment method, currency, total amount and any applicable fees directly with the academy. This page does not identify or guarantee a particular payment processor or cookie technology.</p>
         </section>
 
         <section>
           <h2 className="text-2xl font-bold text-navy mb-4 border-b-2 border-gold/20 pb-2">5. Your Rights</h2>
-          <p>You have the right to access, update, or request the deletion of your personal data. Contact us at <span className="text-navy font-bold">support@almaasonlinequranacademy.online</span> for any privacy-related requests.</p>
+          <p>For a request to access, correct or delete information you submitted, contact <span className="text-navy font-bold">support@almaasonlinequranacademy.online</span>. Requests may be subject to applicable legal requirements and legitimate record-retention needs.</p>
         </section>
       </div>
     </div>
@@ -2284,30 +2267,30 @@ const TermsConditionsPage = () => (
         <section>
           <h2 className="text-2xl font-bold text-navy mb-4 border-b-2 border-gold/20 pb-2">1. Enrollment & Trial Period</h2>
           <ul className="list-disc ml-6 space-y-2">
-            <li><strong>3 Free Lessons:</strong> Every new student is entitled to three trial sessions to evaluate our teaching.</li>
-            <li><strong>Advance Payment:</strong> Following the trial, monthly fees must be paid in advance before the start of the billing cycle.</li>
+            <li><strong>Introductory lessons:</strong> The website advertises three free introductory lessons. Confirm current availability, eligibility, lesson duration and any conditions with the academy before relying on the offer.</li>
+            <li><strong>Fees:</strong> Confirm the current fee, currency, payment schedule, included lessons and payment recipient in writing before making a payment.</li>
           </ul>
         </section>
 
         <section>
           <h2 className="text-2xl font-bold text-navy mb-4 border-b-2 border-gold/20 pb-2">2. Attendance & Rescheduling</h2>
           <ul className="list-disc ml-6 space-y-3">
-            <li><strong>6-Hour Notice:</strong> Students must provide at least 6 hours' notice for rescheduling. Failure to do so will result in the class being counted as conducted.</li>
-            <li><strong>Teacher Absence:</strong> If a teacher is unavailable, a make-up class or substitute will be provided.</li>
-            <li><strong>Punctuality:</strong> Teachers will wait for 10 minutes. If the student does not join, the session is forfeited.</li>
+            <li><strong>Scheduling:</strong> Agree the class days, times, duration and time zone with the academy before enrolment.</li>
+            <li><strong>Rescheduling and missed lessons:</strong> Ask for the current notice period, missed-class rules and any make-up lesson arrangements in writing before paying.</li>
+            <li><strong>Teacher availability:</strong> Confirm the procedure for teacher absence, substitutions and make-up lessons before enrolment.</li>
           </ul>
         </section>
 
         <section>
           <h2 className="text-2xl font-bold text-navy mb-4 border-b-2 border-gold/20 pb-2">3. Refund Policy</h2>
-          <p>We offer a <strong>Refund requests</strong> should be discussed with the academy before payment. Please obtain the applicable eligibility rules, timeframe and conditions in writing before subscribing.</p>
+          <p>No automatic refund guarantee is stated on this page. Before payment, obtain the refund eligibility rules, request timeframe, exclusions and process in writing from the academy.</p>
         </section>
 
         <section>
           <h2 className="text-2xl font-bold text-navy mb-4 border-b-2 border-gold/20 pb-2">4. Code of Conduct</h2>
           <ul className="list-disc ml-6 space-y-3">
-            <li><strong>Professional Boundaries:</strong> Exchanging personal contact information (WhatsApp, personal email) between teachers and students is strictly prohibited.</li>
-            <li><strong>Respect:</strong> Users must maintain a respectful environment. Any misconduct will result in immediate termination of services.</li>
+            <li><strong>Communication:</strong> Confirm the approved communication channels for students, parents and teachers with the academy.</li>
+            <li><strong>Respect:</strong> Students, parents and teachers are expected to communicate respectfully. Ask the academy to provide its current conduct and complaint-handling process.</li>
           </ul>
         </section>
       </div>
