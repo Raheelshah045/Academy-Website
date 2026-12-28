@@ -17,7 +17,7 @@ const supabase = (SUPABASE_URL && SUPABASE_KEY) ? createClient(SUPABASE_URL, SUP
 const TAGLINES = [
   "Master Quran Recitation with Tajweed",
   "The Best Place to Start Your Quran Journey",
-  "Expert Teachers for Kids and Adults",
+  "One-to-One Quran Lessons for Kids and Adults",
   "Flexible Timings for Your Busy Schedule",
   "Learn with Precision, Love with Passion"
 ];
@@ -33,7 +33,7 @@ const REGION_CONFIGS = {
     multiplier: 1.25,
     h1: "Online Quran Classes in the USA for Kids & Adults",
     seoTitle: "Online Quran Classes in USA | 1-on-1 Quran Tutors for Kids & Adults",
-    seoDesc: "Learn Quran online in the USA with one-to-one lessons for children and adults. Choose flexible class times aligned with US time zones and try three free lessons before enrolling.",
+    seoDesc: "Learn Quran online in the USA with one-to-one lessons for children and adults. Discuss class times aligned with US time zones and ask about the three free lessons before enrolling.",
     keywords: ["online quran academy usa", "learn quran online usa", "hifz classes online usa", "online quran classes for kids in usa with tajweed", "best online quran tutor new york", "affordable quran classes monthly fee usd", "Online Quran Academy USA", "Online Quran Teacher New York", "Quran Academy for Kids in Texas", "Arabic Teacher for Kids in USA", "Online Quran Center Chicago", "Quran Classes Houston"],
     langCode: "en-us",
     slug: "usa"
@@ -422,7 +422,7 @@ const COURSES_DETAILED = [
     title: "Urdu Language Course",
     slug: "urdu-language",
     shortDesc: "A structured, deep-dive language course designed to take students from absolute basics to advanced fluency in Urdu. Perfect for non-native speakers who wish to connect with their heritage, academic goals, or professional needs.",
-    fullDesc: "Our Urdu Language Course is one of the most comprehensive online programs available, focusing on the four core pillars of language mastery: speaking, reading, writing, and comprehension. Using a modern, interactive teaching methodology, we move beyond simple memorization to ensure students truly understand the nuances of the language. \n\nStarting with the unique Urdu script and phonetics, learners progress to building complex sentences, mastering essential grammar rules, and developing a rich vocabulary for daily use. All sessions are 1-on-1, allowing the teacher to adapt the pace and style to the student's individual learning curve. Whether you are a child starting from scratch or an adult looking to polish your formal Urdu skills, our certified native teachers provide the personalized guidance required for success.\n\n**Learning Guides:** Includes our exclusive [Complete Urdu Language Guide – Master Urdu Fast](/contact) which provides step-by-step instructions for effective retention and daily practice routines.",
+    fullDesc: "Our Urdu Language Course is one of the most comprehensive online programs available, focusing on the four core pillars of language mastery: speaking, reading, writing, and comprehension. Using a modern, interactive teaching methodology, we move beyond simple memorization to ensure students truly understand the nuances of the language. \n\nStarting with the unique Urdu script and phonetics, learners progress to building complex sentences, mastering essential grammar rules, and developing a rich vocabulary for daily use. All sessions are 1-on-1, allowing the teacher to adapt the pace and style to the student's individual learning curve. Whether you are a child starting from scratch or an adult looking to polish your formal Urdu skills, our teachers provide guidance tailored to the student's learning needs.\n\n**Learning Guides:** Includes our exclusive [Complete Urdu Language Guide – Master Urdu Fast](/contact) which provides step-by-step instructions for effective retention and daily practice routines.",
     image: "/images/urdu-language-course-online.webp",
     bannerImage: "/images/urdu-language-course-banner.webp",
     altText: "Urdu Language Course for Kids and Adults – Learn to Speak, Read, and Write Urdu Online at Almaas Academy",
@@ -923,27 +923,27 @@ const TrustCredibilitySection = ({ selectedRegion, REGION_CONFIGS }) => {
   const credentials = [
     {
       icon: Award,
-      title: "Ijazah Certified Tutors",
-      desc: "Our teachers hold multiple Ijazahs in Quran recitation and Tajweed from world-renowned scholars, ensuring authentic learning."
+      title: "Teacher Qualifications",
+      desc: "Contact the academy to ask about an assigned teacher's Quranic training, Ijazah status, and teaching experience."
     },
     {
       icon: MessageCircle,
-      title: "Fluent English Speakers",
-      desc: "Our tutors are native-level English speakers, ensuring clear communication and effective instruction for students worldwide."
+      title: "Language Support",
+      desc: "Ask the academy about language options and communication preferences before enrolling."
     }
   ];
 
   return (
     <section className="py-24 px-4 bg-white border-y border-navy/5 overflow-hidden">
       <div className="max-w-7xl mx-auto text-center">
-        <div className="inline-block bg-navy/5 text-navy px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-widest mb-6">Expertise & Qualification</div>
-        <h2 className="text-4xl md:text-5xl font-black text-navy mb-4">Highly Qualified & Vetted Tutors</h2>
-        <p className="text-darkgray text-lg mb-16 max-w-2xl mx-auto">We hand-pick our teachers to ensure the highest standards of E-E-A-T (Experience, Expertise, Authoritativeness, and Trustworthiness) for your family.</p>
+        <div className="inline-block bg-navy/5 text-navy px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-widest mb-6">Teacher Information</div>
+        <h2 className="text-4xl md:text-5xl font-black text-navy mb-4">Learn About Our Teachers</h2>
+        <p className="text-darkgray text-lg mb-16 max-w-2xl mx-auto">Contact the academy to ask about teacher selection, relevant training, teaching experience, and available class arrangements.</p>
 
         {isWesternMarket && (
           <div className="mb-16 inline-flex flex-wrap items-center justify-center gap-4 bg-gold/5 border-2 border-gold/20 p-2 sm:p-1 pr-6 rounded-3xl sm:rounded-full text-navy font-black text-sm md:text-base group hover:border-gold/40 transition-colors">
             <div className="w-10 h-10 bg-gold rounded-full flex items-center justify-center text-navy shadow-lg"><Shield className="w-5 h-5" /></div>
-            <span className="py-2">Tutors specialized in Western Student Pedagogy – 100% English Medium Instruction</span>
+            <span className="py-2">Ask about English-language instruction and learning support for students in your region.</span>
           </div>
         )}
 
@@ -1518,7 +1518,7 @@ const COURSE_SEO = {
   },
   'quran-reading': {
     title: 'Online Quran Reading Course | Fluent & Confident Recitation – Almaas Academy',
-    description: 'Improve your Quran reading with our guided online course. Learn fluent, accurate recitation with correct pronunciation from certified teachers. One-on-one classes for kids and adults.',
+    description: 'Improve your Quran reading with our guided online course. Learn fluent, accurate recitation with correct pronunciation through one-to-one online lessons for kids and adults.',
     faqs: [
       { q: 'What is the prerequisite for the Quran Reading course?', a: 'Students should have completed the Qaida or already be able to recognize Arabic letters and basic vowel signs.' },
       { q: 'How many classes per week are recommended?', a: 'We recommend at least 3 classes per week for steady progress. Weekend-only plans are also available.' },
@@ -1548,7 +1548,7 @@ const COURSE_SEO = {
   },
   'quran-tafseer': {
     title: 'Online Quran Tafseer Course | In-Depth Quranic Commentary – Almaas Academy',
-    description: 'Study Quran Tafseer online with certified scholars. Explore the historical context, wisdom, and guidance of Quranic verses. Advanced course for dedicated learners seeking deep understanding.',
+    description: 'Study Quran Tafseer online and explore the context, themes, wisdom, and guidance of Quranic verses. Advanced course for dedicated learners seeking deep understanding.',
     faqs: [
       { q: 'Which Tafseer sources do you use?', a: 'We primarily use Tafseer ibn Kathir and Tafseer al-Jalalayn, supplemented with modern explanations to relate Quranic wisdom to contemporary life.' },
       { q: 'What level should I be before joining Tafseer?', a: 'Students should be fluent in reading the Quran and ideally have some understanding of basic Arabic vocabulary (Translation level).' },
@@ -1568,7 +1568,7 @@ const COURSE_SEO = {
   },
   'new-muslim-guide': {
     title: 'Online Quran & Islam Course for New Muslims | Almaas Academy',
-    description: 'A welcoming, step-by-step Islamic course for new Muslims. Learn Salah, Quran basics, Islamic beliefs, and daily practices with a patient certified teacher. Free trial available.',
+    description: 'A welcoming, step-by-step Islamic course for new Muslims. Learn Salah, Quran basics, Islamic beliefs, and daily practices through a guided online course. Free trial available.',
     faqs: [
       { q: 'Is this course only for people who recently converted?', a: 'This course is primarily designed for reverts (new Muslims), but anyone seeking to learn the fundamentals of Islam from scratch is welcome.' },
       { q: 'Will I feel judged or rushed in this course?', a: 'Absolutely not. Our teachers are trained to provide a completely safe, non-judgmental, and welcoming environment. We go at your pace.' },
@@ -1588,7 +1588,7 @@ const COURSE_SEO = {
   },
   'tajweed-rules': {
     title: 'Online Tajweed Course | Learn Quran with Proper Pronunciation & Tarteel',
-    description: 'Master Tajweed and Tarteel with certified online teachers. Learn advanced Tajweed rules online, Makharij, and rhythmic recitation. Beautify your Quran today.',
+    description: 'Study Tajweed and Tarteel online, including Tajweed rules, Makharij, and rhythmic recitation. Beautify your Quran today.',
     faqs: [
       { q: 'Is learning Tajweed obligatory (Fard)?', a: 'Scholars agree that applying Tajweed to avoid changing the meaning of words is obligatory (Fard al-Ayn) for every Muslim who recites the Quran.' },
       { q: 'I can already read Quran. Why do I need a Tajweed course?', a: 'Most self-taught reciters have pronunciation habits that need correction. A Tajweed course provides live feedback from a trained teacher to correct these errors systematically.' },
@@ -2387,7 +2387,7 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
     <div className="min-h-screen bg-offwhite">
       <Helmet>
         <title>{currentRegion.seoTitle || `Online Quran Classes in ${currentRegion.name} | Almaas Academy`}</title>
-        <meta name="description" content={currentRegion.seoDesc || `Join Almaas Academy for online Quran classes in ${currentRegion.name}. Flexible timings and expert teachers.`} />
+        <meta name="description" content={currentRegion.seoDesc || `Join Almaas Academy for online Quran classes in ${currentRegion.name}. Flexible timings and teachers.`} />
         <link rel="canonical" href={`https://www.almaasonlinequranacademy.online/${currentRegion.slug}/`} />
 
         {/* Advanced Hreflang Implementation */}
