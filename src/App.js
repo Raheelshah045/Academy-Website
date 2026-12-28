@@ -1098,12 +1098,12 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
   return (
     <div className="min-h-screen">
       <Helmet>
-        <title>Online Quran Academy | Learn Quran Online with Tajweed & Expert Tutors</title>
+        <title>Online Quran Academy | One-to-One Quran Lessons with Tajweed</title>
         <meta name="description" content="Join Almaas Online Quran Academy for one-to-one online Quran lessons with Tajweed for children and adults. Explore Quran reading, Hifz, Islamic studies and Arabic learning, with flexible online sessions." />
         <link rel="canonical" href="https://www.almaasonlinequranacademy.online/" />
         <meta name="robots" content="index, follow" />
         <meta name="keywords" content="Online Quran Academy, Learn Quran Online, Best Online Quran Classes, Online Quran Tutor, Quran Teaching Online, Quran Classes for Kids, Quran Classes for Adults, One-on-One Quran Lessons, Professional Quran Teacher, Online Quran School, Live Quran Classes, Affordable Quran Classes" />
-        <meta property="og:title" content="Online Quran Academy | Learn Quran Online with Tajweed & Expert Tutors" />
+        <meta property="og:title" content="Online Quran Academy | One-to-One Quran Lessons with Tajweed" />
         <meta property="og:description" content="Join Almaas Online Quran Academy for one-to-one online Quran lessons with Tajweed for children and adults. Explore Quran reading, Hifz, Islamic studies and Arabic learning, with flexible online sessions." />
         <meta property="og:image" content="https://www.almaasonlinequranacademy.online/images/almaas-online-quran-academy-logo.webp" />
         <meta property="og:url" content="https://www.almaasonlinequranacademy.online/" />
@@ -2979,13 +2979,13 @@ const AlmaasQuranAcademy = () => {
 
   // SEO & Meta Title Management
   useEffect(() => {
-    let title = "Best Online Quran Academy in USA, UK & Canada | Almaas";
-    let description = "Join Almaas Online Quran Academy for professional online Quran classes with Tajweed. Expert tutors for kids and adults in USA, UK, and Canada. Book a free trial!";
+    let title = "Online Quran Academy | One-to-One Quran Lessons with Tajweed";
+    let description = "Join Almaas Online Quran Academy for one-to-one online Quran lessons with Tajweed for children and adults. Explore Quran reading, Hifz, Islamic studies and Arabic learning, with flexible online sessions.";
 
     const path = location.pathname;
 
     if (path === '/') {
-      title = "Best Online Quran Academy in USA, UK & Canada | Almaas";
+      title = "Online Quran Academy | One-to-One Quran Lessons with Tajweed";
     } else if (path === '/courses') {
       title = "Our Quran Courses | Comprehensive Islamic Education Online";
       description = "Explore our range of online Quran and Islamic courses including Qaida, Hifz, Tajweed, and Arabic language for all ages.";
