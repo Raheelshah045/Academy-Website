@@ -215,7 +215,7 @@ const COURSES_DETAILED = [
     duration: "Depends on learner level and agreed study plan",
     level: "Intermediate to Advanced",
     summary: "A complete and structured Hifz program. Focuses on accuracy, revision, and long-term retention.",
-    cta: "Enroll Now and begin your journey to become a Hafiz/Hafiza",
+    cta: "Enquire about a personalised Quran memorisation study plan",
     whoFor: `Becoming a 'Hafiz-ul-Quran' is one of the highest honors a Muslim can achieve. This course is for dedicated students—children and adults alike—who have a strong desire to preserve the Quran in their hearts. It requires commitment, discipline, and a love for the Word of Allah. Whether you want to memorize a few Surahs or the entire Quran, our teachers provide the specialized guidance needed for this sacred journey.`,
     curriculumDepth: `The Hifz curriculum is divided into three critical components that ensure both speed of memorization and strength of retention:`,
     benefitsExt: `The benefits of Hifz-ul-Quran are manifold, spanning spiritual, cognitive, and social dimensions. In the Hereafter, the Hafiz will be told to 'Recite and rise in status' in Jannah, with their final resting place being at the last verse they recite.`
@@ -436,7 +436,7 @@ const COURSES_DETAILED = [
       "Interactive Speaking & Social Conversation",
       "Advanced Urdu: Poetry, Prose & Literature",
       "Regular Assessments & Progress Tracking",
-      "Professional Completion Certificate"
+      "Ask about any completion record or certificate offered for this course"
     ],
     duration: "Depends on learner level and agreed study plan",
     level: "Beginner to Advanced",
@@ -641,7 +641,7 @@ const Footer = ({ navigateTo }) => (
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-gold opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-gold"></span>
               </div>
-              <span className="text-[11px] font-black uppercase tracking-[0.2em] text-white/40">Flexible Online Scheduling Worldwide</span>
+              <span className="text-[11px] font-black uppercase tracking-[0.2em] text-white/40">Ask About Class Availability in Your Time Zone</span>
             </div>
           </div>
         </div>
@@ -1070,7 +1070,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
     "name": "Almaas Online Quran Academy",
     "url": "https://www.almaasonlinequranacademy.online/",
     "logo": "https://www.almaasonlinequranacademy.online/images/logo_v2.webp",
-    "description": "Almaas Online Quran Academy is a premier educational institution specialized in Tajweed, Hifz, and comprehensive Islamic studies for children and adults worldwide.",
+    "description": "Almaas Online Quran Academy is a premier educational institution specialized in Tajweed, Hifz, and comprehensive Islamic studies for children and adults; contact the academy to confirm location availability.",
     "contactPoint": {
       "@type": "ContactPoint",
       "telephone": "+92-315-2267416",
@@ -1525,7 +1525,7 @@ const COURSE_SEO = {
   },
   'quran-translation': {
     title: 'Online Quran Translation Course | Word-by-Word Meaning – Almaas Academy',
-    description: 'Learn the meaning of the Quran with our word-by-word translation course. Understand every verse with clarity under teacher guidance. Online classes for kids and adults worldwide.',
+    description: 'Learn the meaning of the Quran with our word-by-word translation course. Understand every verse with clarity under teacher guidance. Online lessons for children and adults; contact the academy to confirm availability for your location.',
     faqs: [
       { q: 'What language is the translation taught in?', a: 'Translation is primarily taught in English and Urdu, catering to our global student base.' },
       { q: 'Will I be able to understand Salah after this course?', a: 'The course may help learners explore the meanings of selected Quranic passages. Ask which Surahs and duas are included; understanding and personal outcomes vary.' },
@@ -1629,7 +1629,7 @@ const COURSE_SEO = {
       'Interactive conversation sessions',
       'Advanced Urdu (poetry & literature)',
       'Regular progress monitoring & reports',
-      'Certificate upon completion'
+      'Ask whether a completion certificate is offered for this course'
     ],
   },
 };
@@ -2609,17 +2609,17 @@ const QuickChat = ({ navigateTo, setShowPopup, isOpen, onToggle }) => {
         {
           category: 'courses',
           patterns: ['course', 'subject', 'what you teach', 'curriculum', 'qaida', 'reading', 'translation', 'tafseer', 'hadith', 'grammar', 'arabic'],
-          response: "We offer 12+ specialized courses: Noorani Qaida (Beginners), Quran Reading (Fluent), Hifz (Memorization), Tajweed, Quran Translation, Tafseer, Arabic Grammar, Hadith, and Essential Islamic Knowledge for kids and adults."
+          response: "The academy lists 13 course options, including Qaida, Quran Reading, Hifz, Tajweed, Translation, Tafseer, Arabic, Seerah, Dars-e-Nizami, Urdu and foundational Islamic studies. Contact the academy to confirm the current syllabus and availability for a specific course."
         },
         {
           category: 'gender',
           patterns: ['female', 'lady', 'woman', 'girl', 'sister', 'male', 'man', 'boy', 'shaikh', 'teacher gender'],
-          response: "Yes! We have both highly qualified **Male and Female teachers**. Sisters can specifically request female teachers for their comfort, and we also provide female staff for children."
+          response: "Teacher availability and preferences can vary. Contact the academy to confirm whether a male or female teacher is currently available for the learner and course."
         },
         {
           category: 'timing',
           patterns: ['time', 'schedule', 'when', 'hour', 'duration', 'available', 'holiday', 'weekend'],
-          response: "Please contact the academy to confirm available class times in your local timezone. Classes are typically 30 minutes long, but can be adjusted."
+          response: "Please contact the academy to confirm available class times in your time zone and the lesson duration offered for your selected course."
         },
         {
           category: 'hifz',
