@@ -1099,12 +1099,12 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
     <div className="min-h-screen">
       <Helmet>
         <title>Online Quran Academy | Learn Quran Online with Tajweed & Expert Tutors</title>
-        <meta name="description" content="Join the best Online Quran Academy for 1-on-1 Quran Lessons with Tajweed. We offer Hifz classes, Islamic Studies, and Arabic for Kids & Adults in USA, UK, Canada & Australia. Start your free trial today!" />
+        <meta name="description" content="Join Almaas Online Quran Academy for one-to-one online Quran lessons with Tajweed for children and adults. Explore Quran reading, Hifz, Islamic studies and Arabic learning, with flexible online sessions." />
         <link rel="canonical" href="https://www.almaasonlinequranacademy.online/" />
         <meta name="robots" content="index, follow" />
         <meta name="keywords" content="Online Quran Academy, Learn Quran Online, Best Online Quran Classes, Online Quran Tutor, Quran Teaching Online, Quran Classes for Kids, Quran Classes for Adults, One-on-One Quran Lessons, Professional Quran Teacher, Online Quran School, Live Quran Classes, Affordable Quran Classes" />
         <meta property="og:title" content="Online Quran Academy | Learn Quran Online with Tajweed & Expert Tutors" />
-        <meta property="og:description" content="Discover the best Online Quran classes for kids and adults. One-on-one personalized Quran lessons scheduled worldwide. 24/7 flexibility. Start for free!" />
+        <meta property="og:description" content="Join Almaas Online Quran Academy for one-to-one online Quran lessons with Tajweed for children and adults. Explore Quran reading, Hifz, Islamic studies and Arabic learning, with flexible online sessions." />
         <meta property="og:image" content="https://www.almaasonlinequranacademy.online/images/almaas-online-quran-academy-logo.webp" />
         <meta property="og:url" content="https://www.almaasonlinequranacademy.online/" />
 
@@ -1127,7 +1127,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-3xl font-black text-navy mb-6">About Almaas Online Quran Academy</h2>
           <p className="text-darkgray text-lg leading-relaxed mb-6">
-            Welcome to Almaas Online Academy, the leading <strong>Low Cost Online Quran Academy</strong>. We provide professional and <strong>Affordable Quran Classes</strong> for students of all ages. Whether you are a beginner looking to <strong>Learn Quran Online</strong> with Tajweed or seeking <strong>Flexible Timings Quran Classes</strong>, our verified scholars are here to help you achieve your goals from the comfort of your home via <strong>Microsoft Teams</strong>.
+            Welcome to Almaas Online Academy, the leading <strong>Low Cost Online Quran Academy</strong>. We provide professional and <strong>Affordable Quran Classes</strong> for students of all ages. Whether you are a beginner looking to <strong>Learn Quran Online</strong> with Tajweed or seeking <strong>Flexible Timings Quran Classes</strong>, our teachers are here to help you work towards your learning goals from the comfort of your home via <strong>Microsoft Teams</strong>.
           </p>
 
           <details className="group">
