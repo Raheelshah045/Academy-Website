@@ -45,9 +45,9 @@ const REGION_CONFIGS = {
     timezones: 'GMT',
     paymentMethods: 'Direct Transfer/Stripe',
     multiplier: 1,
-    h1: "Best Online Quran Classes UK",
-    seoTitle: "Best Online Quran Classes UK | Quran Teacher London & Manchester",
-    seoDesc: "Struggling to find a reliable Quran tutor in the UK? Expert classes for London, Manchester & Birmingham. 1-on-1 sessions scheduled around school hours. Book today!",
+    h1: "Online Quran Classes in the UK for Kids & Adults",
+    seoTitle: "Online Quran Classes UK | One-to-One Quran Tutors",
+    seoDesc: "Learn Quran online in the UK with one-to-one lessons for children and adults. Choose flexible class times around school and work, with schedules aligned to UK time.",
     keywords: ["online quran classes uk", "quran teacher london", "quran classes for kids uk", "online quran classes uk fees", "one to one quran lessons manchester", "Best Quran Classes in London", "Learn Quran Online Manchester", "Quran Tutor for Kids in Birmingham"],
     langCode: "en-gb",
     slug: "uk"
@@ -59,9 +59,9 @@ const REGION_CONFIGS = {
     timezones: 'GST',
     paymentMethods: 'Stripe/Bank Transfer',
     multiplier: 4.6,
-    h1: "Professional Online Quran Classes UAE",
-    seoTitle: "Professional Online Quran Classes UAE | Online Quran Tutor Dubai",
-    seoDesc: "Join Almaas Online Quran Academy in UAE. Expert tutors for Dubai, Abu Dhabi, and Sharjah. Flexible timings and expert teachers from the comfort of home.",
+    h1: "Online Quran Classes in the UAE for Kids & Adults",
+    seoTitle: "Online Quran Classes UAE | One-to-One Quran Tutors",
+    seoDesc: "Learn Quran online in the UAE with one-to-one lessons for children and adults. Choose flexible class times aligned with UAE time and explore Quran reading, Tajweed and Hifz.",
     keywords: ["online quran classes uae", "quran tutor dubai", "learn quran with tajweed abu dhabi", "personalized quran classes dubai for adults", "online quran teacher sharjah", "quran and islamic studies for kids uae"],
     langCode: "en-ae",
     slug: "uae"
@@ -2362,6 +2362,7 @@ const TermsConditionsPage = () => (
 
 const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: globalPricing, navigateTo, setShowPopup, FAQS, activeFaq, setActiveFaq, reviews, COURSES_DETAILED, exchangeRates }) => {
   const currentRegion = REGION_CONFIGS[selectedRegion] || REGION_CONFIGS['USA'];
+  const regionalReviews = reviews.filter(review => review.location && review.location.toLowerCase() === currentRegion.name.toLowerCase());
 
   const tierRates = TIER_PRICES_GBP[1];
   const pricingPlans = [
@@ -2503,12 +2504,13 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
       {/* Meet Our Team Section */}
       <MeetOurTeam />
 
-      {/* Regional Social Proof */}
+      {/* Show only feedback explicitly associated with this region */}
+      {regionalReviews.length > 0 && (
       <div className="py-24 px-4 bg-offwhite">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-4xl font-black text-navy text-center mb-12">What Students in {currentRegion.name} Say</h2>
+          <h2 className="text-4xl font-black text-navy text-center mb-12">Student Feedback from {currentRegion.name}</h2>
           <div className="grid md:grid-cols-3 gap-8">
-            {reviews.slice(0, 3).map((review, idx) => (
+            {regionalReviews.slice(0, 3).map((review, idx) => (
               <div key={idx} className="bg-white p-8 rounded-3xl shadow-lg border border-navy/5">
                 <div className="flex text-gold mb-4">
                   {[...Array(review.rating)].map((_, i) => <Star key={i} className="w-5 h-5 fill-current" />)}
@@ -2518,7 +2520,7 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
                   <div className="w-12 h-12 bg-navy/5 rounded-full flex items-center justify-center font-bold text-navy">{review.name[0]}</div>
                   <div>
                     <div className="font-bold text-navy">{review.name}</div>
-                    <div className="text-xs text-darkgray opacity-60">Verified Student • {currentRegion.name}</div>
+                    <div className="text-xs text-darkgray opacity-60">Student feedback • {review.location}</div>
                   </div>
                 </div>
               </div>
@@ -2526,6 +2528,7 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
           </div>
         </div>
       </div>
+      )}
 
       {/* Regional FAQ */}
       <div className="py-24 px-4 bg-white">
@@ -2557,7 +2560,7 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
             <div className="grid md:grid-cols-2 gap-8">
               <div className="bg-white p-8 rounded-2xl shadow-sm border border-navy/5">
                 <h3 className="text-xl font-bold text-navy mb-4">What are the best online Quran classes for kids in the {currentRegion.name}?</h3>
-                <p className="text-darkgray leading-relaxed text-sm">Almaas Academy offers the highest-rated Quran classes for children in the {currentRegion.name}, featuring interactive lessons, progress tracking, and specialized child-friendly teaching methods.</p>
+                <p className="text-darkgray leading-relaxed text-sm">Almaas Academy offers online Quran lessons for children in the {currentRegion.name}, with one-to-one learning and an approach designed for younger students.</p>
               </div>
               <div className="bg-white p-8 rounded-2xl shadow-sm border border-navy/5">
                 <h3 className="text-xl font-bold text-navy mb-4">How do I schedule Quran lessons around school hours in {currentRegion.timezones}?</h3>
