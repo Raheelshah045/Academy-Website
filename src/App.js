@@ -74,6 +74,7 @@ const REGION_CONFIGS = {
     paymentMethods: 'Interac/Stripe', 
     multiplier: 1.7, 
     langCode: "en-ca",
+    slug: "quran-classes-canada",
     seoTitle: "Online Quran Tutor Canada | Best Quran School Toronto",
     seoDesc: "Looking for an expert Quran tutor in Canada? We offer personalized online Quran learning for kids and adults in Toronto and beyond. Register for a free trial!",
     keywords: ["quran tutor canada", "online islamic classes toronto", "learn quran online canada", "best quran teacher canada"]
@@ -86,6 +87,7 @@ const REGION_CONFIGS = {
     paymentMethods: 'Stripe/PayPal', 
     multiplier: 1.9, 
     langCode: "en-au",
+    slug: "quran-classes-australia",
     seoTitle: "Online Quran School Australia | Quran Learning Sydney",
     seoDesc: "Best Online Quran School in Australia. Join 1-on-1 Quran classes in Sydney, Melbourne, and Perth with qualified teachers. Reliable Islamic education for kids.",
     keywords: ["online quran school australia", "quran learning sydney", "learn quran online australia", "online quran classes melbourne"]
@@ -715,7 +717,7 @@ const CoursesPage = ({ COURSES_DETAILED, navigateTo }) => (
     <Helmet>
       <title>Our Quran Courses | Comprehensive Islamic Education Online</title>
       <meta name="description" content="Explore our range of online Quran and Islamic courses including Qaida, Hifz, Tajweed, and Arabic language for all ages." />
-      <link rel="canonical" href="https://almaasonlinequranacademy.online/courses" />
+      <link rel="canonical" href="https://www.almaasonlinequranacademy.online/courses" />
     </Helmet>
 
     {/* Hero Header Section */}
@@ -1111,6 +1113,8 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
         <link rel="alternate" hreflang="en-gb" href="https://www.almaasonlinequranacademy.online/uk/" />
         <link rel="alternate" hreflang="en-us" href="https://www.almaasonlinequranacademy.online/usa/" />
         <link rel="alternate" hreflang="en-ae" href="https://www.almaasonlinequranacademy.online/uae/" />
+        <link rel="alternate" hreflang="en-ca" href="https://www.almaasonlinequranacademy.online/quran-classes-canada" />
+        <link rel="alternate" hreflang="en-au" href="https://www.almaasonlinequranacademy.online/quran-classes-australia" />
         <link rel="alternate" hreflang="x-default" href="https://www.almaasonlinequranacademy.online/" />
 
         <script type="application/ld+json">{JSON.stringify(orgSchema)}</script>
@@ -1667,12 +1671,12 @@ const CourseDetailPage = ({ COURSES_DETAILED, navigateTo, setShowPopup }) => {
     "provider": {
       "@type": "Organization",
       "name": "Almaas Online Quran Academy",
-      "sameAs": "https://almaasonlinequranacademy.online"
+      "sameAs": "https://www.almaasonlinequranacademy.online"
     },
     "educationalLevel": course.level,
     "timeRequired": course.duration,
-    "url": `https://almaasonlinequranacademy.online/courses/${slug}`,
-    "image": `https://almaasonlinequranacademy.online${course.image}`,
+    "url": `https://www.almaasonlinequranacademy.online/courses/${slug}`,
+    "image": `https://www.almaasonlinequranacademy.online${course.image}`,
     "educationalCredentialAwarded": "Certificate of Completion",
     "occupationalCategory": "Religious Education",
     "offers": {
@@ -1698,16 +1702,16 @@ const CourseDetailPage = ({ COURSES_DETAILED, navigateTo, setShowPopup }) => {
       <Helmet>
         <title>Online Quran Classes for Kids with Tajweed | Almaas Academy</title>
         <meta name="description" content="Flexible online Quran tutoring for children. Learn Noorani Qaida and Quran recitation from the comfort of your home in USA, UK, and Canada." />
-        <link rel="canonical" href={`https://almaasonlinequranacademy.online/courses/${slug}`} />
+        <link rel="canonical" href={`https://www.almaasonlinequranacademy.online/courses/${slug}`} />
         <meta name="robots" content="index, follow" />
         <meta property="og:title" content="Online Quran Classes for Kids with Tajweed | Almaas Academy" />
         <meta property="og:description" content="Flexible online Quran tutoring for children. Learn Noorani Qaida and Quran recitation from the comfort of your home in USA, UK, and Canada." />
-        <meta property="og:image" content={`https://almaasonlinequranacademy.online${course.image}`} />
-        <meta property="og:url" content={`https://almaasonlinequranacademy.online/courses/${slug}`} />
+        <meta property="og:image" content={`https://www.almaasonlinequranacademy.online${course.image}`} />
+        <meta property="og:url" content={`https://www.almaasonlinequranacademy.online/courses/${slug}`} />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={seo.title} />
         <meta name="twitter:description" content={seo.description} />
-        <meta name="twitter:image" content={`https://almaasonlinequranacademy.online${course.image}`} />
+        <meta name="twitter:image" content={`https://www.almaasonlinequranacademy.online${course.image}`} />
         <link rel="icon" href="/favicon.ico?v=2" type="image/x-icon" />
         <link rel="apple-touch-icon" href="/images/almaas-online-quran-academy-logo.webp?v=2" />
         <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>
@@ -1886,7 +1890,7 @@ const PricingPage = ({ pricingPlans, navigateTo, setShowPopup, COURSES, selected
     <Helmet>
       <title>Affordable Quran Class Pricing | Monthly Plans & Fees</title>
       <meta name="description" content="Check our flexible and affordable pricing plans for online Quran classes. Choose from 2 to 5 days a week schedules." />
-      <link rel="canonical" href="https://almaasonlinequranacademy.online/pricing" />
+      <link rel="canonical" href="https://www.almaasonlinequranacademy.online/pricing" />
     </Helmet>
     <div className="max-w-7xl mx-auto">
       <h1 className="text-5xl font-black text-navy text-center mb-4">Tuition Fees</h1>
@@ -1953,7 +1957,7 @@ const FAQPage = ({ FAQS, activeFaq, setActiveFaq, navigateTo }) => {
       <Helmet>
         <title>Frequently Asked Questions | Almaas Online Quran Academy</title>
         <meta name="description" content="Find answers to common questions about our online Quran classes, teaching methods, and enrollment process." />
-        <link rel="canonical" href="https://almaasonlinequranacademy.online/faq" />
+        <link rel="canonical" href="https://www.almaasonlinequranacademy.online/faq" />
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
       </Helmet>
 
@@ -1989,7 +1993,7 @@ const BlogPage = ({ BLOGS, navigateTo }) => (
     <Helmet>
       <title>Islamic Articles & Quran Learning Tips | Almaas Blogs</title>
       <meta name="description" content="Read our latest articles on Quran memorization, Tajweed tips, and the benefits of Islamic education." />
-      <link rel="canonical" href="https://almaasonlinequranacademy.online/blogs" />
+      <link rel="canonical" href="https://www.almaasonlinequranacademy.online/blogs" />
     </Helmet>
     <div className="pt-24 pb-20 px-4">
       <div className="max-w-5xl mx-auto">
@@ -2040,7 +2044,7 @@ const BlogDetailPage = ({ BLOGS, navigateTo, setShowPopup }) => {
       <Helmet>
         <title>{blog.title} | Almaas Online Quran Academy</title>
         <meta name="description" content={blog.seoDesc || blog.excerpt} />
-        <link rel="canonical" href={`https://almaasonlinequranacademy.online/blog/${id}`} />
+        <link rel="canonical" href={`https://www.almaasonlinequranacademy.online/blog/${id}`} />
         <meta property="og:title" content={blog.title} />
         <meta property="og:description" content={blog.excerpt} />
         <meta property="og:image" content="https://www.almaasonlinequranacademy.online/images/almaas-online-quran-academy-logo.webp" />
@@ -2111,7 +2115,7 @@ const ReviewsPage = ({ reviews, loadingReviews, navigateTo, handleReviewSubmit, 
       <Helmet>
         <title>Student Reviews & Testimonials | Almaas Academy Feedback</title>
         <meta name="description" content="Read what our students and parents say about their experience learning Quran online with Almaas Academy." />
-        <link rel="canonical" href="https://almaasonlinequranacademy.online/reviews" />
+        <link rel="canonical" href="https://www.almaasonlinequranacademy.online/reviews" />
       </Helmet>
       <div className="pt-24 pb-20 px-4">
         <div className="max-w-4xl mx-auto">
@@ -2187,7 +2191,7 @@ const ContactPage = ({ handleSubmit, formStatus, courses, navigateTo }) => (
     <Helmet>
       <title>Contact Us | Book Your Free Quran Trial Class</title>
       <meta name="description" content="Get in touch with us to start your Quran learning journey. Book 3 free trial classes today!" />
-      <link rel="canonical" href="https://almaasonlinequranacademy.online/contact" />
+      <link rel="canonical" href="https://www.almaasonlinequranacademy.online/contact" />
     </Helmet>
     {/* Page Header */}
     <section className="pt-32 pb-16 bg-navy text-white relative overflow-hidden">
@@ -2423,6 +2427,8 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
         <link rel="alternate" hreflang="en-gb" href="https://www.almaasonlinequranacademy.online/uk/" />
         <link rel="alternate" hreflang="en-us" href="https://www.almaasonlinequranacademy.online/usa/" />
         <link rel="alternate" hreflang="en-ae" href="https://www.almaasonlinequranacademy.online/uae/" />
+        <link rel="alternate" hreflang="en-ca" href="https://www.almaasonlinequranacademy.online/quran-classes-canada" />
+        <link rel="alternate" hreflang="en-au" href="https://www.almaasonlinequranacademy.online/quran-classes-australia" />
         <link rel="alternate" hreflang="x-default" href="https://www.almaasonlinequranacademy.online/" />
 
         <script type="application/ld+json">{JSON.stringify(regionalSchema)}</script>
@@ -2640,7 +2646,7 @@ const RamadanPage = ({ navigateTo, setShowPopup }) => {
       <Helmet>
         <title>Intensive Online Ramadan Quran Classes 2026 – Register Now</title>
         <meta name="description" content="Join our intensive online Ramadan Quran classes 2026. Special focus on Tajweed, Hifz, and spiritual growth. Online courses for kids and adults. 3-day free trial!" />
-        <link rel="canonical" href="https://almaasonlinequranacademy.online/ramadan-quran-classes/" />
+        <link rel="canonical" href="https://www.almaasonlinequranacademy.online/ramadan-quran-classes/" />
       </Helmet>
 
       <div className="max-w-4xl mx-auto text-center">
@@ -3280,6 +3286,8 @@ const AlmaasQuranAcademy = () => {
         <link rel="alternate" hreflang="en-us" href="https://www.almaasonlinequranacademy.online/usa/" />
         <link rel="alternate" hreflang="en-gb" href="https://www.almaasonlinequranacademy.online/uk/" />
         <link rel="alternate" hreflang="en-ae" href="https://www.almaasonlinequranacademy.online/uae/" />
+        <link rel="alternate" hreflang="en-ca" href="https://www.almaasonlinequranacademy.online/quran-classes-canada" />
+        <link rel="alternate" hreflang="en-au" href="https://www.almaasonlinequranacademy.online/quran-classes-australia" />
         <link rel="alternate" hreflang="x-default" href="https://www.almaasonlinequranacademy.online/" />
       </Helmet>
       <Header scrolled={scrolled} menuOpen={menuOpen} setMenuOpen={setMenuOpen} navigateTo={navigateTo} setShowPopup={setShowPopup} />
