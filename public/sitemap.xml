@@ -8,51 +8,65 @@
 
   <url>
     <loc>https://www.almaasonlinequranacademy.online/</loc>
-    <lastmod>2026-03-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>always</changefreq>
     <priority>1.0</priority>
   </url>
 
   <url>
     <loc>https://www.almaasonlinequranacademy.online/courses</loc>
-    <lastmod>2026-03-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
     <loc>https://www.almaasonlinequranacademy.online/pricing</loc>
-    <lastmod>2026-02-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://www.almaasonlinequranacademy.online/faq</loc>
-    <lastmod>2026-02-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://www.almaasonlinequranacademy.online/blogs</loc>
-    <lastmod>2026-02-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://www.almaasonlinequranacademy.online/reviews</loc>
-    <lastmod>2026-02-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
     <loc>https://www.almaasonlinequranacademy.online/contact</loc>
-    <lastmod>2026-02-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://www.almaasonlinequranacademy.online/privacy-policy</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://www.almaasonlinequranacademy.online/terms-and-conditions</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
 
   <!-- ===== INDIVIDUAL COURSE PAGES (High Priority — SEO Authority) ===== -->
@@ -60,7 +74,7 @@
   <!-- 1. Qaida for Beginners -->
   <url>
     <loc>https://www.almaasonlinequranacademy.online/courses/qaida-basics</loc>
-    <lastmod>2026-02-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -68,7 +82,7 @@
   <!-- 2. Quran Reading -->
   <url>
     <loc>https://www.almaasonlinequranacademy.online/courses/quran-reading</loc>
-    <lastmod>2026-02-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -76,7 +90,7 @@
   <!-- 3. Hifz / Quran Memorization -->
   <url>
     <loc>https://www.almaasonlinequranacademy.online/courses/hifz-memorization</loc>
-    <lastmod>2026-02-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -84,7 +98,7 @@
   <!-- 4. Quran Translation -->
   <url>
     <loc>https://www.almaasonlinequranacademy.online/courses/quran-translation</loc>
-    <lastmod>2026-02-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -92,7 +106,7 @@
   <!-- 5. Quran Tafseer -->
   <url>
     <loc>https://www.almaasonlinequranacademy.online/courses/quran-tafseer</loc>
-    <lastmod>2026-02-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -100,7 +114,7 @@
   <!-- 6. Arabic Language -->
   <url>
     <loc>https://www.almaasonlinequranacademy.online/courses/arabic-language</loc>
-    <lastmod>2026-02-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -108,7 +122,7 @@
   <!-- 7. New Muslim Guide -->
   <url>
     <loc>https://www.almaasonlinequranacademy.online/courses/new-muslim-guide</loc>
-    <lastmod>2026-02-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -116,7 +130,7 @@
   <!-- 8. Seerat un Nabi -->
   <url>
     <loc>https://www.almaasonlinequranacademy.online/courses/seerat-un-nabi</loc>
-    <lastmod>2026-02-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -124,7 +138,7 @@
   <!-- 9. Tajweed & Tarteel -->
   <url>
     <loc>https://www.almaasonlinequranacademy.online/courses/tajweed-rules</loc>
-    <lastmod>2026-02-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -132,7 +146,7 @@
   <!-- 10. Dars e Nizami (Islamic Scholarship) -->
   <url>
     <loc>https://www.almaasonlinequranacademy.online/courses/islamic-scholarship</loc>
-    <lastmod>2026-02-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -140,7 +154,7 @@
   <!-- 11. Short Shariah / Basic Fiqh -->
   <url>
     <loc>https://www.almaasonlinequranacademy.online/courses/basic-fiqh</loc>
-    <lastmod>2026-02-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -148,7 +162,7 @@
   <!-- 12. Farz e Uloom / Essential Islamic Knowledge -->
   <url>
     <loc>https://www.almaasonlinequranacademy.online/courses/essential-knowledge</loc>
-    <lastmod>2026-02-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -156,7 +170,7 @@
   <!-- 13. Urdu Language Course -->
   <url>
     <loc>https://www.almaasonlinequranacademy.online/courses/urdu-language</loc>
-    <lastmod>2026-03-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -165,28 +179,28 @@
 
   <url>
     <loc>https://www.almaasonlinequranacademy.online/usa/</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
     <loc>https://www.almaasonlinequranacademy.online/uk/</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
     <loc>https://www.almaasonlinequranacademy.online/uae/</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
     <loc>https://www.almaasonlinequranacademy.online/ramadan-quran-classes/</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -203,49 +217,49 @@
 
   <url>
     <loc>https://www.almaasonlinequranacademy.online/blog/1</loc>
-    <lastmod>2026-02-15</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.almaasonlinequranacademy.online/blog/2</loc>
-    <lastmod>2026-02-12</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.almaasonlinequranacademy.online/blog/3</loc>
-    <lastmod>2026-02-10</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.almaasonlinequranacademy.online/blog/4</loc>
-    <lastmod>2026-03-05</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.almaasonlinequranacademy.online/blog/5</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.almaasonlinequranacademy.online/blog/6</loc>
-    <lastmod>2026-03-13</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.almaasonlinequranacademy.online/blog/7</loc>
-    <lastmod>2026-03-13</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.almaasonlinequranacademy.online/blog/8</loc>
-    <lastmod>2026-03-31</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
