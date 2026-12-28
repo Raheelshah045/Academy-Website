@@ -1105,7 +1105,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
         <link rel="alternate" hrefLang="x-default" href="https://www.almaasonlinequranacademy.online/" />
 
         <script type="application/ld+json">{JSON.stringify(orgSchema)}</script>
-        <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
+
       </Helmet>
       {/* Hero Section – Dynamic Carousel */}
       <HeroCarousel setShowPopup={setShowPopup} navigateTo={navigateTo} />
