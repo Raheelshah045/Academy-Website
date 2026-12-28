@@ -143,7 +143,7 @@ function main() {
       missing.push(route);
       continue;
     }
-    const canonical = SITE + (route === "/" ? "/" : route + "/");
+    const canonical = url;
     let html = template;
     html = html.replace(/<title>[\s\S]*?<\/title>/i, "<title>" + escapeHtml(page.title) + "</title>");
     html = replaceMeta(html, "description", page.description);
