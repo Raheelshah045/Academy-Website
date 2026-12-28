@@ -23,40 +23,46 @@ function buildRouteMetadata() {
   const app = fs.readFileSync(APP_SOURCE, "utf8");
   const blogsSource = fs.readFileSync(BLOG_SOURCE, "utf8");
   const routes = new Map();
-  function add(route, title, description, heading) {
-    routes.set(route, { title: title, description: description, heading: heading || title });
+  function add(route, title, description, heading, content, bullets) {
+    routes.set(route, {
+      title: title,
+      description: description,
+      heading: heading || title,
+      content: content || description,
+      bullets: Array.isArray(bullets) ? bullets : []
+    });
   }
 
   add("/", "Online Quran Academy | One-to-One Quran Lessons with Tajweed",
     "Join Almaas Online Quran Academy for one-to-one online Quran lessons with Tajweed for children and adults. Explore Quran reading, Hifz, Islamic studies and Arabic learning. Contact the academy to confirm available class arrangements.",
-    "Online Quran Lessons for Children and Adults");
+    "Online Quran Lessons for Children and Adults", "Almaas Online Quran Academy lists one-to-one online learning options for children and adults, including Qaida, Quran reading, Tajweed, memorisation and Islamic studies. Contact the academy to confirm current course details, teacher arrangements, fees and available class times before enrolling.");
   add("/courses", "Our Quran Courses | Comprehensive Islamic Education Online",
     "Explore online Quran and Islamic courses including Qaida, Quran reading, Hifz, Tajweed, Arabic and Islamic studies for children and adults.",
-    "Online Quran and Islamic Courses");
+    "Online Quran and Islamic Courses", "Explore the academy’s listed courses and ask about the current syllabus, teacher qualifications, lesson format and suitable starting level before enrolment.");
   add("/pricing", "Quran Class Fees & Enrolment | Almaas Online Quran Academy",
     "Ask Almaas Online Quran Academy about current one-to-one Quran lesson fees, available weekly schedules, course options and what is included before enrolling.",
-    "Online Quran Class Pricing");
+    "Online Quran Class Pricing", "Current fees are provided on enquiry. Confirm the currency, lesson frequency, duration, payment schedule, included lessons and any additional charges directly with the academy before paying.");
   add("/faq", "Frequently Asked Questions | Almaas Online Quran Academy",
     "Find answers to common questions about online Quran lessons, course options, scheduling and enrollment at Almaas Online Quran Academy.",
-    "Frequently Asked Questions");
+    "Frequently Asked Questions", "Common topics include learner age and level, teacher training, course content, class availability, lesson format, fees, payment methods and introductory lessons. Confirm current arrangements directly with the academy.");
   add("/blogs", "Islamic Articles & Quran Learning Tips | Almaas Blogs",
     "Read articles and learning guides about Quran reading, Tajweed, memorization and Islamic education for families and adult learners.",
-    "Quran Learning Articles and Guides");
+    "Quran Learning Articles and Guides", "Browse educational articles about Quran reading, Tajweed, memorisation, adult learning and balancing study with other responsibilities. Religious references are provided for learning and are not a substitute for qualified scholarly guidance.");
   add("/reviews", "Student Reviews & Testimonials | Almaas Academy Feedback",
     "Read feedback shared by students and parents about their learning experience with Almaas Online Quran Academy.",
-    "Student and Parent Reviews");
+    "Student and Parent Reviews", "Feedback on this page is submitted by visitors and is not independently verified. Reviews are shown only when feedback has been submitted; the academy does not use fabricated sample testimonials.");
   add("/contact", "Contact Almaas Online Quran Academy | Enquire About Classes",
     "Contact Almaas Online Quran Academy to ask about one-to-one Quran lessons, course options, class schedules and trial lessons.",
-    "Contact Almaas Online Quran Academy");
+    "Contact Almaas Online Quran Academy", "Use the enquiry form to share the course you are interested in, the learner’s current level and your preferred days and time zone. Ask the academy to confirm available lesson times, fees and teaching arrangements.");
   add("/privacy-policy", "Privacy Policy | Almaas Online Quran Academy",
     "Read how Almaas Online Quran Academy handles information submitted through its website and enquiry forms.",
-    "Privacy Policy");
+    "Privacy Policy", "This page explains the information that may be submitted through website enquiry and review forms. Share only the details needed for a response and ask the academy about its current data handling and retention practices.");
   add("/terms-and-conditions", "Terms and Conditions | Almaas Online Quran Academy",
     "Review the terms and conditions for using the Almaas Online Quran Academy website and its online learning enquiries.",
-    "Terms and Conditions");
+    "Terms and Conditions", "Before enrolling or making a payment, confirm the current fees, accepted payment method, class schedule, missed-lesson rules, refund terms and any conditions of introductory lessons in writing.");
   add("/ramadan-quran-classes", "Ramadan Quran Classes Online | Almaas Online Quran Academy",
     "Explore online Quran learning options during Ramadan, including Quran reading, Tajweed and memorization lessons.",
-    "Online Quran Classes for Ramadan");
+    "Online Quran Classes for Ramadan", "Ask the academy whether Quran reading, Tajweed or memorisation lessons are currently available during Ramadan. Confirm the syllabus, lesson times, duration and fees before enrolling.");
 
   const regionStart = app.indexOf("const REGION_CONFIGS");
   const regionEnd = app.indexOf("const COURSE_TIER_MAPPING");
@@ -70,7 +76,7 @@ function buildRouteMetadata() {
     const description = extractString(config, "seoDesc");
     if (!slug || !title || !description) continue;
     const heading = extractString(config, "h1") || ("Online Quran Classes in " + regionName + " for Kids & Adults");
-    add("/" + slug, title, description, heading);
+    add("/" + slug, title, description, heading, "This regional page is for learners exploring online Quran lessons in " + regionName + ". Contact the academy to confirm location availability, current course details, preferred time-zone arrangements and fees before enrolling.");
   }
 
   const coursePattern = /title:\s*"((?:\\.|[^"\\])*)",\s*slug:\s*"([^"]+)",\s*shortDesc:\s*"((?:\\.|[^"\\])*)"/g;
@@ -85,10 +91,26 @@ function buildRouteMetadata() {
     return match ? match[1].replace(/\\'/g, "'").replace(/\\n/g, " ") : "";
   }
 
-  for (const match of app.matchAll(coursePattern)) {
+  function extractArrayStrings(source, key) {
+    const start = source.indexOf(key + ": [");
+    if (start < 0) return [];
+    const end = source.indexOf("]", start);
+    if (end < 0) return [];
+    const block = source.slice(start, end);
+    return Array.from(block.matchAll(/"((?:\\.|[^"\\])*)"/g)).map(function (item) {
+      return item[1].replace(/\\"/g, '"').replace(/\\\\/g, "\\");
+    });
+  }
+
+  const courseMatches = Array.from(app.matchAll(coursePattern));
+  for (let index = 0; index < courseMatches.length; index += 1) {
+    const match = courseMatches[index];
     const title = match[1].replace(/\\"/g, '"').replace(/\\\\/g, "\\");
     const slug = match[2];
     const description = match[3].replace(/\\"/g, '"').replace(/\\\\/g, "\\");
+    const courseBlockEnd = index + 1 < courseMatches.length ? courseMatches[index + 1].index : app.length;
+    const courseBlock = app.slice(match.index, courseBlockEnd);
+    const topics = extractArrayStrings(courseBlock, "whatYouLearn");
     let seoTitle = title + " | Online Class at Almaas Quran Academy";
     if (title.includes("Tajweed")) seoTitle = "Learn Tajweed Online | Quran Pronunciation Lessons";
     if (title.includes("Memorization") || title.includes("Hifz")) seoTitle = "Online Quran Memorization (Hifz) Classes | Almaas";
@@ -97,15 +119,18 @@ function buildRouteMetadata() {
     const seoEntry = courseSeoBlock.match(entryPattern);
     const customTitle = seoEntry ? extractSingleQuoted(seoEntry[1], "title") : "";
     const customDescription = seoEntry ? extractSingleQuoted(seoEntry[1], "description") : "";
-    add("/courses/" + slug, customTitle || seoTitle, customDescription || description, title);
+    add("/courses/" + slug, customTitle || seoTitle, customDescription || description, title,
+      description + " Course topics listed by the academy include:", topics);
   }
 
-  const blogPattern = /id:\s*(\d+),\s*title:\s*"((?:\\.|[^"\\])*)",[\s\S]{0,700}?seoDesc:\s*"((?:\\.|[^"\\])*)"/g;
+  const blogPattern = /id:\s*(\d+),\s*title:\s*"((?:\\.|[^"\\])*)",[\s\S]{0,1000}?seoDesc:\s*"((?:\\.|[^"\\])*)",[\s\S]{0,500}?excerpt:\s*"((?:\\.|[^"\\])*)"/g;
   for (const match of blogsSource.matchAll(blogPattern)) {
     const id = match[1];
     const title = match[2].replace(/\\"/g, '"').replace(/\\\\/g, "\\");
     const description = match[3].replace(/\\"/g, '"').replace(/\\\\/g, "\\");
-    add("/blog/" + id, title + " | Almaas Online Quran Academy", description, title);
+    const excerpt = match[4].replace(/\\"/g, '"').replace(/\\\\/g, "\\");
+    add("/blog/" + id, title + " | Almaas Online Quran Academy", description, title,
+      excerpt + " This article is for general learning and is not a source of religious rulings. Consult a qualified scholar for detailed interpretation or personal religious questions.");
   }
   return routes;
 }
@@ -170,11 +195,20 @@ function renderFallback(page, route, routeMetadata) {
     route.startsWith("/blog/") ? "Continue learning" :
     "Explore more learning options";
 
+  const content = page.content
+    ? '<section aria-label="Page information"><p style="font-size:1rem;margin:0 0 1rem">' + escapeHtml(page.content) + "</p></section>"
+    : "";
+  const bullets = page.bullets && page.bullets.length
+    ? '<ul style="margin:0 0 1.5rem;padding-left:1.5rem">' + page.bullets.map(function (item) {
+        return "<li>" + escapeHtml(item) + "</li>";
+      }).join("") + "</ul>"
+    : "";
+
   return '<main class="seo-prerender" style="max-width:900px;margin:8rem auto 3rem;padding:2rem 1.25rem;font-family:Arial,sans-serif;line-height:1.65;color:#1f2937">' +
     '<h1 style="font-size:2rem;line-height:1.2;margin:0 0 1rem">' + escapeHtml(page.heading) + "</h1>" +
     '<p style="font-size:1.05rem;margin:0 0 1.5rem">' + escapeHtml(page.description) + "</p>" +
+    content + bullets +
     '<nav aria-label="Explore Almaas Academy pages"><h2 style="font-size:1.25rem;margin:1rem 0 .5rem">' + sectionTitle + '</h2><ul style="display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;padding-left:1.25rem">' + list + "</ul></nav>" +
-    '<p style="margin-top:1.5rem">Almaas Online Quran Academy offers online learning options for children and adults. Contact the academy to confirm course details and suitable class arrangements.</p>' +
     "</main>";
 }
 
