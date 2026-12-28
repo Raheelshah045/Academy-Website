@@ -1700,12 +1700,12 @@ const CourseDetailPage = ({ COURSES_DETAILED, navigateTo, setShowPopup }) => {
   return (
     <div className="min-h-screen bg-offwhite">
       <Helmet>
-        <title>Online Quran Classes for Kids with Tajweed | Almaas Academy</title>
-        <meta name="description" content="Flexible online Quran tutoring for children. Learn Noorani Qaida and Quran recitation from the comfort of your home in USA, UK, and Canada." />
+        <title>{seo.title}</title>
+        <meta name="description" content={seo.description} />
         <link rel="canonical" href={`https://www.almaasonlinequranacademy.online/courses/${slug}`} />
         <meta name="robots" content="index, follow" />
-        <meta property="og:title" content="Online Quran Classes for Kids with Tajweed | Almaas Academy" />
-        <meta property="og:description" content="Flexible online Quran tutoring for children. Learn Noorani Qaida and Quran recitation from the comfort of your home in USA, UK, and Canada." />
+        <meta property="og:title" content={seo.title} />
+        <meta property="og:description" content={seo.description} />
         <meta property="og:image" content={`https://www.almaasonlinequranacademy.online${course.image}`} />
         <meta property="og:url" content={`https://www.almaasonlinequranacademy.online/courses/${slug}`} />
         <meta name="twitter:card" content="summary_large_image" />
