@@ -126,7 +126,7 @@ const FAQS = [
   { q: "Do I need a laptop for my online Quran classes?", a: "You can join using any device—laptop, tablet, or smartphone. However, for the best learning experience, we recommend a tablet or laptop with a stable internet connection and a pair of headphones." },
   { q: "What if I miss a class?", a: "Ask the academy for its current missed-class, cancellation and make-up lesson rules, and obtain them in writing before enrolling." },
   { q: "What time zones do you cover?", a: "Contact the academy to confirm whether classes can be arranged for your location and preferred time zone." },
-  { q: "Do you offer a free trial class?", a: "The academy currently advertises three free introductory lessons. Contact us to confirm availability and scheduling before enrolling." },
+  { q: "Do you offer a free trial class?", a: "Contact the academy to ask whether an introductory lesson is available and confirm any eligibility or scheduling details." },
   { q: "What are the monthly fees?", a: "Contact the academy to confirm current fees, currency, lesson frequency, payment schedule and any additional charges before paying." },
   { q: "How can I make payment?", a: "Please confirm the accepted payment methods, currency, fees and payment schedule directly with the academy before making a payment." },
   { q: "Is online Quran learning safe for kids?", a: "Parents should discuss teacher identity, lesson platform, communication arrangements, supervision and privacy expectations with the academy before enrolling." },
@@ -658,7 +658,7 @@ const EnrollPopup = ({ showPopup, setShowPopup, handleSubmit, formStatus, COURSE
         </button>
         <div className="text-center mb-8">
           <h2 className="text-3xl font-black text-white mb-2">Start Your Journey</h2>
-          <p className="text-white/60">Fill the form for 3 free lessons</p>
+          <p className="text-white/60">Fill the form to enquire about introductory lessons</p>
         </div>
         <form onSubmit={handleSubmit} className="space-y-4">
           <input type="text" name="_honeypot" style={{ display: 'none' }} />
@@ -987,14 +987,14 @@ const MeetOurTeam = () => {
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-20">
           <div className="inline-block bg-navy/5 text-navy px-6 py-2 rounded-full text-xs font-black uppercase tracking-widest mb-8 border border-navy/10 shadow-sm backdrop-blur">
-            Academic Excellence
+            Our Team
           </div>
           <h2 className="text-4xl md:text-6xl font-black text-navy mb-6 tracking-tight leading-none">
             Meet Our <span className="text-gold">Leadership</span>
           </h2>
           <div className="w-24 h-1.5 bg-gold mx-auto mb-6 rounded-full"></div>
           <p className="text-darkgray text-xl font-medium max-w-2xl mx-auto italic">
-            Expert educators combining classical scholarship with modern digital pedagogical techniques.
+            Team members supporting academy coordination, course enquiries and online learning activities.
           </p>
         </div>
 
@@ -1136,7 +1136,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
               Why Choose <span className="text-gold">Almaas Academy?</span>
             </h2>
             <div className="w-24 h-1.5 bg-gold mx-auto mb-6 rounded-full"></div>
-            <p className="text-darkgray text-xl font-medium max-w-2xl mx-auto">We combine traditional Quranic teaching with modern technology to provide the best learning experience.</p>
+            <p className="text-darkgray text-xl font-medium max-w-2xl mx-auto">Meet the people who help coordinate academy enquiries, course information and online learning arrangements.</p>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -1146,7 +1146,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
               { icon: Clock, title: "Flexible Scheduling", desc: "Discuss available class times with the academy based on your local time zone and daily routine.", color: "from-gold/20 to-gold/5" },
               { icon: Users, title: "Personalized One-on-One", desc: "Ask the academy which online teaching platform is currently used and how one-to-one lesson arrangements are made.", color: "from-navy/10 to-navy/5" },
               { icon: Globe, title: "Global Digital Campus", desc: "Learn from the comfort of your home. No commute, no stress—just pure Quranic learning on your device.", color: "from-gold/20 to-gold/5" },
-              { icon: CheckCircle, title: "Three Free Lessons", desc: "Ask the academy about the three free lessons available before enrolment.", color: "from-navy/10 to-navy/5" }
+              { icon: CheckCircle, title: "Introductory Lessons", desc: "Contact the academy to ask whether an introductory lesson is available before enrolment.", color: "from-navy/10 to-navy/5" }
             ].map((item, idx) => {
               const Icon = item.icon;
               return (
@@ -1374,7 +1374,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
                     : 'bg-navy text-white hover:bg-gold hover:text-navy hover:scale-105'
                   }`}
                 >
-                  Start 3 Free Lessons
+                  Ask About Introductory Lessons
                 </button>
                 
                 <p className={`mt-6 text-center text-[10px] font-black uppercase tracking-widest opacity-40`}>Confirm all fees before enrolment</p>
@@ -1464,7 +1464,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
             <h2 className="text-4xl md:text-6xl font-black mb-8 leading-tight">Start Your Quran Learning Journey Today</h2>
             <p className="text-xl mb-12 opacity-80 leading-relaxed">Explore one-to-one online Quran lessons for children and adults, including options such as Quran reading, Tajweed, and Hifz.</p>
             <div className="flex flex-col md:flex-row gap-6 justify-center">
-              <button onClick={() => setShowPopup(true)} className="bg-gold text-navy px-12 py-5 rounded-2xl font-black text-2xl hover:scale-105 transition shadow-2xl">Ask About Three Free Lessons</button>
+              <button onClick={() => setShowPopup(true)} className="bg-gold text-navy px-12 py-5 rounded-2xl font-black text-2xl hover:scale-105 transition shadow-2xl">Ask About Introductory Lessons</button>
               <a href="https://wa.me/923350277160" target="_blank" rel="noopener noreferrer" className="bg-white/10 border-2 border-white/20 px-12 py-5 rounded-2xl font-black text-2xl hover:bg-white/20 transition flex items-center justify-center gap-3"><MessageCircle className="w-8 h-8" /> WhatsApp Us</a>
             </div>
           </div>
@@ -1540,7 +1540,7 @@ const COURSE_SEO = {
   },
   'new-muslim-guide': {
     title: 'Online Quran & Islam Course for New Muslims | Almaas Academy',
-    description: 'A welcoming, step-by-step Islamic course for new Muslims. Learn Salah, Quran basics, Islamic beliefs, and daily practices through a guided online course. Free trial available.',
+    description: 'A welcoming, step-by-step Islamic course for new Muslims. Learn Salah, Quran basics, Islamic beliefs, and daily practices through a guided online course. Ask the academy whether an introductory lesson is available.',
     faqs: [
       { q: 'Is this course only for people who recently converted?', a: 'This course is primarily designed for reverts (new Muslims), but anyone seeking to learn the fundamentals of Islam from scratch is welcome.' },
       { q: 'Will I feel judged or rushed in this course?', a: 'Ask about the assigned teacher, lesson format and how the course can be adapted to your learning pace before enrolling.' },
@@ -1694,7 +1694,7 @@ const CourseDetailPage = ({ COURSES_DETAILED, navigateTo, setShowPopup }) => {
           <div className="flex flex-wrap gap-3">
             <span className="bg-white/15 backdrop-blur text-white px-4 py-1.5 rounded-full text-sm font-semibold flex items-center gap-2"><Clock className="w-4 h-4" />{course.duration}</span>
             <span className="bg-white/15 backdrop-blur text-white px-4 py-1.5 rounded-full text-sm font-semibold flex items-center gap-2"><Award className="w-4 h-4" />{course.level}</span>
-            <span className="bg-gold text-navy px-4 py-1.5 rounded-full text-sm font-bold flex items-center gap-2"><Star className="w-4 h-4 fill-navy" />3 Free Lessons</span>
+            <span className="bg-gold text-navy px-4 py-1.5 rounded-full text-sm font-bold flex items-center gap-2"><Star className="w-4 h-4 fill-navy" />Introductory Lessons</span>
           </div>
         </div>
         <Link className="absolute top-6 left-6 bg-white/20 backdrop-blur text-white px-4 py-2 rounded-xl flex items-center gap-2 hover:bg-white/30 transition font-semibold text-sm" to={'/courses'}>
@@ -1804,7 +1804,7 @@ const CourseDetailPage = ({ COURSES_DETAILED, navigateTo, setShowPopup }) => {
             <p className="text-white/70 mb-8 text-lg">{course.cta}</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => setShowPopup(true)} className="bg-gold text-navy px-12 py-4 rounded-xl font-black text-xl hover:scale-105 transition shadow-2xl">
-                Book 3 Free Lessons
+                Ask About Introductory Lessons
               </button>
               <a href="https://wa.me/923350277160" target="_blank" rel="noopener noreferrer" className="bg-white/10 border-2 border-white/20 px-12 py-4 rounded-xl font-black text-xl text-white hover:bg-white/20 transition flex items-center justify-center gap-3">
                 <MessageCircle className="w-6 h-6" /> WhatsApp Us
@@ -2096,7 +2096,7 @@ const ContactPage = ({ handleSubmit, formStatus, courses, navigateTo }) => (
   <div className="min-h-screen bg-offwhite">
     <Helmet>
       <title>Contact Us | Book Your Free Quran Trial Class</title>
-      <meta name="description" content="Get in touch with us to start your Quran learning journey. Book 3 free trial classes today!" />
+      <meta name="description" content="Contact Almaas Online Quran Academy to ask about Quran courses, introductory lessons, fees and available class arrangements." />
       <link rel="canonical" href="https://www.almaasonlinequranacademy.online/contact" />
     </Helmet>
     {/* Page Header */}
@@ -2137,7 +2137,7 @@ const ContactPage = ({ handleSubmit, formStatus, courses, navigateTo }) => (
           <div className="bg-white p-8 md:p-12 rounded-[40px] shadow-2xl border border-navy/5">
             <div className="mb-10">
               <h2 className="text-3xl font-black text-navy mb-2">Send a Message</h2>
-              <p className="text-darkgray">Ask about the three free lessons or send us your questions.</p>
+              <p className="text-darkgray">Ask about introductory lessons or send us your questions.</p>
             </div>
 
             <form onSubmit={handleSubmit} className="space-y-6">
@@ -2252,7 +2252,7 @@ const TermsConditionsPage = () => (
         <section>
           <h2 className="text-2xl font-bold text-navy mb-4 border-b-2 border-gold/20 pb-2">1. Enrollment & Trial Period</h2>
           <ul className="list-disc ml-6 space-y-2">
-            <li><strong>Introductory lessons:</strong> The website advertises three free introductory lessons. Confirm current availability, eligibility, lesson duration and any conditions with the academy before relying on the offer.</li>
+            <li><strong>Introductory lessons:</strong> Ask the academy whether an introductory lesson is currently available. Confirm eligibility, lesson duration and any conditions before booking.</li>
             <li><strong>Fees:</strong> Confirm the current fee, currency, payment schedule, included lessons and payment recipient in writing before making a payment.</li>
           </ul>
         </section>
@@ -2341,7 +2341,7 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
                 <div className="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-xl backdrop-blur-sm border border-white/10"><CreditCard className="w-5 h-5 text-gold" /> <span>Ask about available payment options</span></div>
               </div>
               <div className="flex flex-col sm:flex-row gap-4">
-                <button onClick={() => setShowPopup(true)} className="bg-gold text-navy px-8 py-4 rounded-xl font-black text-xl hover:scale-105 transition shadow-2xl">Try Three Free Lessons</button>
+                <button onClick={() => setShowPopup(true)} className="bg-gold text-navy px-8 py-4 rounded-xl font-black text-xl hover:scale-105 transition shadow-2xl">Ask About Introductory Lessons</button>
                 <a href="https://wa.me/923350277160" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 bg-green-600 text-white px-8 py-4 rounded-xl font-black text-xl hover:scale-105 transition shadow-2xl">
                   <MessageCircle className="w-6 h-6" /> WhatsApp Us
                 </a>
@@ -2413,7 +2413,7 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
                   {plan.features.map((f, i) => <li key={i} className="flex items-center gap-2 text-darkgray text-sm"><CheckCircle className="w-4 h-4 text-gold" /> {f}</li>)}
                   <li className="flex items-center gap-2 text-darkgray text-sm font-bold"><Clock className="w-4 h-4 text-navy" /> Confirm available time slots</li>
                 </ul>
-                <button onClick={() => setShowPopup(true)} className="w-full py-4 rounded-xl font-black bg-navy text-white mt-auto hover:bg-gold hover:text-navy transition-colors">Ask About Three Free Lessons</button>
+                <button onClick={() => setShowPopup(true)} className="w-full py-4 rounded-xl font-black bg-navy text-white mt-auto hover:bg-gold hover:text-navy transition-colors">Ask About Introductory Lessons</button>
               </div>
             ))}
           </div>
@@ -2502,7 +2502,7 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
             onClick={() => setShowPopup(true)}
             className="w-full bg-gold text-navy py-4 rounded-xl font-black text-lg shadow-2xl flex items-center justify-center gap-2 animate-bounce border-2 border-navy/10"
           >
-            <Star className="w-5 h-5 fill-current" /> Try Three Free Lessons
+            <Star className="w-5 h-5 fill-current" /> Ask About Introductory Lessons
           </button>
         </div>
       </div>
@@ -2527,7 +2527,7 @@ const RamadanPage = ({ navigateTo, setShowPopup }) => {
           <p className="text-xl text-white/80 mb-12 max-w-2xl mx-auto italic font-medium">Build a consistent Quran learning routine during Ramadan with focused lessons in recitation, memorization and understanding.</p>
 
           <button onClick={() => setShowPopup(true)} className="bg-gold text-navy px-8 py-4 md:px-12 md:py-5 rounded-xl font-black text-xl md:text-2xl hover:scale-105 transition shadow-2xl flex items-center gap-3 mx-auto">
-            Book Ramadan Free Trial
+            Enquire About Ramadan Lessons
           </button>
         </div>
 
@@ -2542,8 +2542,8 @@ const RamadanPage = ({ navigateTo, setShowPopup }) => {
             </ul>
           </div>
           <div className="bg-white p-8 rounded-2xl border border-navy/5 shadow-sm">
-            <h3 className="text-2xl font-black text-navy mb-4">Eid Quran Competitions</h3>
-            <p className="text-darkgray mb-6">Showcase your progress and win prizes in our annual Quran competition held towards the end of Ramadan.</p>
+            <h3 className="text-2xl font-black text-navy mb-4">Community Learning Activities</h3>
+            <p className="text-darkgray mb-6">Contact the academy to ask whether any Quran learning activities or community events are planned during Ramadan or Eid.</p>
             <ul className="space-y-4">
               <li className="flex items-center gap-3 text-sm font-medium"><CheckCircle className="w-5 h-5 text-gold flex-shrink-0" /> Categories for all age groups</li>
             </ul>
@@ -2584,12 +2584,12 @@ const QuickChat = ({ navigateTo, setShowPopup, isOpen, onToggle }) => {
         {
           category: 'demo',
           patterns: ['demo', 'trial', 'free', 'test', 'how to join', 'how to start', 'register', 'enroll'],
-          response: "Starting is easy! We offer **3 Free Lessons** with no commitment. You can click the 'Book Free Demo' button at the top of the chat, fill out our contact form, or message us on WhatsApp to schedule your first session today."
+          response: "To get started, contact the academy through the enquiry form or WhatsApp. Ask whether an introductory lesson is currently available, and confirm its duration, eligibility and scheduling before booking."
         },
         {
           category: 'pricing',
           patterns: ['price', 'fee', 'charge', 'cost', 'pay', 'package', 'monthly', 'dollar'],
-          response: "Our pricing is very affordable. Standard plans start from **$25/month** (2 days/week). We also have plans for 3 days ($35/mo) and 5 days ($50/mo). We offer special discounts for multiple family members! Would you like me to guide you to the Pricing page?"
+          response: "Fees depend on the selected course and lesson arrangement. Please visit the Pricing page or contact the academy for current fees, currency, lesson frequency and payment terms before making a payment."
         },
         {
           category: 'courses',
