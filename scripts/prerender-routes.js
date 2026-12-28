@@ -106,21 +106,57 @@ function replaceProperty(html, property, content) {
   return pattern.test(html) ? html.replace(pattern, tag) : html.replace("</head>", "  " + tag + "\n</head>");
 }
 
-function renderFallback(page) {
-  const links = [
+function renderFallback(page, route, routeMetadata) {
+  const primaryLinks = [
+    ["/", "Home"],
     ["/courses", "Explore Quran courses"],
     ["/pricing", "View class pricing"],
     ["/faq", "Read frequently asked questions"],
     ["/blogs", "Read Quran learning articles"],
     ["/contact", "Contact the academy"]
   ];
+  let contextualLinks = [];
+
+  if (route === "/") {
+    contextualLinks = Array.from(routeMetadata.entries())
+      .filter(function (entry) { return /^\/(usa|uk|uae|quran-classes-canada|quran-classes-australia)$/.test(entry[0]); })
+      .map(function (entry) { return [entry[0], entry[1].heading]; });
+  } else if (route === "/courses") {
+    contextualLinks = Array.from(routeMetadata.entries())
+      .filter(function (entry) { return entry[0].startsWith("/courses/"); })
+      .map(function (entry) { return [entry[0], entry[1].heading]; });
+  } else if (route === "/blogs") {
+    contextualLinks = Array.from(routeMetadata.entries())
+      .filter(function (entry) { return entry[0].startsWith("/blog/"); })
+      .map(function (entry) { return [entry[0], entry[1].heading]; });
+  } else if (route.startsWith("/courses/")) {
+    contextualLinks = Array.from(routeMetadata.entries())
+      .filter(function (entry) { return entry[0].startsWith("/courses/") && entry[0] !== route; })
+      .slice(0, 5)
+      .map(function (entry) { return [entry[0], entry[1].heading]; });
+  } else if (route.startsWith("/blog/")) {
+    contextualLinks = [["/blogs", "All Quran learning articles"], ["/courses", "Explore Quran courses"]];
+  } else if (/^\/(usa|uk|uae|quran-classes-canada|quran-classes-australia)$/.test(route)) {
+    contextualLinks = Array.from(routeMetadata.entries())
+      .filter(function (entry) { return /^\/(usa|uk|uae|quran-classes-canada|quran-classes-australia)$/.test(entry[0]) && entry[0] !== route; })
+      .map(function (entry) { return [entry[0], entry[1].heading]; });
+  }
+
+  const links = primaryLinks.concat(contextualLinks);
   const list = links.map(function (item) {
-    return '<li><a href="' + item[0] + '">' + item[1] + "</a></li>";
+    return '<li><a href="' + item[0] + '">' + escapeHtml(item[1]) + "</a></li>";
   }).join("");
+  const sectionTitle = route === "/courses" ? "Browse individual courses" :
+    route === "/blogs" ? "Browse individual articles" :
+    route === "/" ? "Explore classes by region" :
+    route.startsWith("/courses/") ? "Related Quran courses" :
+    route.startsWith("/blog/") ? "Continue learning" :
+    "Explore more learning options";
+
   return '<main class="seo-prerender" style="max-width:900px;margin:8rem auto 3rem;padding:2rem 1.25rem;font-family:Arial,sans-serif;line-height:1.65;color:#1f2937">' +
     '<h1 style="font-size:2rem;line-height:1.2;margin:0 0 1rem">' + escapeHtml(page.heading) + "</h1>" +
     '<p style="font-size:1.05rem;margin:0 0 1.5rem">' + escapeHtml(page.description) + "</p>" +
-    '<nav aria-label="Explore Almaas Academy pages"><ul style="display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;padding-left:1.25rem">' + list + "</ul></nav>" +
+    '<nav aria-label="Explore Almaas Academy pages"><h2 style="font-size:1.25rem;margin:1rem 0 .5rem">' + sectionTitle + '</h2><ul style="display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;padding-left:1.25rem">' + list + "</ul></nav>" +
     '<p style="margin-top:1.5rem">Almaas Online Quran Academy offers online learning options for children and adults. Contact the academy to confirm course details and suitable class arrangements.</p>' +
     "</main>";
 }
@@ -160,7 +196,7 @@ function main() {
       html = html.replace("</head>", "  " + canonicalTag + "\n</head>");
     }
 
-    html = html.replace('<div id="root"></div>', '<div id="root">' + renderFallback(page) + "</div>");
+    html = html.replace('<div id="root"></div>', '<div id="root">' + renderFallback(page, route, routeMetadata) + "</div>");
     const outputDir = route === "/" ? BUILD_DIR : path.join(BUILD_DIR, route.replace(/^\/+/, ""));
     fs.mkdirSync(outputDir, { recursive: true });
     fs.writeFileSync(path.join(outputDir, "index.html"), html, "utf8");
