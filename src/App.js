@@ -2416,7 +2416,7 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
               </p>
               <div className="flex flex-wrap gap-4 mb-10">
                 <div className="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-xl backdrop-blur-sm border border-white/10"><Globe className="w-5 h-5 text-gold" /> <span>Local Time: {currentRegion.timezones}</span></div>
-                <div className="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-xl backdrop-blur-sm border border-white/10"><CreditCard className="w-5 h-5 text-gold" /> <span>Payment via {currentRegion.paymentMethods}</span></div>
+                <div className="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-xl backdrop-blur-sm border border-white/10"><CreditCard className="w-5 h-5 text-gold" /> <span>Ask about available payment options</span></div>
               </div>
               <div className="flex flex-col sm:flex-row gap-4">
                 <button onClick={() => setShowPopup(true)} className="bg-gold text-navy px-8 py-4 rounded-xl font-black text-xl hover:scale-105 transition shadow-2xl">Try Three Free Lessons</button>
@@ -2478,8 +2478,8 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
       <div className="py-24 px-4 bg-offwhite">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-5xl font-black text-navy mb-4">Affordable Pricing for {currentRegion.name}</h2>
-            <p className="text-darkgray text-lg">Premium Quran education at competitive rates in {currentRegion.currency}</p>
+            <h2 className="text-3xl md:text-5xl font-black text-navy mb-4">Online Quran Class Plans for {currentRegion.name}</h2>
+            <p className="text-darkgray text-lg">Review the available one-to-one lesson schedules and monthly plan options.</p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {pricingPlans.slice(0, 3).map((plan, idx) => (
@@ -2491,7 +2491,7 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
                   {plan.features.map((f, i) => <li key={i} className="flex items-center gap-2 text-darkgray text-sm"><CheckCircle className="w-4 h-4 text-gold" /> {f}</li>)}
                   <li className="flex items-center gap-2 text-darkgray text-sm font-bold"><Clock className="w-4 h-4 text-navy" /> {currentRegion.timezones} Adjusted</li>
                 </ul>
-                <button onClick={() => setShowPopup(true)} className="w-full py-4 rounded-xl font-black bg-navy text-white mt-auto hover:bg-gold hover:text-navy transition-colors">Start Free Trial in {currentRegion.name}</button>
+                <button onClick={() => setShowPopup(true)} className="w-full py-4 rounded-xl font-black bg-navy text-white mt-auto hover:bg-gold hover:text-navy transition-colors">Book Three Free Lessons</button>
               </div>
             ))}
           </div>
@@ -2559,16 +2559,16 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
             <h2 className="text-3xl font-black text-navy mb-12 text-center underline decoration-gold/30">Common Questions from Parents & Students</h2>
             <div className="grid md:grid-cols-2 gap-8">
               <div className="bg-white p-8 rounded-2xl shadow-sm border border-navy/5">
-                <h3 className="text-xl font-bold text-navy mb-4">What are the best online Quran classes for kids in the {currentRegion.name}?</h3>
-                <p className="text-darkgray leading-relaxed text-sm">Almaas Academy offers online Quran lessons for children in the {currentRegion.name}, with one-to-one learning and an approach designed for younger students.</p>
+                <h3 className="text-xl font-bold text-navy mb-4">What can children learn in one-to-one online Quran classes in {currentRegion.name}?</h3>
+                <p className="text-darkgray leading-relaxed text-sm">Children can ask about beginner Qaida, Quran reading, Tajweed and memorization lessons. The academy can discuss the learner’s current level and suitable course before enrollment.</p>
               </div>
               <div className="bg-white p-8 rounded-2xl shadow-sm border border-navy/5">
                 <h3 className="text-xl font-bold text-navy mb-4">How do I schedule Quran lessons around school hours in {currentRegion.timezones}?</h3>
                 <p className="text-darkgray leading-relaxed text-sm">Contact the academy to discuss available class times around school or work in your {currentRegion.timezones} time zone.</p>
               </div>
               <div className="bg-white p-8 rounded-2xl shadow-sm border border-navy/5">
-                <h3 className="text-xl font-bold text-navy mb-4">Can adults start learning Quran from the basics in the {currentRegion.name}?</h3>
-                <p className="text-darkgray leading-relaxed text-sm">Yes, we have specialized 'New Muslim' and beginner courses designed specifically for adults in the {currentRegion.name} who wish to start their journey from Noorani Qaida.</p>
+                <h3 className="text-xl font-bold text-navy mb-4">Can adults start learning Quran from the basics in {currentRegion.name}?</h3>
+                <p className="text-darkgray leading-relaxed text-sm">Adults can enquire about beginner Qaida and Quran reading lessons. The academy can discuss the learner’s starting level, learning goals and suitable class arrangement.</p>
               </div>
             </div>
           </div>
