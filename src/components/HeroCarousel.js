@@ -353,7 +353,7 @@ export default function HeroCarousel({ setShowPopup, navigateTo }) {
                             <div style={{ display: 'flex', alignItems: 'center', gap: '10px', justifyContent: 'center' }}>
                                 <span style={{ color: '#C5A059', fontSize: '1.05rem', letterSpacing: '-1px' }}>★★★★★</span>
                                 <span style={{ color: 'rgba(253,251,247,0.60)', fontSize: '0.78rem', fontWeight: 600 }}>
-                                    Expert teachers &nbsp;•&nbsp; Flexible timings &nbsp;•&nbsp; 24/7 worldwide
+                                    One-to-one Quran lessons &nbsp;•&nbsp; Flexible timings &nbsp;•&nbsp; Worldwide online learning
                                 </span>
                             </div>
                         </div>
