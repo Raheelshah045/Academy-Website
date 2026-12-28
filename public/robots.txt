@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Sitemaps
-Sitemap: https://almaasonlinequranacademy.online/sitemap.xml
+Sitemap: https://www.almaasonlinequranacademy.online/sitemap.xml
