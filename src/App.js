@@ -3017,9 +3017,12 @@ const AlmaasQuranAcademy = () => {
     } else if (path === '/contact') {
       title = "Contact Us | Book Your Free Quran Trial Class";
       description = "Get in touch with us to start your Quran learning journey. Book 3 free trial classes today!";
-    } else if (path.startsWith('/quran-classes-')) {
-      title = `Online Quran Classes in ${selectedRegion} | Expert Teachers available in ${selectedRegion}`;
-      description = `Join Almaas Academy for online Quran classes in ${selectedRegion}. One-on-one sessions, flexible timings for ${selectedRegion} time zones, and affordable pricing in local currency.`;
+    } else if (path.startsWith('/quran-classes-canada')) {
+      title = REGION_CONFIGS.Canada.seoTitle;
+      description = REGION_CONFIGS.Canada.seoDesc;
+    } else if (path.startsWith('/quran-classes-australia')) {
+      title = REGION_CONFIGS.Australia.seoTitle;
+      description = REGION_CONFIGS.Australia.seoDesc;
     }
 
     document.title = title;
