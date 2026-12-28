@@ -133,7 +133,7 @@ const COURSES = [
 
 const FAQS = [
   { q: "What are the best online Quran classes for kids in the USA?", a: "When comparing online Quran classes, ask about the assigned teacher’s Tajweed training, lesson format, available class times and how progress is discussed with parents. Contact Almaas Academy to confirm which arrangements are currently available for your time zone." },
-  { q: "Is learning Quran online effective for adults in Dubai?", a: "Absolutely. Our online platform provides high-quality video and audio, making it feel like the teacher is right next to you. For busy professionals in UAE, we offer flexible timings that work around work schedules and GST time zones." },
+  { q: "Is learning Quran online effective for adults in Dubai?", a: "Online lessons allow learners to connect with a teacher remotely. Contact the academy to confirm available class times, lesson format and whether the arrangements suit your schedule." },
   { q: "What is the best way to choose an online Quran academy?", a: "Look for clear course information, teacher credentials you can verify, transparent fees, and class arrangements that suit your needs. Ask the academy about the assigned teacher and teaching approach before enrolling." },
   { q: "Who can enroll in our online Quran lessons?", a: "The academy lists Quran learning options for children aged 4 and above and for adults. Contact the academy to discuss the learner’s age, current level and suitable course." },
   { q: "How do I schedule classes around my UK school or work hours?", a: "Class times can be discussed around your preferred days and local time zone. Contact the academy with your availability to confirm suitable slots." },
@@ -1092,7 +1092,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
         <meta name="robots" content="index, follow" />
         <meta name="keywords" content="Online Quran Academy, Learn Quran Online, Best Online Quran Classes, Online Quran Tutor, Quran Teaching Online, Quran Classes for Kids, Quran Classes for Adults, One-on-One Quran Lessons, Professional Quran Teacher, Online Quran School, Live Quran Classes, Affordable Quran Classes" />
         <meta property="og:title" content="Online Quran Academy | One-to-One Quran Lessons with Tajweed" />
-        <meta property="og:description" content="Join Almaas Online Quran Academy for one-to-one online Quran lessons with Tajweed for children and adults. Explore Quran reading, Hifz, Islamic studies and Arabic learning, with flexible online sessions." />
+        <meta property="og:description" content="Join Almaas Online Quran Academy for one-to-one online Quran lessons with Tajweed for children and adults. Explore Quran reading, Hifz, Islamic studies and Arabic learning. Contact the academy to confirm available class arrangements." />
         <meta property="og:image" content="https://www.almaasonlinequranacademy.online/images/almaas-online-quran-academy-logo.webp" />
         <meta property="og:url" content="https://www.almaasonlinequranacademy.online/" />
 
@@ -1115,7 +1115,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-3xl font-black text-navy mb-6">About Almaas Online Quran Academy</h2>
           <p className="text-darkgray text-lg leading-relaxed mb-6">
-            Welcome to Almaas Online Academy, the leading <strong>Low Cost Online Quran Academy</strong>. We provide professional and <strong>Affordable Quran Classes</strong> for students of all ages. Whether you are a beginner looking to <strong>Learn Quran Online</strong> with Tajweed or seeking <strong>Flexible Timings Quran Classes</strong>, our teachers are here to help you work towards your learning goals from the comfort of your home via <strong>Microsoft Teams</strong>.
+            Almaas Online Quran Academy lists one-to-one online learning options for children and adults, including Qaida, Quran reading, Tajweed, memorisation and Islamic studies. Contact the academy to confirm the current course details, teaching platform, fees and available class times before enrolling.
           </p>
 
           <details className="group">
@@ -1479,7 +1479,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
             <h2 className="text-4xl md:text-6xl font-black mb-8 leading-tight">Start Your Quran Learning Journey Today</h2>
             <p className="text-xl mb-12 opacity-80 leading-relaxed">Explore one-to-one online Quran lessons for children and adults, including options such as Quran reading, Tajweed, and Hifz.</p>
             <div className="flex flex-col md:flex-row gap-6 justify-center">
-              <button onClick={() => setShowPopup(true)} className="bg-gold text-navy px-12 py-5 rounded-2xl font-black text-2xl hover:scale-105 transition shadow-2xl">Book Three Free Lessons</button>
+              <button onClick={() => setShowPopup(true)} className="bg-gold text-navy px-12 py-5 rounded-2xl font-black text-2xl hover:scale-105 transition shadow-2xl">Ask About Three Free Lessons</button>
               <a href="https://wa.me/923350277160" target="_blank" rel="noopener noreferrer" className="bg-white/10 border-2 border-white/20 px-12 py-5 rounded-2xl font-black text-2xl hover:bg-white/20 transition flex items-center justify-center gap-3"><MessageCircle className="w-8 h-8" /> WhatsApp Us</a>
             </div>
           </div>
@@ -2324,7 +2324,7 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
     <div className="min-h-screen bg-offwhite">
       <Helmet>
         <title>{currentRegion.seoTitle || `Online Quran Classes in ${currentRegion.name} | Almaas Academy`}</title>
-        <meta name="description" content={currentRegion.seoDesc || `Join Almaas Academy for online Quran classes in ${currentRegion.name}. Flexible timings and teachers.`} />
+        <meta name="description" content={currentRegion.seoDesc || `Join Almaas Academy for online Quran classes in ${currentRegion.name}. Contact the academy to confirm current course and class arrangements.`} />
         <link rel="canonical" href={`https://www.almaasonlinequranacademy.online/${currentRegion.slug}/`} />
 
         {/* Advanced Hreflang Implementation */}
@@ -2483,7 +2483,7 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
                 </button>
                 {activeFaq === idx && (
                   <div className="p-6 bg-navy/5 border-t-2 border-white text-darkgray leading-relaxed">
-                    {faq.a.replace('available worldwide', `available in ${currentRegion.name}`).replace('local time zone', `${currentRegion.timezones} time zone`)}
+                    {faq.a}
                   </div>
                 )}
               </div>
@@ -2915,7 +2915,7 @@ const AlmaasQuranAcademy = () => {
   // SEO & Meta Title Management
   useEffect(() => {
     let title = "Online Quran Academy | One-to-One Quran Lessons with Tajweed";
-    let description = "Join Almaas Online Quran Academy for one-to-one online Quran lessons with Tajweed for children and adults. Explore Quran reading, Hifz, Islamic studies and Arabic learning, with flexible online sessions.";
+    let description = "Join Almaas Online Quran Academy for one-to-one online Quran lessons with Tajweed for children and adults. Explore Quran reading, Hifz, Islamic studies and Arabic learning, Contact the academy to confirm available class arrangements.";
 
     const path = location.pathname;
 
