@@ -16,9 +16,9 @@ const supabase = (SUPABASE_URL && SUPABASE_KEY) ? createClient(SUPABASE_URL, SUP
 // --- STATIC DATA ---
 const TAGLINES = [
   "Master Quran Recitation with Tajweed",
-  "The Best Place to Start Your Quran Journey",
+  "A Place to Begin Your Quran Learning Journey",
   "One-to-One Quran Lessons for Kids and Adults",
-  "Flexible Timings for Your Busy Schedule",
+  "Ask About Available Quran Lesson Times",
   "Learn with Precision, Love with Passion"
 ];
 
@@ -1087,7 +1087,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
     <div className="min-h-screen">
       <Helmet>
         <title>Online Quran Academy | One-to-One Quran Lessons with Tajweed</title>
-        <meta name="description" content="Join Almaas Online Quran Academy for one-to-one online Quran lessons with Tajweed for children and adults. Explore Quran reading, Hifz, Islamic studies and Arabic learning, with flexible online sessions." />
+        <meta name="description" content="Join Almaas Online Quran Academy for one-to-one online Quran lessons with Tajweed for children and adults. Explore Quran reading, Hifz, Islamic studies and Arabic learning. Contact the academy to confirm available class arrangements." />
         <link rel="canonical" href="https://www.almaasonlinequranacademy.online/" />
         <meta name="robots" content="index, follow" />
         <meta name="keywords" content="Online Quran Academy, Learn Quran Online, Best Online Quran Classes, Online Quran Tutor, Quran Teaching Online, Quran Classes for Kids, Quran Classes for Adults, One-on-One Quran Lessons, Professional Quran Teacher, Online Quran School, Live Quran Classes, Affordable Quran Classes" />
