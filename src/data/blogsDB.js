@@ -47,7 +47,7 @@ const BLOGS = [
     image: "/images/blog-benefits-quran.webp",
     date: "Feb 15, 2026",
     seoDesc: "Explore spiritual and practical reflections on Quran learning, with selected Quranic verses and hadith references. Read about recitation, study and teaching the Quran.",
-    excerpt: "The Quran is not just a book — it is the divine guidance sent by Allah ﷻ for all of humanity. Discover the profound eternal and worldly rewards...",
+    excerpt: "The Quran is central to Muslim belief and practice. Explore selected reflections on recitation, learning, memorisation and teaching.",
     content: paragraphs,
     faqs: [
       { q: "Is learning Quran online effective for beginners?", a: "Yes, online classes provide 1-on-1 attention, which is often more effective than traditional crowded classrooms for individual progress." },
@@ -61,7 +61,7 @@ const BLOGS = [
     image: "/images/blog-tajweed-tips.webp",
     date: "Feb 12, 2026",
     seoDesc: "Explore Tajweed study ideas, Arabic articulation points and practical ways to review Quran recitation with a teacher.",
-    excerpt: "Reciting the Quran is not merely about reading Arabic text; it is about echoing the divine words exactly as they were revealed to the Prophet Muhammad ﷺ.",
+    excerpt: "Tajweed is the study of rules that guide accurate Quran recitation. Explore pronunciation, articulation and practical ways to review recitation with a teacher.",
     content: [
       { type: "p", text: "Reciting the Quran is not merely about reading Arabic text; it is about echoing the divine words exactly as they were revealed to the Prophet Muhammad ﷺ. This science is known as Tajweed. For many, especially those living in Western countries or non-Arabic speaking environments, mastering Tajweed can feel like a mountain to climb." },
       { type: "p", text: "With guided practice, learners can work on clearer articulation and more accurate recitation. The pace of improvement depends on starting level, feedback and regular practice. This guide shares general study ideas; a qualified teacher can assess individual pronunciation." },
@@ -197,8 +197,8 @@ const BLOGS = [
     title: "How to Choose the Best Online Quran Academy (Parent's Guide): Your 10-Point Checklist",
     image: "/images/blog-choose-academy.webp",
     date: "March 5, 2026",
-    seoDesc: "Choosing the right Quran school is critical for your child's success. Learn the 10 key factors every parent must check before enrolling.",
-    excerpt: "Choosing an online Quran academy is one of the most important decisions you will make for your child's spiritual education. This guide serves as your ultimate checklist.",
+    seoDesc: "Compare Quran learning providers by asking about course content, teacher training, safeguarding, lesson format, fees and communication.",
+    excerpt: "Choosing an online Quran academy is an important decision for families. This guide offers questions to ask about teaching, course content and enrolment arrangements.",
     content: [
       { type: "p", text: "Choosing an online Quran academy is one of the most important decisions you will make for your child's spiritual education. In an era where hundreds of platforms claim to be the best, how do you find the truly elite Online Quran classes for kids?" },
       { type: "p", text: "This guide serves as your ultimate checklist to ensure your child receives an education that is authentic, engaging, and spiritually sound." },
@@ -240,8 +240,8 @@ const BLOGS = [
     title: "The Ultimate Guide to Learning Quran for Adults: It is Never Too Late to Start Your Journey",
     image: "/images/blog-adult-quran.webp",
     date: "March 8, 2026",
-    seoDesc: "Adults often hesitate to start learning Quran from basics. Our exhaustive guide shows you why it's never too late and provides a step-by-step roadmap for success.",
-    excerpt: "It is never too late to learn the Book of Allah. This guide is tailored specifically for the challenges and strengths of adult learners, offering a path to fluency regardless of age.",
+    seoDesc: "Adults can begin Quran learning at different stages of life. Explore practical starting points, study habits and ways to discuss a suitable lesson plan.",
+    excerpt: "It is possible to begin Quran learning as an adult. This guide discusses common starting points, practice ideas and questions to ask a teacher.",
     content: [
       { type: "p", text: "Many adults feel shy or think it's 'too late' to learn Quran from scratch. In reality, adult learners often have better focus and dedication than children. Whether you want to learn [Quran Reading](/courses/quran-reading) or master Tajweed, we have a path for you." },
       { type: "h2", text: "1. Overcoming the Psychological Barrier: Age is Just a Number" },
@@ -277,8 +277,8 @@ const BLOGS = [
     title: "How to Choose the Best Online Quran Tutor in Canada: A Guide for Muslim Families",
     image: "/images/blog-canada-tutor.webp",
     date: "March 11, 2026",
-    seoDesc: "Finding a qualified Quran teacher in Canada involves more than just a simple search. Learn the key factors—from Ijazah to time-zone flexibility—to ensure your child's success.",
-    excerpt: "Finding the right mentor for your child's spiritual journey is a significant responsibility for Muslim parents in Canada. This guide breaks down exactly what to look for in a professional tutor.",
+    seoDesc: "Families in Canada can use this guide to ask about Quran teacher training, relevant credentials, lesson arrangements and communication before enrolling.",
+    excerpt: "This guide suggests questions parents can ask about a tutor’s relevant training, teaching approach, communication and available lesson times.",
     content: [
       { type: "p", text: "Finding the right mentor for your child's spiritual journey is a significant responsibility for Muslim parents in Canada. With so many options available, how do you ensure you are choosing a qualified [Online Quran Tutor](/contact)? Here is our expert guide for Canadian families." },
       { type: "h2", text: "1. Look for Certified Professionals (Ijazah)" },
@@ -312,7 +312,7 @@ const BLOGS = [
     image: "/images/blog-tajweed-western-kids.webp",
     date: "March 12, 2026",
     seoDesc: "Learn why Tajweed matters for accurate Quran recitation and explore ways families can support children who are learning outside Arabic-speaking environments.",
-    excerpt: "For Muslim children growing up in the West, connecting with the Quran in its original form is vital for preserving their faith and identity. Tajweed is the key that unlocks this connection.",
+    excerpt: "Tajweed helps learners practise accurate Quran recitation. This article explores why pronunciation matters and how families can support children who are learning outside Arabic-speaking environments.",
     content: [
       { type: "p", text: "For Muslim children growing up in Western countries like the USA, UK, and Canada, connecting with the Quran in its original form is vital. [Learning Tajweed](/courses/tajweed-rules) is not just about pronunciation; it's about preserving a sacred tradition in an environment where Arabic is not the primary language." },
       { type: "h2", text: "1. Preserving Traditional Recitation in a Non-Arabic Environment" },
@@ -343,8 +343,8 @@ const BLOGS = [
     title: "Struggling with Time? How to Balance Secular Education and Quranic Studies Effectively",
     image: "/images/blog-time-management.webp",
     date: "March 31, 2026",
-    seoDesc: "Discover 7 effective time management strategies for Muslim students to balance school and Quranic studies without feeling overwhelmed.",
-    excerpt: "Muslim students often find themselves caught in a tug-of-war between school and Quranic studies. This guide provides a roadmap to excelling in both.",
+    seoDesc: "Explore practical ways Muslim students and families can plan schoolwork, Quran study, rest and other responsibilities.",
+    excerpt: "Balancing school and Quran study can require planning and realistic routines. This guide shares ideas that families can adapt to their circumstances.",
     content: [
       { type: "p", text: "In today’s fast-paced world, Muslim students often find themselves caught in a tug-of-war between two worlds: the demanding requirements of secular education (school, exams, and extracurriculars) and the spiritual obligation of Quranic studies (Tilawat, Hifz, and Tajweed)." },
       { type: "p", text: "Many parents and students ask, \"Is it possible to excel in both?\" The answer is a resounding yes. In fact, integrating the Quran into your daily routine doesn’t take away from your time—it brings Barakah (blessing) into it." },
