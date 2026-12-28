@@ -1198,10 +1198,10 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
             
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-10 relative z-10">
               {[
-                { num: "01", title: "Register for Free", desc: "Fill the quick form for your Free Trial Quran Session", icon: UserPlus },
-                { num: "02", title: "Teams Setup", desc: "Our team helps you setup Microsoft Teams easily at home", icon: BookOpen },
-                { num: "03", title: "Pick Your Plan", desc: "Choose from our Highly Affordable Quran Classes", icon: Clock },
-                { num: "04", title: "Start Learning", desc: "Begin your one-to-one personalized Quran Class", icon: Star }
+                { num: "01", title: "Send an Enquiry", desc: "Share your course interest and preferred class times", icon: UserPlus },
+                { num: "02", title: "Confirm Lesson Details", desc: "Ask about the teaching platform, lesson format and assigned teacher", icon: BookOpen },
+                { num: "03", title: "Confirm Fees & Schedule", desc: "Review current fees, payment terms and available class times before enrolling", icon: Clock },
+                { num: "04", title: "Begin Learning", desc: "Start lessons after the arrangements are confirmed", icon: Star }
               ].map((step, idx) => {
                 const Icon = step.icon;
                 return (
