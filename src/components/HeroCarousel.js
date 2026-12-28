@@ -32,7 +32,7 @@ const SLIDES = [
         label: 'Connect With Quran',
         heading: 'Recite the Word of Allah\nWith Beauty & Precision',
         subtext: 'Master Tajweed. Memorize Quran. Understand its meaning. Begin your spiritual journey today.',
-        ctaPrimary: { text: 'Get 3 Free Classes', action: 'popup' },
+        ctaPrimary: { text: 'Get Three Free Lessons', action: 'popup' },
         ctaSecondary: { text: 'Our Courses', action: 'courses' },
         lazy: true,
     },
@@ -349,11 +349,10 @@ export default function HeroCarousel({ setShowPopup, navigateTo }) {
                                 </button>
                             </div>
 
-                            {/* Trust badge */}
+                            {/* Service summary */}
                             <div style={{ display: 'flex', alignItems: 'center', gap: '10px', justifyContent: 'center' }}>
-                                <span style={{ color: '#C5A059', fontSize: '1.05rem', letterSpacing: '-1px' }}>★★★★★</span>
                                 <span style={{ color: 'rgba(253,251,247,0.60)', fontSize: '0.78rem', fontWeight: 600 }}>
-                                    One-to-one Quran lessons &nbsp;•&nbsp; Flexible timings &nbsp;•&nbsp; Worldwide online learning
+                                    One-to-one Quran lessons &nbsp;•&nbsp; Discuss available class times &nbsp;•&nbsp; Online learning
                                 </span>
                             </div>
                         </div>
