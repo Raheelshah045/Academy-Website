@@ -31,9 +31,9 @@ const REGION_CONFIGS = {
     timezones: 'EST/PST',
     paymentMethods: 'Stripe/PayPal',
     multiplier: 1.25,
-    h1: "Best Online Quran Academy USA",
-    seoTitle: "Best Online Quran Academy USA | Online Quran Teacher New York & Texas",
-    seoDesc: "Searching for the best online Quran classes for kids in the USA? We offer 1-on-1 sessions for New York, Texas, California & Chicago with expert tutors. 3-day free trial!",
+    h1: "Online Quran Classes in the USA for Kids & Adults",
+    seoTitle: "Online Quran Classes in USA | 1-on-1 Quran Tutors for Kids & Adults",
+    seoDesc: "Learn Quran online in the USA with one-to-one classes for children and adults. Choose flexible lesson times aligned with US time zones and start with a 3-day free trial.",
     keywords: ["online quran academy usa", "learn quran online usa", "hifz classes online usa", "online quran classes for kids in usa with tajweed", "best online quran tutor new york", "affordable quran classes monthly fee usd", "Online Quran Academy USA", "Online Quran Teacher New York", "Quran Academy for Kids in Texas", "Arabic Teacher for Kids in USA", "Online Quran Center Chicago", "Quran Classes Houston"],
     langCode: "en-us",
     slug: "usa"
