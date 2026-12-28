@@ -135,7 +135,7 @@ const FAQS = [
   { q: "What are the best online Quran classes for kids in the USA?", a: "The best classes are those that combine expert Tajweed instruction with engaging, child-friendly methods. At Almaas Academy, our USA-focused program offers 1-on-1 sessions scheduled for EST/PST, ensuring your child learns at their own pace without the pressure of a group setting." },
   { q: "Is learning Quran online effective for adults in Dubai?", a: "Absolutely. Our online platform provides high-quality video and audio, making it feel like the teacher is right next to you. For busy professionals in UAE, we offer flexible timings that work around work schedules and GST time zones." },
   { q: "What is the best way to choose an online Quran academy?", a: "Look for clear course information, teacher credentials you can verify, transparent fees, and class arrangements that suit your needs. Ask the academy about the assigned teacher and teaching approach before enrolling." },
-  { q: "Who can enroll in our online Quran lessons?", a: "Our classes are open to everyone, including toddlers (starting age 4), school-going children, university students, and busy adults. We have specialized modules for both beginners and advanced students." },
+  { q: "Who can enroll in our online Quran lessons?", a: "The academy lists Quran learning options for children aged 4 and above and for adults. Contact the academy to discuss the learner’s age, current level and suitable course." },
   { q: "How do I schedule classes around my UK school or work hours?", a: "Class times can be discussed around your preferred days and local time zone. Contact the academy with your availability to confirm suitable slots." },
   { q: "Are your teachers qualified to teach Tajweed and Tarteel?", a: "Teacher qualifications can vary by instructor and course. Contact the academy before enrolling to confirm the assigned teacher’s Tajweed training and relevant credentials." },
   { q: "Do I need a laptop for my online Quran classes?", a: "You can join using any device—laptop, tablet, or smartphone. However, for the best learning experience, we recommend a tablet or laptop with a stable internet connection and a pair of headphones." },
@@ -143,9 +143,9 @@ const FAQS = [
   { q: "What time zones do you cover?", a: "Contact the academy to confirm whether classes can be arranged for your location and preferred time zone." },
   { q: "Do you offer a free trial class?", a: "The academy currently advertises three free introductory lessons. Contact us to confirm availability and scheduling before enrolling." },
   { q: "What are the monthly fees?", a: "Fees vary depending on classes per week and course type. Please check our pricing section or contact us for a detailed fee structure." },
-  { q: "How can I make payment?", a: "Payments can be made via bank transfer, online transfer, or various international payment methods." },
+  { q: "How can I make payment?", a: "Please confirm the accepted payment methods, currency, fees and payment schedule directly with the academy before making a payment." },
   { q: "Is online Quran learning safe for kids?", a: "Parents should discuss teacher identity, lesson platform, communication arrangements, supervision and privacy expectations with the academy before enrolling." },
-  { q: "How do you keep children engaged?", a: "We use interactive teaching, gentle correction, motivation techniques, and structured lesson plans tailored for younger minds." },
+  { q: "How do you keep children engaged?", a: "Ask the academy about the lesson format, learning materials, progress feedback and how lessons are adapted to a child’s age and level." },
   { q: "Is learning the Quran online permissible in Islam?", a: "Online lessons are a way to deliver instruction remotely. For a personal religious ruling about a particular learning arrangement, consult a qualified scholar." },
   { q: "Will students learn proper Tajweed?", a: "Tajweed instruction and correction can be discussed with the assigned teacher based on the course and lesson plan." },
   { q: "How long will it take to become fluent in Urdu?", a: "Progress depends on the learner’s starting level, practice, attendance and learning goals. We do not promise a fixed fluency timeline." },
@@ -972,26 +972,26 @@ const MeetOurTeam = () => {
     {
       name: "Hafiz Syed Raheel Shah",
       role: "Founder & CEO",
-      bio: "Hafiz-ul-Quran with eight years of teaching experience. Serving as Founder and CEO, he combines traditional scholarship with technical expertise, graduating in Computer Science from SZABIST University.",
+      bio: "Leads the academy and oversees its direction, course planning and day-to-day coordination.",
       image: "/images/team/raheel.webp",
       link: "https://raheeljamal.vercel.app"
     },
     {
       name: "Hafiz Muhammad Huzaifa Ansari",
-      role: "Aalim & Arabic Specialist",
-      bio: "Aalim and Hafiz-ul-Quran with eight years of experience. Proficient in Arabic teaching and Shariah courses, he brings deep academic weight. Currently pursuing CMA qualifications.",
+      role: "Academic Team",
+      bio: "Supports the academy’s academic coordination and course-related enquiries.",
       image: "/images/team/huzaifa.webp"
     },
     {
       name: "Hafiz Usaid Siddiqui",
-      role: "Senior Manager & Trainer",
-      bio: "Hafiz-ul-Quran with five years of experience. Worked as a tutor, trainer, and senior manager in various online academies, overseeing pedagogical quality and staff training.",
+      role: "Operations Team",
+      bio: "Supports lesson coordination and the academy’s day-to-day operations.",
       image: "/images/team/usaid.webp"
     },
     {
       name: "Hafiz Syed Subhan Shah",
-      role: "Senior Quran Tutor",
-      bio: "Hafiz-ul-Quran with five years of specialized experience. Having taught in numerous online academies, he brings a patient and effective approach to one-on-one student mentorship.",
+      role: "Teaching Team",
+      bio: "Supports one-to-one lesson delivery and student learning activities.",
       image: "/images/team/subhan.webp"
     }
   ];
@@ -1083,18 +1083,6 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
     ]
   };
 
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": FAQS.map(faq => ({
-      "@type": "Question",
-      "name": faq.q,
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": faq.a
-      }
-    }))
-  };
   return (
     <div className="min-h-screen">
       <Helmet>
@@ -1468,7 +1456,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
           <div className="max-w-7xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-4xl md:text-5xl font-black mb-4">What Our <span className="text-navy">Students Say</span></h2>
-              <p className="text-darkgray text-lg font-medium">Feedback shared by students and parents</p>
+              <p className="text-darkgray text-lg font-medium">Feedback submitted by visitors. Individual experiences may vary; submissions are not independently verified.</p>
             </div>
             <div className="grid md:grid-cols-3 gap-8 mb-12">
               {reviews.slice(0, 6).map((review) => (
@@ -3123,12 +3111,7 @@ const AlmaasQuranAcademy = () => {
     { id: "weekend", name: "Weekend Special", price: getPrice(tierRates["Weekend Special"]), tag: "Sat & Sun Only", features: ["2 classes/week", "Extended sessions", "Perfect for kids"] }
   ];
 
-  const initialReviews = [
-    { id: 1, name: "Ahmed Khan", location: "UK", rating: 5, text: "Excellent teaching style for kids in London. My kids have learned Qaida very quickly here.", date: "Feb 5, 2026" },
-    { id: 2, name: "Sara Malik", location: "USA", rating: 5, text: "The female teachers are very patient with my daughters here in Texas. Highly recommended.", date: "Feb 12, 2026" },
-    { id: 3, name: "Dr Junaid", location: "UAE", rating: 5, text: "Very flexible timings that fit my busy Dubai hospital schedule. Perfect Quran academy.", date: "Feb 20, 2026" },
-    { id: 4, name: "Fatima Zahra", location: "UK", rating: 5, text: "Found the best female Quran teacher in Manchester for my online classes. Excellent Tajweed.", date: "Feb 25, 2026" }
-  ];
+  const initialReviews = [];
 
   const [reviews, setReviews] = useState(initialReviews);
   const [loadingReviews, setLoadingReviews] = useState(false);
@@ -3146,9 +3129,7 @@ const AlmaasQuranAcademy = () => {
           .order('id', { ascending: false });
 
         if (error) throw error;
-        if (data && data.length > 0) {
-          setReviews(data);
-        }
+        setReviews(data || []);
       } catch (err) {
         console.error('Error fetching reviews:', err.message);
       } finally {
