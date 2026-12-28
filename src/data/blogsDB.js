@@ -247,7 +247,7 @@ const BLOGS = [
       { type: "h2", text: "1. Overcoming the Psychological Barrier: Age is Just a Number" },
       { type: "p", text: "The Prophet ﷺ received revelation in his 40s. Age is a number, but sincerity is the key. Allah rewards the effort you put in. Many of the greatest companions of the Prophet (SAW) embraced Islam and began their Quranic studies in their adulthood, often in their 40s, 50s, or even 70s." },
       { type: "h3", text: "The Reward of the Struggler" },
-      { type: "quote", text: "“The one who is proficient in the recitation of the Quran will be with the honorable and obedient scribes (angels), and he who recites the Quran and finds it difficult to recite, doing his best to recite it in the best way possible, will have a double reward.”", source: "Sahih Bukhari" },
+      { type: "quote", text: "“The one who is proficient in the recitation of the Quran will be with the honorable and obedient scribes (angels), and he who recites the Quran and finds it difficult to recite, doing his best to recite it in the best way possible, will have a double reward.”", source: "Sahih al-Bukhari 4937", url: "https://sunnah.com/bukhari:4937" },
       { type: "p", text: "For an adult, the second 'reward' is effectively a compensation for the psychological hurdle of starting late and the physical effort required to retrain the tongue to produce sounds it isn't accustomed to." },
       { type: "h2", text: "2. The Foundation: Why Noorani Qaida is Mandatory" },
       { type: "p", text: "Don't rush to read verses. Master the alphabet and basic pronunciation (Makharij) first. This is the foundation of everything. As an adult, you might be tempted to skip 'childish' books, but Noorani Qaida is a scientific method of phonetic training." },
@@ -292,13 +292,13 @@ const BLOGS = [
       { type: "h2", text: "3. Fluent English Communication and Cultural Sensitivity" },
       { type: "p", text: "For children who are more comfortable learning in English, clear communication can help them understand lesson instructions and ask questions. Ask whether the assigned tutor can communicate in the child’s preferred language and explain concepts at an age-appropriate level." },
       { type: "h3", text: "Bridging the Gap" },
-      { type: "p", text: "A tutor should understand the unique challenges of a Muslim child growing up in Canada—balancing public school life with spiritual obligations. This cultural empathy builds a stronger bond between the teacher and and student." },
+      { type: "p", text: "A tutor who listens to the child and family can better understand their learning goals and day-to-day routine. Discuss language preferences, school commitments and lesson expectations before enrolling." },
       { type: "h2", text: "4. Trial Classes and Student Progress Tracking" },
-      { type: "p", text: "Never commit to a long-term plan without a trial. Observe how the tutor interacts with your child. Do they use positive reinforcement? Do they provide regular feedback?" },
+      { type: "p", text: "Before making a long-term commitment, ask whether an introductory lesson is available. If so, observe how the tutor interacts with your child and ask how feedback and progress are discussed." },
       { type: "h3", text: "Digital Portals" },
       { type: "p", text: "Ask whether the academy provides parents with attendance information, homework guidance or progress feedback, and how often updates are shared. Do not assume that a digital portal or weekly reporting system is included." },
       { type: "h2", text: "Conclusion: Investing in the Future" },
-      { type: "p", text: "Choosing a Quran tutor is an investment in your child's Akhirah. A qualified, English-fluent, and flexible tutor makes all the difference. Ready to find the perfect teacher? Contact the academy to ask whether introductory lessons are currently available and what conditions apply." }
+      { type: "p", text: "Choosing a Quran tutor is an important decision for a family. Ask about the teacher’s relevant training, communication style, lesson availability and how progress is discussed. Contact the academy to ask whether introductory lessons are currently available and what conditions apply." }
     ],
     faqs: [
       { q: "Are there female Quran teachers available for kids in Canada?", a: "Contact the academy to confirm whether a female teacher is currently available for the learner and course." },
