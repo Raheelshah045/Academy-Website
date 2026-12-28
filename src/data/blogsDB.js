@@ -231,8 +231,8 @@ const BLOGS = [
     ],
     faqs: [
       { q: "What should I look for in a Quran teacher?", a: "Proper Tajweed certification (Ijazah), experience with the student's age group, and a patient teaching style." },
-      { q: "Are online Quran classes safe for children?", a: "Yes, reputable academies use secure platforms and many allow parents to monitor sessions." },
-      { q: "How much do online Quran classes cost?", a: "Prices typically range from $25 to $60 per month depending on the frequency of classes." }
+      { q: "Are online Quran classes safe for children?", a: "Ask the academy which lesson platform is used, what privacy and safeguarding procedures are in place, how parents can supervise lessons and how concerns can be raised." },
+      { q: "How much do online Quran classes cost?", a: "Fees vary by provider and lesson arrangement. Ask the academy for current fees, currency, lesson frequency, payment schedule and any additional charges before paying." }
     ]
   },
   {
