@@ -139,10 +139,10 @@ const FAQS = [
   { q: "How do I schedule classes around my UK school or work hours?", a: "Class times can be discussed around your preferred days and local time zone. Contact the academy with your availability to confirm suitable slots." },
   { q: "Are your teachers qualified to teach Tajweed and Tarteel?", a: "Teacher qualifications can vary by instructor and course. Contact the academy before enrolling to confirm the assigned teacher’s Tajweed training and relevant credentials." },
   { q: "Do I need a laptop for my online Quran classes?", a: "You can join using any device—laptop, tablet, or smartphone. However, for the best learning experience, we recommend a tablet or laptop with a stable internet connection and a pair of headphones." },
-  { q: "What if I miss a class?", a: "Missed classes can be rescheduled depending on prior notice provided to the teacher or academy." },
+  { q: "What if I miss a class?", a: "Ask the academy for its current missed-class, cancellation and make-up lesson rules, and obtain them in writing before enrolling." },
   { q: "What time zones do you cover?", a: "Contact the academy to confirm whether classes can be arranged for your location and preferred time zone." },
   { q: "Do you offer a free trial class?", a: "The academy currently advertises three free introductory lessons. Contact us to confirm availability and scheduling before enrolling." },
-  { q: "What are the monthly fees?", a: "Fees vary depending on classes per week and course type. Please check our pricing section or contact us for a detailed fee structure." },
+  { q: "What are the monthly fees?", a: "Contact the academy to confirm current fees, currency, lesson frequency, payment schedule and any additional charges before paying." },
   { q: "How can I make payment?", a: "Please confirm the accepted payment methods, currency, fees and payment schedule directly with the academy before making a payment." },
   { q: "Is online Quran learning safe for kids?", a: "Parents should discuss teacher identity, lesson platform, communication arrangements, supervision and privacy expectations with the academy before enrolling." },
   { q: "How do you keep children engaged?", a: "Ask the academy about the lesson format, learning materials, progress feedback and how lessons are adapted to a child’s age and level." },
@@ -179,8 +179,8 @@ const COURSES_DETAILED = [
   {
     title: "Quran Reading",
     slug: "quran-reading",
-    shortDesc: "A guided course designed to help learners read the Holy Quran fluently, focusing on correct pronunciation, smooth recitation, and building confidence in every verse.",
-    fullDesc: "This course helps students read the Holy Quran fluently and confidently with correct pronunciation. Learners are guided step by step to improve flow, accuracy, and consistency in recitation. Teachers focus on correcting mistakes and strengthening reading skills through regular practice. Ideal for students who can read basic Arabic and want to improve Quran recitation.\n\n**Learning Guides:** Master your schedule with our latest guide on [How to Balance Secular Education and Quranic Studies](/blog/8).",
+    shortDesc: "A guided course for learners who want to practise Quran reading, pronunciation and recitation with teacher feedback.",
+    fullDesc: "This course helps students read the Holy Quran fluently and confidently with correct pronunciation. Learners are guided step by step to improve flow, accuracy, and consistency in recitation. Teachers focus on correcting mistakes and strengthening reading skills through regular practice. Ideal for students who can read basic Arabic and want to improve Quran recitation.\n\n**Learning Guides:** Explore general ideas for balancing school and Quran study in our [learning guide](/blog/8).",
     image: "/images/online-quran-reading-course.webp",
     altText: "Online Quran Reading Course – Fluent and Confident Quran Recitation for Beginners",
     whatYouLearn: [
@@ -196,13 +196,13 @@ const COURSES_DETAILED = [
     cta: "Enroll Now and start reading the Quran with confidence",
     whoFor: "This course is designed for students who have successfully completed the Qaida and can recognize Arabic letters and basic vowel signs. It is perfect for both children and adults who want to transition from reading individual words to reciting full verses (Ayahs) of the Quran with flow and accuracy.",
     curriculumDepth: "We begin with the smaller Surahs of Juz Amma to build momentum and correct any lingering foundational mistakes. The course emphasizes 'Tarteel' (slow and measured recitation) rather than speed. Students are taught how to pause correctly at the end of verses and how to sustain their breath during longer recitations. We also introduce basic Tajweed rules as they appear in the text to make the learning practical and immediate.",
-    benefitsExt: "The primary benefit of this course is the ability to recite the Word of Allah independently and correctly. Fluent recitation allows the believer to connect more deeply with the Quran during daily prayers and personal study. It eliminates the fear of making mistakes and encourages regular interaction with the Holy Book, which is a source of immense blessings (Barakah) in one's life."
+    benefitsExt: "The course provides an opportunity to practise Quran reading and discuss pronunciation with a teacher. Progress and the level of independent recitation vary by learner and should be reviewed as part of the study plan."
   },
   {
     title: "Quran Memorization (Hifz)",
     slug: "hifz-memorization",
-    shortDesc: "A structured course that helps students memorize the Holy Quran with accuracy, daily revision plans, and teacher guidance to retain and recite confidently.",
-    fullDesc: "This structured course is designed to help students memorize the Holy Quran accurately and effectively. A disciplined system of daily lessons, revision plans, and continuous supervision ensures strong memorization and retention. Suitable for children and adults aspiring to become Hafiz or Hafiza.\n\n**Learning Guides:** Discover our proven [Memorizing Quran: Complete Step-by-Step Guide](/blog/3) or learn [How to Balance Secular Education and Quranic Studies](/blog/8) to fast-track your Hifz journey.",
+    shortDesc: "A course for learners who want to work towards Quran memorisation through new lessons, revision and teacher guidance. The pace and study plan depend on the learner’s level and circumstances.",
+    fullDesc: "This course is intended for children and adults who want to work towards Quran memorisation. Ask about the current revision approach, teacher feedback, lesson frequency and study plan. You can also read our [Quran memorisation guide](/blog/3) for general study and revision ideas.",
     image: "/images/online-quran-memorization-hifz-classes.webp",
     altText: "Online Hifz Program – Online Quran Memorization for Kids at Home",
     whatYouLearn: [
@@ -214,7 +214,7 @@ const COURSES_DETAILED = [
     ],
     duration: "Depends on learner level and agreed study plan",
     level: "Intermediate to Advanced",
-    summary: "A complete and structured Hifz program. Focuses on accuracy, revision, and long-term retention.",
+    summary: "A memorisation study plan can focus on accuracy, revision and retention, depending on learner level.",
     cta: "Enquire about a personalised Quran memorisation study plan",
     whoFor: `Becoming a 'Hafiz-ul-Quran' is one of the highest honors a Muslim can achieve. This course is for dedicated students—children and adults alike—who have a strong desire to preserve the Quran in their hearts. It requires commitment, discipline, and a love for the Word of Allah. Whether you want to memorize a few Surahs or the entire Quran, our teachers provide the specialized guidance needed for this sacred journey.`,
     curriculumDepth: `The Hifz curriculum is divided into three critical components that ensure both speed of memorization and strength of retention:`,
@@ -223,7 +223,7 @@ const COURSES_DETAILED = [
   {
     title: "Quran Translation",
     slug: "quran-translation",
-    shortDesc: "A comprehensive course designed to help learners understand the meanings of Quranic verses through clear, word-by-word translation and spiritual reflection.",
+    shortDesc: "A course introducing meanings of selected Quranic verses through translation and guided reflection. Confirm the current syllabus and translation references with the academy.",
     fullDesc: "This course helps learners understand the meanings of the Holy Quran through clear and easy word-by-word translation. Students develop an understanding of Quranic vocabulary and sentence structure while reflecting on the message of Allah. Ideal for learners who want to move beyond recitation and understand the Quran deeply.",
     image: "/images/quran-translation-course-online.webp",
     altText: "Online Quran Translation Course – Learn Word-by-Word Quran Meanings with Online Quran Teachers",
@@ -261,7 +261,7 @@ const COURSES_DETAILED = [
     summary: "Explore the deeper meanings of the Quran. Strengthen faith through understanding Allah's message.",
     cta: "Enroll Now and explore the deeper meanings of the Quran",
     whoFor: "Designed for intermediate and advanced students, this course is for those who want to dive into the deep ocean of Quranic wisdom. It is for seekers of knowledge who want to understand the 'Why' and 'How' behind the revelations.",
-    curriculumDepth: "We study specific 'Surahs' in depth, looking at their 'Shan-e-Nuzool' (the context and circumstances under which they were revealed). We rely on authentic classical sources like Tafsir ibn Kathir and Tafsir al-Jalalayn, while making the lessons relevant to modern-day challenges. The course covers linguistic nuances, legal rulings (Ahkam) derived from verses, and the overarching themes of each Surah.",
+    curriculumDepth: "Ask the academy which Surahs, Tafseer references and topics are included in the current syllabus. Tafseer study may cover context, themes and explanations, but the actual material and scholarly references should be confirmed before enrolment.",
     benefitsExt: "Tafseer study can help learners explore the meanings, themes and context of selected Quranic passages. The syllabus and references should be confirmed with the academy. For personal religious rulings or complex questions, consult a qualified scholar."
   },
   {
@@ -290,7 +290,7 @@ const COURSES_DETAILED = [
     title: "New Muslim",
     slug: "new-muslim-guide",
     shortDesc: "A supportive course tailored for new Muslims, covering the basics of Islam, daily prayers, Quran reading, and essential beliefs to help start your spiritual journey.",
-    fullDesc: "This supportive course is designed for new Muslims to learn Islam in a clear, simple, and welcoming way. It covers essential beliefs, worship, and daily Islamic practices to help new Muslims feel confident and comfortable in their faith.",
+    fullDesc: "This course is intended to introduce selected topics in Islamic belief, worship and daily practice. Contact the academy to confirm the syllabus, references, teaching approach and whether the course suits your current learning needs.",
     image: "/images/new-muslim-quran-course-online.webp",
     altText: "Online course introducing foundational Quran reading and Islamic learning topics",
     whatYouLearn: [
@@ -302,7 +302,7 @@ const COURSES_DETAILED = [
     ],
     duration: "Depends on learner level and agreed study plan",
     level: "Beginner",
-    summary: "A complete beginner guide for new Muslims. Learn Islam step by step with confidence.",
+    summary: "An introductory course covering selected foundational topics for new Muslims.",
     cta: "Enroll Now and start your Islamic journey with confidence",
     whoFor: "Specifically designed for reverts (New Muslims), this course provides a safe, non-judgmental space to ask questions and learn the essentials. We know that entering a new faith can be overwhelming, so we take things one step at a time.",
     curriculumDepth: "We start with the 'Five Pillars' and the 'Six Articles of Faith'. A major focus is on practical worship: performing Wudu and learning the movements and recitations of Salah. We also cover basics of 'Halal and Haram' in food and ethics, and how to navigate social and family changes after embracing Islam.",
@@ -368,9 +368,9 @@ const COURSES_DETAILED = [
     ],
     duration: "Depends on learner level and agreed study plan",
     level: "Advanced",
-    summary: "A complete path to Islamic scholarship. Build deep knowledge of Islamic sciences.",
-    cta: "Enroll Now and begin your scholarly Islamic journey",
-    whoFor: "This is for the 'Tulab-ul-Ilm' (Students of Knowledge) who want to become future leaders, teachers, and scholars of Islam. It is a long-term commitment for those who want to study the religion systematically from its primary sources.",
+    summary: "A programme introducing selected subjects in Islamic studies. Confirm the current curriculum, assessment and recognition before enrolment.",
+    cta: "Ask about the current syllabus and study pathway",
+    whoFor: "This programme may suit learners interested in structured study of traditional Islamic subjects. Ask the academy to confirm the syllabus, entry requirements, teacher qualifications and whether the programme has any formal recognition.",
     curriculumDepth: "The academy should confirm whether this programme currently follows a formal Dars-e-Nizami syllabus. Ask for the course outline, levels, teaching staff, assessment method and any formal recognition before enrolling. Topics in traditional programmes may include Arabic grammar, logic, fiqh, usul al-fiqh, hadith and tafseer, but the actual syllabus can vary by institution.",
     benefitsExt: "This programme is intended to introduce selected Islamic sciences. Course completion should not be represented as conferring scholar status or formal recognition unless the academy can document the relevant curriculum, assessment and accreditation."
   },
@@ -1768,7 +1768,7 @@ const CourseDetailPage = ({ COURSES_DETAILED, navigateTo, setShowPopup }) => {
 
         {/* Benefits */}
         <section className="bg-white rounded-3xl p-8 md:p-12 shadow-lg border border-navy/5">
-          <h2 className="text-3xl font-black text-navy mb-6 flex items-center gap-3"><CheckCircle className="w-8 h-8 text-gold" />Benefits & Outcomes</h2>
+          <h2 className="text-3xl font-black text-navy mb-6 flex items-center gap-3"><CheckCircle className="w-8 h-8 text-gold" />Learning Focus</h2>
           <p className="text-darkgray leading-relaxed text-lg whitespace-pre-line">{course.benefitsExt}</p>
         </section>
 
