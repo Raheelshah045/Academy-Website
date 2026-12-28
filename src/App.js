@@ -168,7 +168,7 @@ const COURSES_DETAILED = [
       "Practice with teacher supervision",
       "Strong base for Quran reading"
     ],
-    duration: "2 – 3 Months",
+    duration: "Depends on learner level and agreed study plan",
     level: "Beginner",
     summary: "A perfect starting point for learning Arabic letters and pronunciation. Builds a strong foundation for smooth Quran reading.",
     cta: "Enroll Now and begin your Quran journey from the basics",
@@ -190,7 +190,7 @@ const COURSES_DETAILED = [
       "Correction of common mistakes",
       "Confidence in reading aloud"
     ],
-    duration: "3 – 6 Months",
+    duration: "Depends on learner level and agreed study plan",
     level: "Beginner to Intermediate",
     summary: "Improve your Quran reading with clarity and confidence. A guided course for smooth and correct recitation.",
     cta: "Enroll Now and start reading the Quran with confidence",
@@ -212,7 +212,7 @@ const COURSES_DETAILED = [
       "Tajweed during memorization",
       "Confident recitation from memory"
     ],
-    duration: "Flexible (1–3 Years)",
+    duration: "Depends on learner level and agreed study plan",
     level: "Intermediate to Advanced",
     summary: "A complete and structured Hifz program. Focuses on accuracy, revision, and long-term retention.",
     cta: "Enroll Now and begin your journey to become a Hafiz/Hafiza",
@@ -234,7 +234,7 @@ const COURSES_DETAILED = [
       "Spiritual reflection",
       "Practical life lessons from Quran"
     ],
-    duration: "6 – 9 Months",
+    duration: "Depends on learner level and agreed study plan",
     level: "Intermediate",
     summary: "Understand the Quran beyond recitation. Learn meanings that guide daily life.",
     cta: "Enroll Now and understand the Quran deeply",
@@ -256,7 +256,7 @@ const COURSES_DETAILED = [
       "Practical guidance for daily life",
       "Deep spiritual understanding"
     ],
-    duration: "9 – 12 Months",
+    duration: "Depends on learner level and agreed study plan",
     level: "Advanced",
     summary: "Explore the deeper meanings of the Quran. Strengthen faith through understanding Allah's message.",
     cta: "Enroll Now and explore the deeper meanings of the Quran",
@@ -278,7 +278,7 @@ const COURSES_DETAILED = [
       "Sentence formation",
       "Improved Quran understanding"
     ],
-    duration: "6 – 12 Months",
+    duration: "Depends on learner level and agreed study plan",
     level: "Beginner to Intermediate",
     summary: "Learn Arabic from scratch with ease. Enhance Quran understanding through language.",
     cta: "Enroll Now and start learning Arabic step by step",
@@ -300,7 +300,7 @@ const COURSES_DETAILED = [
       "Daily Islamic practices",
       "Living Islam confidently"
     ],
-    duration: "2 – 4 Months",
+    duration: "Depends on learner level and agreed study plan",
     level: "Beginner",
     summary: "A complete beginner guide for new Muslims. Learn Islam step by step with confidence.",
     cta: "Enroll Now and start your Islamic journey with confidence",
@@ -322,7 +322,7 @@ const COURSES_DETAILED = [
       "Moral and spiritual lessons",
       "Practical guidance for life"
     ],
-    duration: "3 – 5 Months",
+    duration: "Depends on learner level and agreed study plan",
     level: "Beginner to Intermediate",
     summary: "Learn from the life of the Prophet ﷺ. A source of guidance and inspiration.",
     cta: "Enroll Now and learn from the life of the Prophet ﷺ",
@@ -344,7 +344,7 @@ const COURSES_DETAILED = [
       "Beautiful recitation style",
       "Confidence in reciting aloud"
     ],
-    duration: "4 – 6 Months",
+    duration: "Depends on learner level and agreed study plan",
     level: "Intermediate to Advanced",
     summary: "Perfect your Quran recitation. Recite with accuracy, beauty, and confidence.",
     cta: "Enroll Now and beautify your Quran recitation",
@@ -366,7 +366,7 @@ const COURSES_DETAILED = [
       "Arabic grammar (Nahw & Sarf)",
       "Scholarly Islamic foundation"
     ],
-    duration: "5 – 8 Years",
+    duration: "Depends on learner level and agreed study plan",
     level: "Advanced",
     summary: "A complete path to Islamic scholarship. Build deep knowledge of Islamic sciences.",
     cta: "Enroll Now and begin your scholarly Islamic journey",
@@ -388,7 +388,7 @@ const COURSES_DETAILED = [
       "Ethics and manners",
       "Living by Sunnah"
     ],
-    duration: "1 – 2 Months",
+    duration: "Depends on learner level and agreed study plan",
     level: "Beginner",
     summary: "Simple and practical Shariah learning. Guidance for everyday Islamic life.",
     cta: "Enroll Now and learn Shariah for daily life",
@@ -410,7 +410,7 @@ const COURSES_DETAILED = [
       "Fasting and obligations",
       "Essential daily rulings"
     ],
-    duration: "2 – 3 Months",
+    duration: "Depends on learner level and agreed study plan",
     level: "Beginner",
     summary: "Essential Islamic knowledge for every Muslim. Learn what is obligatory in daily life.",
     cta: "Enroll Now and complete your essential Islamic knowledge",
@@ -438,7 +438,7 @@ const COURSES_DETAILED = [
       "Regular Assessments & Progress Tracking",
       "Professional Completion Certificate"
     ],
-    duration: "Flexible (3–12 Months)",
+    duration: "Depends on learner level and agreed study plan",
     level: "Beginner to Advanced",
     summary: "Learn Urdu through lessons covering speaking, reading and writing. Ask about the course level and teaching approach before enrolling.",
     cta: "Enquire about Urdu lessons and course arrangements",
