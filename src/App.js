@@ -149,7 +149,7 @@ const FAQS = [
   { q: "Is learning the Quran online permissible in Islam?", a: "Online lessons are a way to deliver instruction remotely. For a personal religious ruling about a particular learning arrangement, consult a qualified scholar." },
   { q: "Will students learn proper Tajweed?", a: "Tajweed instruction and correction can be discussed with the assigned teacher based on the course and lesson plan." },
   { q: "How long will it take to become fluent in Urdu?", a: "Progress depends on the learner’s starting level, practice, attendance and learning goals. We do not promise a fixed fluency timeline." },
-  { q: "Are the Urdu classes suitable for children?", a: "Yes, our Urdu Language Course is specifically designed for both children and adults, with personalized lessons for every age group." },
+  { q: "Are the Urdu classes suitable for children?", a: "The academy lists Urdu learning options for children and adults. Contact the academy to confirm the suitable level, syllabus and teaching arrangements." },
   { q: "What resources are provided for the Urdu course?", a: "Ask the academy which learning materials and practice resources are included with the selected Urdu course." }
 ];
 
@@ -421,7 +421,7 @@ const COURSES_DETAILED = [
   {
     title: "Urdu Language Course",
     slug: "urdu-language",
-    shortDesc: "A structured, deep-dive language course designed to take students from absolute basics to advanced fluency in Urdu. Perfect for non-native speakers who wish to connect with their heritage, academic goals, or professional needs.",
+    shortDesc: "An Urdu language course for learners interested in developing their speaking, reading or writing skills. Contact the academy to confirm the current syllabus, learner levels and lesson arrangements.",
     fullDesc: "Our Urdu Language Course is one of the most comprehensive online programs available, focusing on the four core pillars of language mastery: speaking, reading, writing, and comprehension. Using a modern, interactive teaching methodology, we move beyond simple memorization to ensure students truly understand the nuances of the language. \n\nStarting with the unique Urdu script and phonetics, learners progress to building complex sentences, mastering essential grammar rules, and developing a rich vocabulary for daily use. All sessions are 1-on-1, allowing the teacher to adapt the pace and style to the student's individual learning curve. Whether you are a child starting from scratch or an adult looking to polish your formal Urdu skills, our teachers provide guidance tailored to the student's learning needs.\n\n**Learning Guides:** Includes our exclusive [Complete Urdu Language Guide – Master Urdu Fast](/contact) which provides step-by-step instructions for effective retention and daily practice routines.",
     image: "/images/urdu-language-course-online.webp",
     bannerImage: "/images/urdu-language-course-banner.webp",
@@ -489,7 +489,7 @@ const Header = ({ scrolled, menuOpen, setMenuOpen, navigateTo, setShowPopup }) =
             <Link className={`font-medium transition-colors hover:text-gold ${textColor}`} to={'/faq'}>FAQ</Link>
             <Link className={`font-medium transition-colors hover:text-gold ${textColor}`} to={'/reviews'}>Reviews</Link>
             <Link className={`font-medium transition-colors hover:text-gold ${textColor}`} to={'/contact'}>Contact</Link>
-            <button onClick={() => setShowPopup(true)} className="bg-navy text-white px-6 py-3.5 md:py-2.5 rounded-lg font-bold shadow-lg hover:bg-navy/90 transition-all">Start Free Trial</button>
+            <button onClick={() => setShowPopup(true)} className="bg-navy text-white px-6 py-3.5 md:py-2.5 rounded-lg font-bold shadow-lg hover:bg-navy/90 transition-all">Ask About Introductory Lessons</button>
           </nav>
           <button onClick={() => setMenuOpen(!menuOpen)} className={`lg:hidden p-2 transition-colors ${textColor}`}>
             {menuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -505,7 +505,7 @@ const Header = ({ scrolled, menuOpen, setMenuOpen, navigateTo, setShowPopup }) =
             <Link className="text-darkgray hover:text-navy py-3 px-4 rounded-lg text-left font-medium" to={'/faq'}>FAQ</Link>
             <Link className="text-darkgray hover:text-navy py-3 px-4 rounded-lg text-left font-medium" to={'/reviews'}>Reviews</Link>
             <Link className="text-darkgray hover:text-navy py-3 px-4 rounded-lg text-left font-medium" to={'/contact'}>Contact</Link>
-            <button onClick={() => setShowPopup(true)} className="bg-navy text-white px-6 py-3 rounded-lg font-bold mt-2">Start Free Trial</button>
+            <button onClick={() => setShowPopup(true)} className="bg-navy text-white px-6 py-3 rounded-lg font-bold mt-2">Ask About Introductory Lessons</button>
           </div>
         </div>
       )}
@@ -1159,7 +1159,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
               { icon: Award, title: "Teacher Information", desc: "Contact the academy to ask about an assigned teacher's Quranic training, teaching experience, and credentials.", color: "from-gold/20 to-gold/5" },
               { icon: Shield, title: "Monthly Fee Options", desc: "Review the available class plans and fees with the academy before deciding which option suits your learning needs.", color: "from-navy/10 to-navy/5" },
               { icon: Clock, title: "Flexible Scheduling", desc: "Discuss available class times with the academy based on your local time zone and daily routine.", color: "from-gold/20 to-gold/5" },
-              { icon: Users, title: "Personalized One-on-One", desc: "Focused individual attention on Microsoft Teams, allowing the student to progress at their own comfortable pace.", color: "from-navy/10 to-navy/5" },
+              { icon: Users, title: "Personalized One-on-One", desc: "Ask the academy which online teaching platform is currently used and how one-to-one lesson arrangements are made.", color: "from-navy/10 to-navy/5" },
               { icon: Globe, title: "Global Digital Campus", desc: "Learn from the comfort of your home. No commute, no stress—just pure Quranic learning on your device.", color: "from-gold/20 to-gold/5" },
               { icon: CheckCircle, title: "Three Free Lessons", desc: "Ask the academy about the three free lessons available before enrolment.", color: "from-navy/10 to-navy/5" }
             ].map((item, idx) => {
@@ -1615,7 +1615,7 @@ const COURSE_SEO = {
   },
   'urdu-language': {
     title: 'Online Urdu Language Course | Beginner to Advanced – Almaas Academy',
-    description: 'Learn Urdu online with our comprehensive language course. Master speaking, reading, writing, and grammar under teacher guidance. Structured classes for kids and adults worldwide.',
+    description: 'Learn Urdu online with our comprehensive language course. Ask about the current syllabus and whether speaking, reading, writing and grammar are included. One-to-one Urdu learning options for children and adults. Contact the academy to confirm location availability, syllabus and lesson arrangements.',
     faqs: [
       { q: 'Is this course suitable for someone who has no prior knowledge of Urdu?', a: 'Yes, our course is designed to take you from absolute basics (the alphabet and sounds) to advanced levels. No prior knowledge is required for beginners.' },
       { q: 'Will I be able to read and write Urdu after this course?', a: 'The course may cover speaking, reading, writing and comprehension. Ask which skills and learning materials are included; progress varies by learner.' },
@@ -1750,7 +1750,7 @@ const CourseDetailPage = ({ COURSES_DETAILED, navigateTo, setShowPopup }) => {
 
         {/* Syllabus */}
         <section>
-          <h2 className="text-3xl font-black text-navy mb-8 text-center">Course Syllabus & What You'll Learn</h2>
+          <h2 className="text-3xl font-black text-navy mb-4 text-center">Course Syllabus & What You'll Learn</h2><p className="text-sm text-darkgray/80 text-center mb-8">Course topics are indicative. Confirm the current syllabus, lesson format, assigned teacher’s relevant qualifications and any certificate or formal recognition before enrolling.</p>
           <div className="grid md:grid-cols-2 gap-4">
             {(seo.syllabus || course.whatYouLearn).map((item, i) => (
               <div key={i} className="flex items-start gap-4 bg-white p-5 rounded-2xl border-2 border-navy/8 shadow-sm hover:border-gold/50 transition group">
@@ -2428,7 +2428,7 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
                   {plan.features.map((f, i) => <li key={i} className="flex items-center gap-2 text-darkgray text-sm"><CheckCircle className="w-4 h-4 text-gold" /> {f}</li>)}
                   <li className="flex items-center gap-2 text-darkgray text-sm font-bold"><Clock className="w-4 h-4 text-navy" /> Confirm available time slots</li>
                 </ul>
-                <button onClick={() => setShowPopup(true)} className="w-full py-4 rounded-xl font-black bg-navy text-white mt-auto hover:bg-gold hover:text-navy transition-colors">Book Three Free Lessons</button>
+                <button onClick={() => setShowPopup(true)} className="w-full py-4 rounded-xl font-black bg-navy text-white mt-auto hover:bg-gold hover:text-navy transition-colors">Ask About Three Free Lessons</button>
               </div>
             ))}
           </div>
