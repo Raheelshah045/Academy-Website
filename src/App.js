@@ -576,14 +576,14 @@ const Footer = ({ navigateTo }) => (
           </h4>
           <div className="flex flex-col gap-4">
             {['Home', 'Courses', 'Pricing', 'Reviews', 'Blogs', 'Contact'].map((item) => (
-              <button
+              <Link
                 key={item}
-                onClick={() => navigateTo(item === 'Home' ? '/' : `/${item.toLowerCase()}`)}
+                to={item === 'Home' ? '/' : `/${item.toLowerCase()}`}
                 className="text-[13px] font-semibold hover:text-gold text-left transition-colors w-fit flex items-center gap-2 group"
               >
                 <ChevronRight className="w-3 h-3 text-gold/30 group-hover:text-gold transition-colors" />
                 {item}
-              </button>
+              </Link>
             ))}
           </div>
         </div>
@@ -600,14 +600,14 @@ const Footer = ({ navigateTo }) => (
               { name: 'FAQ', path: '/faq' },
               { name: 'Support', path: '/contact' }
             ].map((item) => (
-              <button
+              <Link
                 key={item.name}
-                onClick={() => navigateTo(item.path)}
+                to={item.path}
                 className="text-[13px] font-semibold hover:text-gold text-left transition-colors w-fit flex items-center gap-2 group"
               >
                 <ChevronRight className="w-3 h-3 text-gold/30 group-hover:text-gold transition-colors" />
                 {item.name}
-              </button>
+              </Link>
             ))}
           </div>
         </div>
@@ -1760,13 +1760,13 @@ const CourseDetailPage = ({ COURSES_DETAILED, navigateTo, setShowPopup }) => {
               const match = part.match(/\[(.*?)\]\((.*?)\)/);
               if (match) {
                 return (
-                  <button
+                  <a
                     key={i}
-                    onClick={() => navigateTo(match[2])}
+                    href={match[2]}
                     className="text-navy font-bold underline decoration-gold/50 hover:text-gold transition-all"
                   >
                     {match[1]}
-                  </button>
+                  </a>
                 );
               }
               return part;
