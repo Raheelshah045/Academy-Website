@@ -129,6 +129,7 @@ function renderFallback(page, route, routeMetadata) {
     ["/pricing", "View class pricing"],
     ["/faq", "Read frequently asked questions"],
     ["/blogs", "Read Quran learning articles"],
+    ["/ramadan-quran-classes", "Explore Ramadan Quran learning"],
     ["/contact", "Contact the academy"]
   ];
   let contextualLinks = [];
