@@ -31,6 +31,36 @@
   ],
   "redirects": [
     {
+      "source": "/online-quran-classes-usa",
+      "destination": "/usa/",
+      "permanent": true
+    },
+    {
+      "source": "/online-quran-classes-uk",
+      "destination": "/uk/",
+      "permanent": true
+    },
+    {
+      "source": "/online-quran-classes-uae",
+      "destination": "/uae/",
+      "permanent": true
+    },
+    {
+      "source": "/quran-classes-usa",
+      "destination": "/usa/",
+      "permanent": true
+    },
+    {
+      "source": "/quran-classes-uk",
+      "destination": "/uk/",
+      "permanent": true
+    },
+    {
+      "source": "/quran-classes-uae",
+      "destination": "/uae/",
+      "permanent": true
+    },
+    {
       "source": "/(almaas-online-quran-academy-logo|arabic-language-course-online|dars-e-nizami-islamic-scholarship-course|farz-e-uloom-essential-islamic-knowledge|logo_v2|new-muslim-quran-course-online|online-quran-memorization-hifz-classes|online-quran-reading-course|quran-qaida-beginners-course|quran-tafseer-course-online|quran-tajweed-tarteel-course-online|quran-translation-course-online|seerat-un-nabi-course-online|short-shariah-course-online).webp",
       "destination": "/images/$1.webp",
       "permanent": true
