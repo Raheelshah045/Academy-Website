@@ -1138,13 +1138,13 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
             </summary>
             <div className="mt-8 text-left space-y-4 text-darkgray animate-in fade-in slide-in-from-top-4 duration-500">
               <p>
-                Our mission is to spread the light of the Holy Quran to every corner of the world. At Almaas Academy, we understand that every student has a unique learning pace. That's why we focus on personalized education where certified teachers provide individual attention to ensure proper Tajweed (pronunciation) and deep understanding.
+                Our mission is to spread the light of the Holy Quran to every corner of the world. At Almaas Academy, we understand that every student has a unique learning pace. That's why we focus on personalized education, with individual attention to help students work on Tajweed (pronunciation) and understanding.
               </p>
               <p>
-                With a roster of highly qualified male and female teachers, we cater to a diverse global community. Whether you are a parent looking for a safe and engaging environment for your child to learn Qaida, or an adult seeking to perfect your recitation or memorize the Quran (Hifz), we have a structured curriculum tailored for you.
+                Families can contact the academy to discuss available teacher options and learning preferences. Children can begin with Qaida, while adults can enquire about improving recitation or studying Quran memorization (Hifz) through the available courses.
               </p>
               <p>
-                We utilize the latest online teaching tools to make lessons interactive and effective. Our 24/7 availability ensures that you can fit your spiritual growth into your busy lifestyle, no matter where you are in the world. Join thousands of satisfied students and start your journey with the Book of Allah today.
+                Online lessons allow students to learn from their own location. Contact the academy to discuss available class times, course options, and a suitable learning schedule.
               </p>
             </div>
           </details>
@@ -1168,9 +1168,9 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
-              { icon: Award, title: "Verified Quran Scholars", desc: "All teachers are certified Ijazah holders from reputable Islamic universities with years of pedagogical experience.", color: "from-gold/20 to-gold/5" },
-              { icon: Shield, title: "Affordable Monthly Fees", desc: "High-quality education should be accessible. We offer various plans with a 100% satisfaction guarantee.", color: "from-navy/10 to-navy/5" },
-              { icon: Clock, title: "Total Timing Flexibility", desc: "Our global network of tutors allows us to offer 24/7 classes. Choose your own time slots from anywhere.", color: "from-gold/20 to-gold/5" },
+              { icon: Award, title: "Teacher Information", desc: "Contact the academy to ask about an assigned teacher's Quranic training, teaching experience, and credentials.", color: "from-gold/20 to-gold/5" },
+              { icon: Shield, title: "Monthly Fee Options", desc: "Review the available class plans and fees with the academy before deciding which option suits your learning needs.", color: "from-navy/10 to-navy/5" },
+              { icon: Clock, title: "Flexible Scheduling", desc: "Discuss available class times with the academy based on your local time zone and daily routine.", color: "from-gold/20 to-gold/5" },
               { icon: Users, title: "Personalized One-on-One", desc: "Focused individual attention on Microsoft Teams, allowing the student to progress at their own comfortable pace.", color: "from-navy/10 to-navy/5" },
               { icon: Globe, title: "Global Digital Campus", desc: "Learn from the comfort of your home. No commute, no stress—just pure Quranic learning on your device.", color: "from-gold/20 to-gold/5" },
               { icon: CheckCircle, title: "3 Free Trial Sessions", desc: "We are confident in our quality. Experience 3 full class sessions for free before making any commitment.", color: "from-navy/10 to-navy/5" }
@@ -1490,7 +1490,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
         <section className="py-24 px-4 bg-navy text-white text-center">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-4xl md:text-6xl font-black mb-8 leading-tight">Start Your Quran Learning Journey Today</h2>
-            <p className="text-xl mb-12 opacity-80 leading-relaxed">Join thousands of students worldwide and learn with expert teachers from the comfort of your home.</p>
+            <p className="text-xl mb-12 opacity-80 leading-relaxed">Explore one-to-one online Quran lessons for children and adults, including options such as Quran reading, Tajweed, and Hifz.</p>
             <div className="flex flex-col md:flex-row gap-6 justify-center">
               <button onClick={() => setShowPopup(true)} className="bg-gold text-navy px-12 py-5 rounded-2xl font-black text-2xl hover:scale-105 transition shadow-2xl">Book 3 Free Classes</button>
               <a href="https://wa.me/923350277160" target="_blank" rel="noopener noreferrer" className="bg-white/10 border-2 border-white/20 px-12 py-5 rounded-2xl font-black text-2xl hover:bg-white/20 transition flex items-center justify-center gap-3"><MessageCircle className="w-8 h-8" /> WhatsApp Us</a>
@@ -1790,9 +1790,9 @@ const CourseDetailPage = ({ COURSES_DETAILED, navigateTo, setShowPopup }) => {
           <h2 className="text-3xl font-black text-navy mb-8 text-center">Your Teachers at Almaas Academy</h2>
           <div className="grid md:grid-cols-3 gap-6">
             {[
-              { icon: Award, title: "Ijazah Certified", desc: "All teachers hold authentic Ijazah (chain of transmission) in Quran recitation and Tajweed." },
-              { icon: Globe, title: "Global Experience", desc: "Experienced in teaching students from the USA, UK, Canada, Australia, and 30+ countries worldwide." },
-              { icon: Users, title: "Male & Female Teachers", desc: "Both male and female certified teachers available. Sisters and children can request female-only sessions." },
+              { icon: Award, title: "Teacher Credentials", desc: "Contact the academy to confirm the assigned teacher's Quranic training, Ijazah status, and teaching experience." },
+              { icon: Globe, title: "Online Learning", desc: "Lessons are delivered online. Students can enquire from their location and discuss suitable class arrangements." },
+              { icon: Users, title: "Teacher Preferences", desc: "Ask the academy about available male or female teacher options and any preferences for children or sisters." },
             ].map((item, i) => {
               const Icon = item.icon;
               return (
@@ -2178,7 +2178,7 @@ const ContactPage = ({ handleSubmit, formStatus, courses, navigateTo }) => (
               <Phone className="w-8 h-8 text-navy group-hover:text-gold" />
             </div>
             <h3 className="text-xl font-black text-navy mb-2">Call Us</h3>
-            <p className="text-darkgray mb-4">Available for direct inquiries 24/7.</p>
+            <p className="text-darkgray mb-4">Call us to ask about classes, schedules, and enrolment.</p>
             <span className="text-lg font-bold text-navy group-hover:text-gold transition">+92 315 2267416</span>
           </a>
 
@@ -2407,7 +2407,7 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="md:flex items-center gap-12">
             <div className="md:w-3/5">
-              <div className="inline-block bg-gold text-navy px-4 py-1 rounded-full text-sm font-bold mb-6">Expert Quran Teachers available in {currentRegion.name}</div>
+              <div className="inline-block bg-gold text-navy px-4 py-1 rounded-full text-sm font-bold mb-6">One-to-one Quran learning for students in {currentRegion.name}</div>
               <h1 className="text-4xl md:text-6xl font-black mb-6 leading-tight">
                 {currentRegion.h1 || `Online Quran Classes in ${currentRegion.name}`}
               </h1>
@@ -2419,7 +2419,7 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
                 <div className="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-xl backdrop-blur-sm border border-white/10"><CreditCard className="w-5 h-5 text-gold" /> <span>Payment via {currentRegion.paymentMethods}</span></div>
               </div>
               <div className="flex flex-col sm:flex-row gap-4">
-                <button onClick={() => setShowPopup(true)} className="bg-gold text-navy px-8 py-4 rounded-xl font-black text-xl hover:scale-105 transition shadow-2xl">Start Your 3-Day Free Trial</button>
+                <button onClick={() => setShowPopup(true)} className="bg-gold text-navy px-8 py-4 rounded-xl font-black text-xl hover:scale-105 transition shadow-2xl">Try Three Free Lessons</button>
                 <a href="https://wa.me/923350277160" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 bg-green-600 text-white px-8 py-4 rounded-xl font-black text-xl hover:scale-105 transition shadow-2xl">
                   <MessageCircle className="w-6 h-6" /> WhatsApp Us
                 </a>
@@ -2564,7 +2564,7 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
               </div>
               <div className="bg-white p-8 rounded-2xl shadow-sm border border-navy/5">
                 <h3 className="text-xl font-bold text-navy mb-4">How do I schedule Quran lessons around school hours in {currentRegion.timezones}?</h3>
-                <p className="text-darkgray leading-relaxed text-sm">Our academy operates 24/7, allowing you to book classes precisely during the evening or weekends in the {currentRegion.timezones} time zone, ensuring zero conflict with school or work.</p>
+                <p className="text-darkgray leading-relaxed text-sm">Contact the academy to discuss available class times around school or work in your {currentRegion.timezones} time zone.</p>
               </div>
               <div className="bg-white p-8 rounded-2xl shadow-sm border border-navy/5">
                 <h3 className="text-xl font-bold text-navy mb-4">Can adults start learning Quran from the basics in the {currentRegion.name}?</h3>
@@ -2580,7 +2580,7 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
             onClick={() => setShowPopup(true)}
             className="w-full bg-gold text-navy py-4 rounded-xl font-black text-lg shadow-2xl flex items-center justify-center gap-2 animate-bounce border-2 border-navy/10"
           >
-            <Star className="w-5 h-5 fill-current" /> Start 3-Day Free Trial
+            <Star className="w-5 h-5 fill-current" /> Try Three Free Lessons
           </button>
         </div>
       </div>
@@ -2684,12 +2684,12 @@ const QuickChat = ({ navigateTo, setShowPopup, isOpen, onToggle }) => {
         {
           category: 'timing',
           patterns: ['time', 'schedule', 'when', 'hour', 'duration', 'available', 'holiday', 'weekend'],
-          response: "We are **available 24/7**! Since we have students and teachers globally, you can choose any time slot that suits your local timezone. Classes are typically 30 minutes long, but can be adjusted."
+          response: "Please contact the academy to confirm available class times in your local timezone. Classes are typically 30 minutes long, but can be adjusted."
         },
         {
           category: 'hifz',
           patterns: ['hifz', 'memorize', 'hafiz', 'retention', 'memory'],
-          response: "Our Hifz program is one of our most popular. We follow a proven 3-step method: Sabaq (New Lesson), Sabqi (Recent Revision), and Manzil (Old Revision) to ensure 100% retention. Our teachers track daily progress."
+          response: "The Hifz course can use a three-part revision structure: Sabaq (new lesson), Sabqi (recent revision), and Manzil (previous revision). Contact the academy to discuss the approach and progress tracking for your classes."
         },
         {
           category: 'tajweed',
@@ -2709,7 +2709,7 @@ const QuickChat = ({ navigateTo, setShowPopup, isOpen, onToggle }) => {
         {
           category: 'contact',
           patterns: ['contact', 'whatsapp', 'phone', 'call', 'number', 'email', 'talk to human', 'support'],
-          response: "To speak with a human representative, you can call us at **+92 315 2267416** or message us on WhatsApp at **+92 335 0277160**. We are here to help you 24/7!"
+          response: "To speak with a team member, call **+92 315 2267416** or message WhatsApp at **+92 335 0277160**. Please contact the academy to confirm support availability."
         },
         {
           category: 'thank_you',
