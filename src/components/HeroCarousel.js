@@ -32,7 +32,7 @@ const SLIDES = [
         label: 'Connect With Quran',
         heading: 'Improve Your Quran Recitation\nWith Tajweed',
         subtext: 'Explore Tajweed, Quran memorisation and understanding courses. Ask the academy about the current syllabus and lesson arrangements.',
-        ctaPrimary: { text: 'Get Three Free Lessons', action: 'popup' },
+        ctaPrimary: { text: 'Ask About Three Free Lessons', action: 'popup' },
         ctaSecondary: { text: 'Our Courses', action: 'courses' },
         lazy: true,
     },
