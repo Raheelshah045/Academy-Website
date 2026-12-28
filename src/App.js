@@ -1379,7 +1379,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
                     <span className="text-6xl font-black">{plan.price}</span>
                     <span className={`text-xl font-bold ${plan.popular ? 'text-white/60' : 'text-navy/40'}`}>/mo</span>
                   </div>
-                  <p className={`text-xs font-bold uppercase tracking-widest ${plan.popular ? 'text-gold' : 'text-gold'}`}>Customized Group Sessions</p>
+                  <p className={`text-xs font-bold uppercase tracking-widest ${plan.popular ? 'text-gold' : 'text-gold'}`}>One-to-One Lessons</p>
                 </div>
 
                 <ul className="space-y-6 mb-12 flex-1">
@@ -1404,7 +1404,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
                   Start 3 Free Lessons
                 </button>
                 
-                <p className={`mt-6 text-center text-[10px] font-black uppercase tracking-widest opacity-40`}>No Registration Fee Required</p>
+                <p className={`mt-6 text-center text-[10px] font-black uppercase tracking-widest opacity-40`}>Confirm all fees before enrolment</p>
               </div>
             ))}
           </div>
@@ -1468,8 +1468,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
           <div className="max-w-7xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-4xl md:text-5xl font-black mb-4">What Our <span className="text-navy">Students Say</span></h2>
-              <div className="flex justify-center text-gold gap-1 mb-4">{[...Array(5)].map((_, i) => <Star key={i} className="w-6 h-6 fill-gold" />)}</div>
-              <p className="text-darkgray text-lg font-medium">Real feedback from our global community</p>
+              <p className="text-darkgray text-lg font-medium">Feedback shared by students and parents</p>
             </div>
             <div className="grid md:grid-cols-3 gap-8 mb-12">
               {reviews.slice(0, 6).map((review) => (
@@ -2117,10 +2116,7 @@ const ReviewsPage = ({ reviews, loadingReviews, navigateTo, handleReviewSubmit, 
             <div className="max-w-7xl mx-auto">
               <div className="text-center mb-16">
                 <h2 className="text-4xl md:text-5xl font-black mb-4">What Students in <span className="text-navy">{currentRegion.name}</span> Say</h2>
-                <div className="flex justify-center text-gold gap-1 mb-4">
-                  {[...Array(5)].map((_, i) => <Star key={i} className="w-6 h-6 fill-gold" />)}
-                </div>
-                <p className="text-darkgray text-lg font-medium">Real feedback from your local community</p>
+                <p className="text-darkgray text-lg font-medium">Feedback shared by students and parents</p>
               </div>
               <div className="grid md:grid-cols-3 gap-8 mb-12">
                 {[...reviews]
@@ -2624,8 +2620,6 @@ const RamadanPage = ({ navigateTo, setShowPopup }) => {
             <p className="text-darkgray mb-6">Showcase your progress and win prizes in our annual Quran competition held towards the end of Ramadan.</p>
             <ul className="space-y-4">
               <li className="flex items-center gap-3 text-sm font-medium"><CheckCircle className="w-5 h-5 text-gold flex-shrink-0" /> Categories for all age groups</li>
-              <li className="flex items-center gap-3 text-sm font-medium"><CheckCircle className="w-5 h-5 text-gold flex-shrink-0" /> Certified judge evaluations</li>
-              <li className="flex items-center gap-3 text-sm font-medium"><CheckCircle className="w-5 h-5 text-gold flex-shrink-0" /> Achievement Certificates</li>
             </ul>
           </div>
         </div>
