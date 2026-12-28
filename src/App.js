@@ -15,7 +15,7 @@ const supabase = (SUPABASE_URL && SUPABASE_KEY) ? createClient(SUPABASE_URL, SUP
 
 // --- STATIC DATA ---
 const TAGLINES = [
-  "Master Quran Recitation with Tajweed",
+  "Learn Quran Recitation with Tajweed",
   "A Place to Begin Your Quran Learning Journey",
   "One-to-One Quran Lessons for Kids and Adults",
   "Ask About Available Quran Lesson Times",
@@ -165,7 +165,7 @@ const COURSES_DETAILED = [
     title: "Quran Reading",
     slug: "quran-reading",
     shortDesc: "A guided course for learners who want to practise Quran reading, pronunciation and recitation with teacher feedback.",
-    fullDesc: "This course helps students read the Holy Quran fluently and confidently with correct pronunciation. Learners are guided step by step to improve flow, accuracy, and consistency in recitation. Teachers focus on correcting mistakes and strengthening reading skills through regular practice. Ideal for students who can read basic Arabic and want to improve Quran recitation.\n\n**Learning Guides:** Explore general ideas for balancing school and Quran study in our [learning guide](/blog/8).",
+    fullDesc: "This course supports learners as they practise reading the Holy Quran and work on pronunciation, reading flow and consistency in recitation. Teachers focus on correcting mistakes and strengthening reading skills through regular practice. Ideal for students who can read basic Arabic and want to improve Quran recitation.\n\n**Learning Guides:** Explore general ideas for balancing school and Quran study in our [learning guide](/blog/8).",
     image: "/images/online-quran-reading-course.webp",
     altText: "Online Quran Reading Course – Fluent and Confident Quran Recitation for Beginners",
     whatYouLearn: [
@@ -319,7 +319,7 @@ const COURSES_DETAILED = [
     title: "Tajweed and Tarteel",
     slug: "tajweed-rules",
     shortDesc: "A course introducing Tajweed rules, Arabic articulation points and measured recitation. Ask about the current syllabus and how the teacher reviews pronunciation.",
-    fullDesc: "This course focuses on perfecting Quran recitation by teaching Tajweed rules and the beauty of Tarteel. Students learn correct pronunciation, articulation points, and rhythmic recitation. Recite the Quran as it was revealed.\n\n**Learning Guides:** Deep dive into our expert guide on [How to Improve Your Tajweed (Practical Tips)](/blog/2) or explore [Makharij for Beginners](/blog/2).",
+    fullDesc: "This course introduces Tajweed rules and Tarteel, with practice in pronunciation, articulation points and measured recitation. Learners can discuss the current syllabus and their starting level with the academy.\n\n**Learning Guides:** Deep dive into our expert guide on [How to Improve Your Tajweed (Practical Tips)](/blog/2) or explore [Makharij for Beginners](/blog/2).",
     image: "/images/quran-tajweed-tarteel-course-online.webp",
     altText: "Online Tajweed Course – Learn Quran with Proper Pronunciation",
     whatYouLearn: [
@@ -530,7 +530,7 @@ const Footer = ({ navigateTo }) => (
             </div>
           </div>
           <p className="text-sm leading-relaxed opacity-60 font-medium max-w-xs">
-            Spreading the light of Quranic wisdom across the globe through expert-led, personalized online education for all generations.
+            Online Quran learning information and course options for children and adults. Contact the academy to discuss current teaching arrangements.
           </p>
           <div className="flex gap-4">
             {[
@@ -1145,7 +1145,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
               { icon: Shield, title: "Monthly Fee Options", desc: "Review the available class plans and fees with the academy before deciding which option suits your learning needs.", color: "from-navy/10 to-navy/5" },
               { icon: Clock, title: "Flexible Scheduling", desc: "Discuss available class times with the academy based on your local time zone and daily routine.", color: "from-gold/20 to-gold/5" },
               { icon: Users, title: "Personalized One-on-One", desc: "Ask the academy which online teaching platform is currently used and how one-to-one lesson arrangements are made.", color: "from-navy/10 to-navy/5" },
-              { icon: Globe, title: "Global Digital Campus", desc: "Learn from the comfort of your home. No commute, no stress—just pure Quranic learning on your device.", color: "from-gold/20 to-gold/5" },
+              { icon: Globe, title: "Online Learning", desc: "Ask the academy about available online lesson arrangements and suitable device requirements.", color: "from-gold/20 to-gold/5" },
               { icon: CheckCircle, title: "Introductory Lessons", desc: "Contact the academy to ask whether an introductory lesson is available before enrolment.", color: "from-navy/10 to-navy/5" }
             ].map((item, idx) => {
               const Icon = item.icon;
@@ -1335,7 +1335,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
               >
                 {plan.popular && (
                   <div className="absolute top-0 right-0 py-2 px-10 bg-gold text-navy font-black text-[10px] uppercase tracking-[0.2em] transform rotate-45 translate-x-10 translate-y-6 shadow-xl">
-                    BEST VALUE
+                    FEATURED PLAN
                   </div>
                 )}
 
@@ -1489,8 +1489,8 @@ const COURSE_SEO = {
     syllabus: ['Arabic alphabet recognition (Huroof-e-Hijai)', 'Makharij – correct articulation points', 'Harakaat: Fatha, Kasra, Damma', 'Tanween, Sukoon, Shaddah', 'Joining letters to form words', 'Reading complete sentences from Noorani Qaida'],
   },
   'quran-reading': {
-    title: 'Online Quran Reading Course | Fluent & Confident Recitation – Almaas Academy',
-    description: 'Improve your Quran reading with our guided online course. Learn fluent, accurate recitation with correct pronunciation through one-to-one online lessons for kids and adults.',
+    title: 'Online Quran Reading Course | Build Recitation Skills – Almaas Academy',
+    description: 'Explore guided Quran reading lessons for children and adults, with practice in pronunciation, reading flow and recitation. Contact the academy to confirm the current syllabus.',
     faqs: [
       { q: 'What is the prerequisite for the Quran Reading course?', a: 'Students should have completed the Qaida or already be able to recognize Arabic letters and basic vowel signs.' },
       { q: 'How many classes per week are recommended?', a: 'We recommend at least 3 classes per week for steady progress. Weekend-only plans are also available.' },
@@ -1512,7 +1512,7 @@ const COURSE_SEO = {
     title: 'Online Quran Translation Course | Word-by-Word Meaning – Almaas Academy',
     description: 'Learn the meaning of the Quran with our word-by-word translation course. Understand every verse with clarity under teacher guidance. Online lessons for children and adults; contact the academy to confirm availability for your location.',
     faqs: [
-      { q: 'What language is the translation taught in?', a: 'Translation is primarily taught in English and Urdu, catering to our global student base.' },
+      { q: 'What language is the translation taught in?', a: 'Ask the academy which teaching-language options are currently available for Quran translation lessons.' },
       { q: 'Will I be able to understand Salah after this course?', a: 'The course may help learners explore the meanings of selected Quranic passages. Ask which Surahs and duas are included; understanding and personal outcomes vary.' },
       { q: 'Is Arabic grammar taught in the Translation course?', a: 'Basic Quranic vocabulary is covered. For in-depth Arabic grammar, our Arabic Language course is the natural next step.' },
     ],
@@ -1523,20 +1523,20 @@ const COURSE_SEO = {
     description: 'Study Quran Tafseer online and explore the context, themes, wisdom, and guidance of Quranic verses. Advanced course for dedicated learners seeking deep understanding.',
     faqs: [
       { q: 'Which Tafseer sources do you use?', a: 'Ask the academy which Tafseer references and teaching materials are used for the selected course and level.' },
-      { q: 'What level should I be before joining Tafseer?', a: 'Students should be fluent in reading the Quran and ideally have some understanding of basic Arabic vocabulary (Translation level).' },
+      { q: 'What level should I be before joining Tafseer?', a: 'A learner who can read the Quran and has some familiarity with basic Arabic vocabulary may find Tafseer study more accessible. Contact the academy to discuss the expected starting level.' },
       { q: 'Does the Tafseer course increase faith?', a: 'Studying Tafseer can deepen a learner’s understanding of Quranic themes. Personal spiritual outcomes vary.' },
     ],
     syllabus: ['Shan-e-Nuzool (context of revelation)', 'Linguistic analysis of key Arabic terms', 'Cross-referencing Ayahs with Hadith', 'Ahkam (legal rulings) derived from verses', 'Overarching themes of selected Surahs', 'Applying Quranic guidance to modern life'],
   },
   'arabic-language': {
     title: 'Online Arabic Language Course | Learn Quranic Arabic – Almaas Academy',
-    description: 'Learn Arabic online with our structured Quranic Arabic course. Master reading, writing, grammar (Nahw & Sarf) and vocabulary. Beginner to intermediate classes for all ages.',
+    description: 'Explore Quranic Arabic topics such as reading, writing, grammar (Nahw and Sarf) and vocabulary. Contact the academy to confirm the current syllabus and suitable learner level.',
     faqs: [
       { q: 'Is this Modern Standard Arabic or Quranic Arabic?', a: 'Our focus is Quranic Arabic (Classical Arabic), which is the language of the Holy Quran and the primary goal for Muslim students. Modern Standard Arabic elements are included where relevant.' },
       { q: 'How is Quranic Arabic different from conversational Arabic?', a: 'Quranic Arabic is the classical form of the language. While learning it improves overall comprehension, the primary goal is understanding the Quran, not everyday conversation.' },
       { q: 'How long before I can read the Quran with understanding?', a: 'Progress depends on prior knowledge, lesson frequency and independent practice. Ask the academy to discuss realistic learning goals for your starting level.' },
     ],
-    syllabus: ['Arabic alphabet and script mastery', 'Nahw (Syntax) – sentence structure', 'Sarf (Morphology) – verb conjugation', 'Quranic vocabulary (top 500 words)', 'Reading and parsing Quranic verses', 'Building sentences in Classical Arabic'],
+    syllabus: ['Arabic alphabet and script practice', 'Nahw (Syntax) – sentence structure', 'Sarf (Morphology) – verb conjugation', 'Quranic vocabulary and commonly used words', 'Reading and parsing Quranic verses', 'Building sentences in Classical Arabic'],
   },
   'new-muslim-guide': {
     title: 'Online Quran & Islam Course for New Muslims | Almaas Academy',
@@ -2095,7 +2095,7 @@ const ReviewsPage = ({ reviews, loadingReviews, navigateTo, handleReviewSubmit, 
 const ContactPage = ({ handleSubmit, formStatus, courses, navigateTo }) => (
   <div className="min-h-screen bg-offwhite">
     <Helmet>
-      <title>Contact Us | Book Your Free Quran Trial Class</title>
+      <title>Contact Almaas Online Quran Academy | Enquire About Classes</title>
       <meta name="description" content="Contact Almaas Online Quran Academy to ask about Quran courses, introductory lessons, fees and available class arrangements." />
       <link rel="canonical" href="https://www.almaasonlinequranacademy.online/contact" />
     </Helmet>
@@ -2406,7 +2406,7 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {pricingPlans.slice(0, 3).map((plan, idx) => (
               <div key={idx} className="bg-white p-8 rounded-3xl shadow-xl border border-navy/5 relative hover:border-gold transition flex flex-col h-full transform hover:-translate-y-2 duration-300">
-                {plan.popular && <span className="absolute -top-4 left-1/2 -translate-x-1/2 bg-navy text-white px-4 py-1 rounded-full text-sm font-bold">Best Value</span>}
+                {plan.popular && <span className="absolute -top-4 left-1/2 -translate-x-1/2 bg-navy text-white px-4 py-1 rounded-full text-sm font-bold" >Featured Plan</span>}
                 <h3 className="text-xl font-black text-navy mb-4">{plan.name}</h3>
                 <div className="text-4xl font-black text-navy mb-6">{plan.price}<span className="text-sm opacity-60">/mo</span></div>
                 <ul className="space-y-3 mb-8 flex-1">
@@ -2561,7 +2561,7 @@ const QuickChat = ({ navigateTo, setShowPopup, isOpen, onToggle }) => {
   const [isTyping, setIsTyping] = useState(false);
 
   const quickActions = [
-    { label: 'Book Free Demo', action: () => { setShowPopup(true); onToggle(); } },
+    { label: 'Ask About Introductory Lessons', action: () => { setShowPopup(true); onToggle(); } },
     { label: 'View Courses', action: () => { navigateTo('/courses'); onToggle(); } },
     { label: 'Check Pricing', action: () => { navigateTo('/pricing'); onToggle(); } }
   ];
