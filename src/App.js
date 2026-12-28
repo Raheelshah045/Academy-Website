@@ -33,7 +33,7 @@ const REGION_CONFIGS = {
     multiplier: 1.25,
     h1: "Online Quran Classes in the USA for Kids & Adults",
     seoTitle: "Online Quran Classes in USA | 1-on-1 Quran Tutors for Kids & Adults",
-    seoDesc: "Learn Quran online in the USA with one-to-one classes for children and adults. Choose flexible lesson times aligned with US time zones and start with a 3-day free trial.",
+    seoDesc: "Learn Quran online in the USA with one-to-one lessons for children and adults. Choose flexible class times aligned with US time zones and try three free lessons before enrolling.",
     keywords: ["online quran academy usa", "learn quran online usa", "hifz classes online usa", "online quran classes for kids in usa with tajweed", "best online quran tutor new york", "affordable quran classes monthly fee usd", "Online Quran Academy USA", "Online Quran Teacher New York", "Quran Academy for Kids in Texas", "Arabic Teacher for Kids in USA", "Online Quran Center Chicago", "Quran Classes Houston"],
     langCode: "en-us",
     slug: "usa"
@@ -75,8 +75,8 @@ const REGION_CONFIGS = {
     multiplier: 1.7, 
     langCode: "en-ca",
     slug: "quran-classes-canada",
-    seoTitle: "Online Quran Tutor Canada | Best Quran School Toronto",
-    seoDesc: "Looking for an expert Quran tutor in Canada? We offer personalized online Quran learning for kids and adults in Toronto and beyond. Register for a free trial!",
+    seoTitle: "Online Quran Classes Canada | One-to-One Quran Tutors",
+    seoDesc: "Learn Quran online in Canada with one-to-one lessons for children and adults. Explore Quran reading, Tajweed and Hifz with flexible class times.",
     keywords: ["quran tutor canada", "online islamic classes toronto", "learn quran online canada", "best quran teacher canada"]
   },
   'Australia': { 
@@ -88,8 +88,8 @@ const REGION_CONFIGS = {
     multiplier: 1.9, 
     langCode: "en-au",
     slug: "quran-classes-australia",
-    seoTitle: "Online Quran School Australia | Quran Learning Sydney",
-    seoDesc: "Best Online Quran School in Australia. Join 1-on-1 Quran classes in Sydney, Melbourne, and Perth with qualified teachers. Reliable Islamic education for kids.",
+    seoTitle: "Online Quran Classes Australia | One-to-One Quran Tutors",
+    seoDesc: "Learn Quran online in Australia with one-to-one lessons for children and adults. Explore Quran reading, Tajweed and Hifz with flexible class times.",
     keywords: ["online quran school australia", "quran learning sydney", "learn quran online australia", "online quran classes melbourne"]
   },
   'Europe': { name: 'Europe', currency: 'EUR', symbol: '€', timezones: 'CET/EET', paymentMethods: 'IBAN/Stripe', multiplier: 1.15, langCode: "en-eu", seoTitle: "Online Quran Academy Europe | English Speaking Quran Tutor Online", seoDesc: "Leading Online Quran Academy for students in Europe. Learn with English speaking tutors at your own pace. Start your Quran journey today!", keywords: ["online quran academy europe", "english speaking quran tutor online", "learn quran online europe"] }
