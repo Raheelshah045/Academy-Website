@@ -970,26 +970,26 @@ const TrustCredibilitySection = ({ selectedRegion, REGION_CONFIGS }) => {
 const MeetOurTeam = () => {
   const team = [
     {
-      name: "Hafiz Syed Raheel Shah",
+      name: "Syed Raheel Shah",
       role: "Founder & CEO",
       bio: "Leads the academy and oversees its direction, course planning and day-to-day coordination.",
       image: "/images/team/raheel.webp",
       link: "https://raheeljamal.vercel.app"
     },
     {
-      name: "Hafiz Muhammad Huzaifa Ansari",
+      name: "Muhammad Huzaifa Ansari",
       role: "Academic Team",
       bio: "Supports the academy’s academic coordination and course-related enquiries.",
       image: "/images/team/huzaifa.webp"
     },
     {
-      name: "Hafiz Usaid Siddiqui",
+      name: "Usaid Siddiqui",
       role: "Operations Team",
       bio: "Supports lesson coordination and the academy’s day-to-day operations.",
       image: "/images/team/usaid.webp"
     },
     {
-      name: "Hafiz Syed Subhan Shah",
+      name: "Syed Subhan Shah",
       role: "Teaching Team",
       bio: "Supports one-to-one lesson delivery and student learning activities.",
       image: "/images/team/subhan.webp"
@@ -2073,7 +2073,8 @@ const ReviewsPage = ({ reviews, loadingReviews, navigateTo, handleReviewSubmit, 
       <div className="pt-24 pb-20 px-4">
         <div className="max-w-4xl mx-auto">
           <h1 className="text-5xl font-black text-navy mb-4 text-center">Public Reviews</h1>
-          <p className="text-darkgray text-lg text-center mb-12">What our students and parents say about Almaas Academy</p>
+          <p className="text-darkgray text-lg text-center mb-4">Feedback submitted by visitors about their experience with Almaas Academy.</p>
+          <p className="text-darkgray/70 text-sm text-center mb-12">Names and experiences are displayed as submitted and are not independently verified.</p>
           {loadingReviews && (
             <div className="flex justify-center py-12"><div className="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-navy"></div></div>
           )}
@@ -2099,35 +2100,7 @@ const ReviewsPage = ({ reviews, loadingReviews, navigateTo, handleReviewSubmit, 
             <button onClick={() => { const element = document.getElementById('review-form'); if (element) element.scrollIntoView({ behavior: 'smooth' }); }} className="bg-gold text-navy px-8 py-4 rounded-xl font-black hover:bg-gold/90 transition shadow-xl">Write a Review</button>
           </div>
 
-          {/* Reviews Section */}
-          <section className="py-24 px-4 bg-offwhite/50 border-t border-navy/5">
-            <div className="max-w-7xl mx-auto">
-              <div className="text-center mb-16">
-                <h2 className="text-4xl md:text-5xl font-black mb-4">What Students in <span className="text-navy">{currentRegion.name}</span> Say</h2>
-                <p className="text-darkgray text-lg font-medium">Feedback shared by students and parents</p>
-              </div>
-              <div className="grid md:grid-cols-3 gap-8 mb-12">
-                {[...reviews]
-                  .sort((a, b) => (a.location === currentRegion.name ? -1 : b.location === currentRegion.name ? 1 : 0))
-                  .slice(0, 3)
-                  .map((review) => (
-                    <div key={review.id} className="bg-white p-8 rounded-3xl shadow-xl border border-navy/5 flex flex-col hover:border-gold transition-colors duration-300">
-                      <div className="flex text-gold mb-4">
-                        {[...Array(5)].map((_, i) => <Star key={i} className={`w-4 h-4 ${i < review.rating ? 'fill-gold' : 'text-gray-300'}`} />)}
-                      </div>
-                      <p className="text-darkgray italic mb-6 flex-1 text-lg">"{review.text}"</p>
-                      <div className="flex items-center justify-between border-t border-navy/5 pt-4">
-                        <div>
-                          <span className="font-bold text-navy block">{review.name}</span>
-                          <span className="text-xs text-gold font-bold">{review.location || 'Student'}</span>
-                        </div>
-                        <span className="text-xs text-darkgray/50">{review.date}</span>
-                      </div>
-                    </div>
-                  ))}
-              </div>
-            </div>
-          </section>
+          <p className="text-sm text-darkgray/70 text-center mt-8 mb-8">Reviews are submitted by visitors. Names and experiences are displayed as submitted and are not independently verified.</p>
           {/* Review Form right here on the reviews page */}
           <ReviewForm handleReviewSubmit={handleReviewSubmit} newReview={newReview} setNewReview={setNewReview} reviewStatus={reviewStatus} />
         </div>
