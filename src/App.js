@@ -870,7 +870,7 @@ const CoursesPage = ({ COURSES_DETAILED, navigateTo }) => (
                       boxShadow: '0 4px 16px rgba(10,29,55,0.3)',
                       transition: 'transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease',
                     }}
-                    onMouseEnter={e = to={`/courses/${course.slug}`}> {
+                    to={`/courses/${course.slug}`} onMouseEnter={e => {
                       e.currentTarget.style.transform = 'scale(1.04)';
                       e.currentTarget.style.boxShadow = '0 8px 28px rgba(10,29,55,0.4)';
                       e.currentTarget.style.background = 'linear-gradient(135deg, #112952 0%, #1c3e76 100%)';
