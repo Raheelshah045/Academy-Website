@@ -2061,8 +2061,6 @@ const BlogDetailPage = ({ BLOGS, navigateTo, setShowPopup }) => {
   );
 };
 const ReviewsPage = ({ reviews, loadingReviews, navigateTo, handleReviewSubmit, newReview, setNewReview, reviewStatus, selectedRegion, REGION_CONFIGS }) => {
-  const currentRegion = REGION_CONFIGS[selectedRegion] || REGION_CONFIGS['USA'];
-
   return (
     <div className="min-h-screen bg-offwhite">
       <Helmet>
