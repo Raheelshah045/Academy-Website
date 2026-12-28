@@ -36,7 +36,7 @@ function buildRouteMetadata() {
   add("/", "Online Quran Academy | One-to-One Quran Lessons with Tajweed",
     "Join Almaas Online Quran Academy for one-to-one online Quran lessons with Tajweed for children and adults. Explore Quran reading, Hifz, Islamic studies and Arabic learning. Contact the academy to confirm available class arrangements.",
     "Online Quran Lessons for Children and Adults", "Almaas Online Quran Academy lists one-to-one online learning options for children and adults, including Qaida, Quran reading, Tajweed, memorisation and Islamic studies. Contact the academy to confirm current course details, teacher arrangements, fees and available class times before enrolling.");
-  add("/courses", "Our Quran Courses | Comprehensive Islamic Education Online",
+  add("/courses", "Quran and Islamic Courses | Almaas Online Quran Academy",
     "Explore online Quran and Islamic courses including Qaida, Quran reading, Hifz, Tajweed, Arabic and Islamic studies for children and adults.",
     "Online Quran and Islamic Courses", "Explore the academy’s listed courses and ask about the current syllabus, teacher qualifications, lesson format and suitable starting level before enrolment.");
   add("/pricing", "Quran Class Fees & Enrolment | Almaas Online Quran Academy",
@@ -48,9 +48,9 @@ function buildRouteMetadata() {
   add("/blogs", "Islamic Articles & Quran Learning Tips | Almaas Blogs",
     "Read articles and learning guides about Quran reading, Tajweed, memorization and Islamic education for families and adult learners.",
     "Quran Learning Articles and Guides", "Browse educational articles about Quran reading, Tajweed, memorisation, adult learning and balancing study with other responsibilities. Religious references are provided for learning and are not a substitute for qualified scholarly guidance.");
-  add("/reviews", "Student Reviews & Testimonials | Almaas Academy Feedback",
+  add("/reviews", "Visitor Feedback | Almaas Online Quran Academy",
     "Read feedback shared by students and parents about their learning experience with Almaas Online Quran Academy.",
-    "Student and Parent Reviews", "Feedback on this page is submitted by visitors and is not independently verified. Reviews are shown only when feedback has been submitted; the academy does not use fabricated sample testimonials.");
+    "Visitor Feedback", "Feedback on this page is submitted by visitors and is not independently verified. Reviews are shown only when feedback has been submitted; the academy does not use fabricated sample testimonials.");
   add("/contact", "Contact Almaas Online Quran Academy | Enquire About Classes",
     "Contact Almaas Online Quran Academy to ask about one-to-one Quran lessons, course options, class schedules and trial lessons.",
     "Contact Almaas Online Quran Academy", "Use the enquiry form to share the course you are interested in, the learner’s current level and your preferred days and time zone. Ask the academy to confirm available lesson times, fees and teaching arrangements.");
@@ -120,7 +120,7 @@ function buildRouteMetadata() {
     const customTitle = seoEntry ? extractSingleQuoted(seoEntry[1], "title") : "";
     const customDescription = seoEntry ? extractSingleQuoted(seoEntry[1], "description") : "";
     add("/courses/" + slug, customTitle || seoTitle, customDescription || description, title,
-      description + " Course topics listed by the academy include:", topics);
+      description + " The topics below are indicative; confirm the current syllabus, teaching approach and lesson arrangements with the academy before enrolling. Topics listed by the academy include:", topics);
   }
 
   const blogPattern = /id:\s*(\d+),\s*title:\s*"((?:\\.|[^"\\])*)",[\s\S]{0,1000}?seoDesc:\s*"((?:\\.|[^"\\])*)",[\s\S]{0,500}?excerpt:\s*"((?:\\.|[^"\\])*)"/g;
