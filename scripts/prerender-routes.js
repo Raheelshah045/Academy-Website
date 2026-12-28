@@ -74,6 +74,17 @@ function buildRouteMetadata() {
   }
 
   const coursePattern = /title:\s*"((?:\\.|[^"\\])*)",\s*slug:\s*"([^"]+)",\s*shortDesc:\s*"((?:\\.|[^"\\])*)"/g;
+  const courseSeoStart = app.indexOf("const COURSE_SEO = {");
+  const courseSeoEnd = app.indexOf("\n};", courseSeoStart);
+  const courseSeoBlock = courseSeoStart >= 0 && courseSeoEnd > courseSeoStart
+    ? app.slice(courseSeoStart, courseSeoEnd)
+    : "";
+
+  function extractSingleQuoted(source, key) {
+    const match = source.match(new RegExp(key + "\\s*:\\s*'((?:\\\\.|[^'\\\\])*)'"));
+    return match ? match[1].replace(/\\'/g, "'").replace(/\\n/g, " ") : "";
+  }
+
   for (const match of app.matchAll(coursePattern)) {
     const title = match[1].replace(/\\"/g, '"').replace(/\\\\/g, "\\");
     const slug = match[2];
@@ -81,7 +92,12 @@ function buildRouteMetadata() {
     let seoTitle = title + " | Online Class at Almaas Quran Academy";
     if (title.includes("Tajweed")) seoTitle = "Learn Tajweed Online | Quran Pronunciation Lessons";
     if (title.includes("Memorization") || title.includes("Hifz")) seoTitle = "Online Quran Memorization (Hifz) Classes | Almaas";
-    add("/courses/" + slug, seoTitle, description, title);
+
+    const entryPattern = new RegExp("'" + slug + "'\\s*:\\s*\\{([\\s\\S]*?)(?=\\n\\s*'[^']+'\\s*:\\s*\\{|$)");
+    const seoEntry = courseSeoBlock.match(entryPattern);
+    const customTitle = seoEntry ? extractSingleQuoted(seoEntry[1], "title") : "";
+    const customDescription = seoEntry ? extractSingleQuoted(seoEntry[1], "description") : "";
+    add("/courses/" + slug, customTitle || seoTitle, customDescription || description, title);
   }
 
   const blogPattern = /id:\s*(\d+),\s*title:\s*"((?:\\.|[^"\\])*)",[\s\S]{0,700}?seoDesc:\s*"((?:\\.|[^"\\])*)"/g;
