@@ -34,7 +34,7 @@ const REGION_CONFIGS = {
     h1: "Online Quran Classes in the USA for Kids & Adults",
     seoTitle: "Online Quran Classes in USA | 1-on-1 Quran Tutors for Kids & Adults",
     seoDesc: "Explore one-to-one online Quran lessons for children and adults in the USA. Contact Almaas Academy to confirm available class times, current fees and introductory lesson arrangements.",
-    keywords: ["online quran academy usa", "learn quran online usa", "hifz classes online usa", "online quran classes for kids in usa with tajweed", "best online quran tutor new york", "affordable quran classes monthly fee usd", "Online Quran Academy USA", "Online Quran Teacher New York", "Quran Academy for Kids in Texas", "Arabic Teacher for Kids in USA", "Online Quran Center Chicago", "Quran Classes Houston"],
+    keywords: ["online quran academy usa", "learn quran online usa", "hifz classes online usa", "online quran classes for kids in usa with tajweed", "best online quran tutor new york", "Online Quran Academy USA", "Online Quran Teacher New York", "Quran Academy for Kids in Texas", "Arabic Teacher for Kids in USA", "Online Quran Center Chicago", "Quran Classes Houston"],
     langCode: "en-us",
     slug: "usa"
   },
@@ -174,7 +174,7 @@ const COURSES_DETAILED = [
     cta: "Enroll Now and begin your Quran journey from the basics",
     whoFor: "This course is ideal for children as young as 4 years old, adults who have never learned Arabic, and new Muslims who want to begin their journey with the Quran from the very first letter. It is designed for absolute beginners who have zero prior knowledge of the Arabic language.",
     curriculumDepth: "The curriculum starts with the recognition of individual Arabic letters and their various shapes (beginning, middle, and end of words). We then move to the 'Makharij' (points of articulation) to ensure every letter is pronounced from its correct origin. Moving forward, students learn the signs of Harakaat (Fatha, Kasra, Damma), Tanween, Sukoon, and Shaddah. By the end of the course, students are able to join letters to form words and eventually read complete sentences from the Noorani Qaida.",
-    benefitsExt: "Completing the Qaida course provides the essential foundation required for fluent Quran reading. Without this base, a student will struggle with the rules of Tajweed later on. It builds confidence in pronunciation, removes hesitation in reading, and instills a love for the Arabic language. Our teachers use an interactive and patient approach, ensuring that the student never feels overwhelmed by the new script."
+    benefitsExt: "Qaida study can introduce Arabic letters, vowel signs and basic reading patterns that support later Quran reading. The learner’s progress depends on their starting level, practice and lesson plan. Ask the academy which Qaida materials and teaching approach are currently used."
   },
   {
     title: "Quran Reading",
@@ -239,7 +239,7 @@ const COURSES_DETAILED = [
     summary: "Understand the Quran beyond recitation. Learn meanings that guide daily life.",
     cta: "Enroll Now and understand the Quran deeply",
     whoFor: "This course is for those who find themselves reciting the Quran but not fully grasping the divine message. It is aimed at students who want to bridge the gap between recitation and comprehension. If you want to know what Allah is saying to you directly in your daily prayers, this course is for you.",
-    curriculumDepth: "We use a word-for-word translation methodology. Instead of just learning a general summary, students learn the specific meaning of each Arabic word as it appears in the verse. We cover the core vocabulary of the Quran—over 80% of which repeats frequently. This allows the student to start recognizing patterns and meanings even when reading Surahs they haven't specifically studied yet.",
+    curriculumDepth: "We use a word-for-word translation methodology. Instead of just learning a general summary, students learn the specific meaning of each Arabic word as it appears in the verse. The course may introduce frequently occurring Quranic vocabulary and word-by-word translation. Ask for the current syllabus, selected translation references and the level of Arabic knowledge expected.",
     benefitsExt: "Understanding the Quran transforms your 'Khushu' (focus) in Salah. When you know the meaning of the verses being recited, your heart connects with the prayer on a much deeper level. It turns the Quran from a book of recitation into a book of guidance (Hidayah) that you can apply to your daily decisions, ethics, and spirituality."
   },
   {
@@ -262,7 +262,7 @@ const COURSES_DETAILED = [
     cta: "Enroll Now and explore the deeper meanings of the Quran",
     whoFor: "Designed for intermediate and advanced students, this course is for those who want to dive into the deep ocean of Quranic wisdom. It is for seekers of knowledge who want to understand the 'Why' and 'How' behind the revelations.",
     curriculumDepth: "We study specific 'Surahs' in depth, looking at their 'Shan-e-Nuzool' (the context and circumstances under which they were revealed). We rely on authentic classical sources like Tafsir ibn Kathir and Tafsir al-Jalalayn, while making the lessons relevant to modern-day challenges. The course covers linguistic nuances, legal rulings (Ahkam) derived from verses, and the overarching themes of each Surah.",
-    benefitsExt: "Tafseer provides the intellectual framework to understand Islam as a complete way of life. It resolves doubts, provides clarity on complex issues, and strengthens faith through knowledge. By understanding the wisdom of Allah, the student becomes more resilient in their faith and more capable of sharing the message of Islam with others."
+    benefitsExt: "Tafseer study can help learners explore the meanings, themes and context of selected Quranic passages. The syllabus and references should be confirmed with the academy. For personal religious rulings or complex questions, consult a qualified scholar."
   },
   {
     title: "Arabic Language",
@@ -292,7 +292,7 @@ const COURSES_DETAILED = [
     shortDesc: "A supportive course tailored for new Muslims, covering the basics of Islam, daily prayers, Quran reading, and essential beliefs to help start your spiritual journey.",
     fullDesc: "This supportive course is designed for new Muslims to learn Islam in a clear, simple, and welcoming way. It covers essential beliefs, worship, and daily Islamic practices to help new Muslims feel confident and comfortable in their faith.",
     image: "/images/new-muslim-quran-course-online.webp",
-    altText: "New Muslim Quran and Islam Course – Start Your Islamic Journey with Expert Guidance Online",
+    altText: "Online course introducing foundational Quran reading and Islamic learning topics",
     whatYouLearn: [
       "Basic Islamic beliefs",
       "How to pray Salah",
@@ -358,7 +358,7 @@ const COURSES_DETAILED = [
     shortDesc: "A traditional Islamic studies course covering core subjects like Fiqh, Hadith, Tafseer, and Arabic grammar designed to build strong scholarly foundations.",
     fullDesc: "Dars-e-Nizami is a traditional Islamic studies program covering major Islamic sciences. It is designed for serious students seeking scholarly knowledge in Fiqh, Hadith, Tafseer, and Arabic grammar.",
     image: "/images/dars-e-nizami-islamic-scholarship-course.webp",
-    altText: "Dars e Nizami Islamic Studies Course Online – Traditional Islamic Scholarship with Expert Scholars",
+    altText: "Online Islamic studies course covering selected traditional subjects",
     whatYouLearn: [
       "Fiqh and Islamic rulings",
       "Hadith studies",
@@ -371,13 +371,13 @@ const COURSES_DETAILED = [
     summary: "A complete path to Islamic scholarship. Build deep knowledge of Islamic sciences.",
     cta: "Enroll Now and begin your scholarly Islamic journey",
     whoFor: "This is for the 'Tulab-ul-Ilm' (Students of Knowledge) who want to become future leaders, teachers, and scholars of Islam. It is a long-term commitment for those who want to study the religion systematically from its primary sources.",
-    curriculumDepth: "The Dars-e-Nizami curriculum is the gold standard for Islamic scholarship. It includes advanced Arabic grammar, Logic (Mantiq), Islamic Jurisprudence (Fiqh), Principles of Fiqh (Usul al-Fiqh), Hadith studies (including the Sihah al-Sittah), and Tafseer. We offer this program in levels, allowing students to progress from foundational years to specialization.",
-    benefitsExt: "Graduates of this program gain a deep, comprehensive understanding of Islam that allows them to provide guidance to their communities. It builds critical thinking, linguistic mastery, and a firm grounding in the Islamic intellectual tradition, enabling them to navigate modern challenges with classical wisdom."
+    curriculumDepth: "The academy should confirm whether this programme currently follows a formal Dars-e-Nizami syllabus. Ask for the course outline, levels, teaching staff, assessment method and any formal recognition before enrolling. Topics in traditional programmes may include Arabic grammar, logic, fiqh, usul al-fiqh, hadith and tafseer, but the actual syllabus can vary by institution.",
+    benefitsExt: "This programme is intended to introduce selected Islamic sciences. Course completion should not be represented as conferring scholar status or formal recognition unless the academy can document the relevant curriculum, assessment and accreditation."
   },
   {
     title: "Short Shariah",
     slug: "basic-fiqh",
-    shortDesc: "A concise course introducing the basic principles of Islamic law, covering daily practices, ethics, and worship according to the teachings of the Quran and Sunnah.",
+    shortDesc: "A course introducing selected topics in Islamic law, daily worship and ethics. Contact the academy to confirm the syllabus, references and teaching approach.",
     fullDesc: "This concise course introduces the basic principles of Islamic law in a simple and practical way. It focuses on daily worship, ethics, and personal responsibilities according to Quran and Sunnah.",
     image: "/images/short-shariah-course-online.webp",
     altText: "Short Shariah Course Online – Learn Basic Islamic Law and Daily Practices with Qualified Teachers",
@@ -394,12 +394,12 @@ const COURSES_DETAILED = [
     cta: "Enroll Now and learn Shariah for daily life",
     whoFor: "For busy Muslims who want to ensure their daily lives are aligned with Islamic law but don't have the time for a full scholarly program. It's for those who want clear answers on the essentials of worship and social dealings.",
     curriculumDepth: "We cover the 'Fiqh of Worship' (the rulings of Salah, Zakat, Fasting, and Hajj) and the 'Fiqh of Transactions' (basic ethics of business and family law). The focus is on the most common issues a Muslim faces in their daily life in a modern environment.",
-    benefitsExt: "This course provides peace of mind that your worship is valid and your earnings are Halal. It simplifies complex legal concepts into actionable knowledge, helping you live a life that is pleasing to Allah while fulfilling your worldly responsibilities."
+    benefitsExt: "This course may introduce selected topics related to worship, ethics and everyday transactions. Completing a course does not itself certify that an individual’s worship or financial dealings are valid; ask about the syllabus and consult a qualified scholar for personal rulings."
   },
   {
     title: "Farz-e-Uloom",
     slug: "essential-knowledge",
-    shortDesc: "An essential course covering the basic Islamic knowledge every Muslim must know like beliefs, prayer, purification, and daily obligations in light of the Shariah.",
+    shortDesc: "A course introducing foundational Islamic topics such as beliefs, purification, prayer and daily obligations. Confirm the syllabus and scholarly references with the academy before enrolling.",
     fullDesc: "This essential course covers the basic Islamic knowledge that every Muslim must know. It explains beliefs, worship, and obligations clearly to ensure correct practice in daily life.",
     image: "/images/farz-e-uloom-essential-islamic-knowledge.webp",
     altText: "Online Islamic Classes for Children – Learn Dua and Salah Online",
@@ -422,7 +422,7 @@ const COURSES_DETAILED = [
     title: "Urdu Language Course",
     slug: "urdu-language",
     shortDesc: "An Urdu language course for learners interested in developing their speaking, reading or writing skills. Contact the academy to confirm the current syllabus, learner levels and lesson arrangements.",
-    fullDesc: "Our Urdu Language Course is one of the most comprehensive online programs available, focusing on the four core pillars of language mastery: speaking, reading, writing, and comprehension. Using a modern, interactive teaching methodology, we move beyond simple memorization to ensure students truly understand the nuances of the language. \n\nStarting with the unique Urdu script and phonetics, learners progress to building complex sentences, mastering essential grammar rules, and developing a rich vocabulary for daily use. All sessions are 1-on-1, allowing the teacher to adapt the pace and style to the student's individual learning curve. Whether you are a child starting from scratch or an adult looking to polish your formal Urdu skills, our teachers provide guidance tailored to the student's learning needs.\n\n**Learning Guides:** Includes our exclusive [Complete Urdu Language Guide – Master Urdu Fast](/contact) which provides step-by-step instructions for effective retention and daily practice routines.",
+    fullDesc: "The Urdu course may cover speaking, reading, writing and comprehension, depending on the current syllabus and learner level. Contact the academy to confirm which skills, materials and assessments are included. \n\nStarting with the unique Urdu script and phonetics, learners progress to building complex sentences, mastering essential grammar rules, and developing a rich vocabulary for daily use. All sessions are 1-on-1, allowing the teacher to adapt the pace and style to the student's individual learning curve. Whether you are a child starting from scratch or an adult looking to polish your formal Urdu skills, our teachers provide guidance tailored to the student's learning needs.\n\n**Learning Guides:** Includes our exclusive [Complete Urdu Language Guide – Master Urdu Fast](/contact) which provides step-by-step instructions for effective retention and daily practice routines.",
     image: "/images/urdu-language-course-online.webp",
     bannerImage: "/images/urdu-language-course-banner.webp",
     altText: "Urdu Language Course for Kids and Adults – Learn to Speak, Read, and Write Urdu Online at Almaas Academy",
@@ -448,7 +448,7 @@ const COURSES_DETAILED = [
   }
 ];
 const LogoImage = ({ className }) => (
-  <img src="/images/almaas-online-quran-academy-logo.webp" alt="Almaas Online Quran Academy – Best Online Quran Academy for Kids and Adults" className={className} width="64" height="64" />
+  <img src="/images/almaas-online-quran-academy-logo.webp" alt="Almaas Online Quran Academy logo" className={className} width="64" height="64" />
 );
 
 
@@ -1314,7 +1314,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
               Affordable <span className="text-gold">Pricing</span>
             </h2>
             <div className="w-24 h-1.5 bg-gold mx-auto mb-6 rounded-full"></div>
-            <p className="text-darkgray text-xl font-medium max-w-2xl mx-auto italic">Highly affordable Quran plans designed for quality learning and consistency.</p>
+            <p className="text-darkgray text-xl font-medium max-w-2xl mx-auto italic">Contact the academy to confirm current fees, payment terms, available lesson frequency and what is included before enrolling.</p>
           </div>
 
           <div className="max-w-xl mx-auto mb-20 px-4">
@@ -2500,8 +2500,8 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
                 <p className="text-darkgray leading-relaxed text-sm">Children can ask about beginner Qaida, Quran reading, Tajweed and memorization lessons. The academy can discuss the learner’s current level and suitable course before enrollment.</p>
               </div>
               <div className="bg-white p-8 rounded-2xl shadow-sm border border-navy/5">
-                <h3 className="text-xl font-bold text-navy mb-4">How do I schedule Quran lessons around school hours in {currentRegion.timezones}?</h3>
-                <p className="text-darkgray leading-relaxed text-sm">Contact the academy to discuss available class times around school or work in your {currentRegion.timezones} time zone.</p>
+                <h3 className="text-xl font-bold text-navy mb-4">How can I ask about Quran lesson times in my local time zone?</h3>
+                <p className="text-darkgray leading-relaxed text-sm">Contact the academy with your preferred days and local time zone to confirm whether suitable class times are currently available.</p>
               </div>
               <div className="bg-white p-8 rounded-2xl shadow-sm border border-navy/5">
                 <h3 className="text-xl font-bold text-navy mb-4">Can adults start learning Quran from the basics in {currentRegion.name}?</h3>
