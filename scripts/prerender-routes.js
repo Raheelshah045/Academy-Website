@@ -96,13 +96,13 @@ function buildRouteMetadata() {
 
 function replaceMeta(html, name, content) {
   const tag = '<meta name="' + name + '" content="' + escapeHtml(content) + '" />';
-  const pattern = new RegExp('<meta\\\\s+name="' + name + '"[^>]*>', "i");
+  const pattern = new RegExp('<meta\\s+name="' + name + '"[^>]*>', "i");
   return pattern.test(html) ? html.replace(pattern, tag) : html.replace("</head>", "  " + tag + "\n</head>");
 }
 
 function replaceProperty(html, property, content) {
   const tag = '<meta property="' + property + '" content="' + escapeHtml(content) + '" />';
-  const pattern = new RegExp('<meta\\\\s+property="' + property + '"[^>]*>', "i");
+  const pattern = new RegExp('<meta\\s+property="' + property + '"[^>]*>', "i");
   return pattern.test(html) ? html.replace(pattern, tag) : html.replace("</head>", "  " + tag + "\n</head>");
 }
 
