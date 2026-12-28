@@ -136,15 +136,15 @@ const FAQS = [
   { q: "Is learning Quran online effective for adults in Dubai?", a: "Absolutely. Our online platform provides high-quality video and audio, making it feel like the teacher is right next to you. For busy professionals in UAE, we offer flexible timings that work around work schedules and GST time zones." },
   { q: "What is the best way to choose an online Quran academy?", a: "Look for academies that offer qualified teachers with Ijazah, flexible scheduling in your local time zone, and a transparent pricing structure. Always start with a free trial to ensure the teaching style matches your learning needs." },
   { q: "Who can enroll in our online Quran lessons?", a: "Our classes are open to everyone, including toddlers (starting age 4), school-going children, university students, and busy adults. We have specialized modules for both beginners and advanced students." },
-  { q: "How do I schedule classes around my UK school or work hours?", a: "We adapt to your schedule. Whether you need classes on weekend mornings (GMT) or weekday evenings after school, our tutors are available 24/7 to accommodate your specific routine." },
-  { q: "Are your teachers qualified to teach Tajweed and Tarteel?", a: "Yes, all our teachers have completed formal training and hold certifications (Ijazah) in Tajweed. They are experts in correcting pronunciation (Makharij) and helping students reach a professional level of recitation." },
+  { q: "How do I schedule classes around my UK school or work hours?", a: "Class times can be discussed around your preferred days and local time zone. Contact the academy with your availability to confirm suitable slots." },
+  { q: "Are your teachers qualified to teach Tajweed and Tarteel?", a: "Teacher qualifications can vary by instructor and course. Contact the academy before enrolling to confirm the assigned teacher’s Tajweed training and relevant credentials." },
   { q: "Do I need a laptop for my online Quran classes?", a: "You can join using any device—laptop, tablet, or smartphone. However, for the best learning experience, we recommend a tablet or laptop with a stable internet connection and a pair of headphones." },
   { q: "What if I miss a class?", a: "Missed classes can be rescheduled depending on prior notice provided to the teacher or academy." },
   { q: "What time zones do you cover?", a: "Classes are available worldwide including the USA, UK, Canada, Australia, and Middle East. We adapt to your local time zone." },
   { q: "Do you offer a free trial class?", a: "Yes, we offer a free trial class so students can experience our teaching method before committing to enrollment." },
   { q: "What are the monthly fees?", a: "Fees vary depending on classes per week and course type. Please check our pricing section or contact us for a detailed fee structure." },
   { q: "How can I make payment?", a: "Payments can be made via bank transfer, online transfer, or various international payment methods." },
-  { q: "Is online Quran learning safe for kids?", a: "Yes. Classes are conducted in a secure environment with monitored sessions and professional, vetted teachers." },
+  { q: "Is online Quran learning safe for kids?", a: "Parents can contact the academy before enrolling to discuss lesson arrangements, teacher details and any supervision preferences." },
   { q: "How do you keep children engaged?", a: "We use interactive teaching, gentle correction, motivation techniques, and structured lesson plans tailored for younger minds." },
   { q: "Is learning the Quran online permissible in Islam?", a: "Yes. Seeking knowledge is obligatory in Islam. As long as proper Tajweed and teacher supervision are maintained, online learning is highly beneficial." },
   { q: "Will students learn proper Tajweed?", a: "Absolutely. Tajweed rules are applied and corrected live during every session to ensure accurate and beautiful recitation." },
@@ -641,7 +641,7 @@ const Footer = ({ navigateTo }) => (
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-gold opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-gold"></span>
               </div>
-              <span className="text-[11px] font-black uppercase tracking-[0.2em] text-white/40">Available 24/7 Worldwide</span>
+              <span className="text-[11px] font-black uppercase tracking-[0.2em] text-white/40">Flexible Online Scheduling Worldwide</span>
             </div>
           </div>
         </div>
