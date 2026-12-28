@@ -1498,7 +1498,7 @@ const COURSE_SEO = {
     description: 'Start your Quran journey with our Foundation Quran Course. Learn Arabic alphabet for kids, Noorani Qaida online, and basic pronunciation with online teachers.',
     faqs: [
       { q: 'How old should a child be to start Qaida?', a: 'Children as young as 4 years old can start our Qaida course. We have teachers who work with young learners with patience and interactive methods.' },
-      { q: 'How long does the Qaida course take to complete?', a: 'Typically 2–3 months depending on the student\'s age, learning pace, and frequency of classes per week.' },
+      { q: 'How long does the Qaida course take to complete?', a: 'The time required varies with the learner’s starting point, practice and lesson frequency. Ask the academy to discuss an individual study plan.' },
       { q: 'Do I need any prior knowledge to enroll in Qaida?', a: 'No prior knowledge is required. This course is designed for absolute beginners starting from zero.' },
     ],
     syllabus: ['Arabic alphabet recognition (Huroof-e-Hijai)', 'Makharij – correct articulation points', 'Harakaat: Fatha, Kasra, Damma', 'Tanween, Sukoon, Shaddah', 'Joining letters to form words', 'Reading complete sentences from Noorani Qaida'],
@@ -1515,31 +1515,31 @@ const COURSE_SEO = {
   },
   'hifz-memorization': {
     title: 'Online Hifz Program | Memorize Quran at Home with Private Hifz Tutor',
-    description: 'Join our structured Online Hifz Program. Online Quran Memorization for Kids and Adults with daily revision plans, private tutors, and Tajweed focus. Become a Hafiz today.',
+    description: 'Explore online Quran memorization lessons for learners who want to work on memorisation, revision and recitation. Ask the academy about the teacher, lesson structure and available study plan.',
     faqs: [
       { q: 'Can adults memorize the Quran online?', a: 'Absolutely. Many adults successfully complete Hifz through our structured program. We provide customized plans based on your schedule and memorization speed.' },
       { q: 'What is the daily commitment required for Hifz?', a: 'A minimum of 30–60 minutes of new memorization and 30 minutes of revision daily is recommended for consistent progress.' },
-      { q: 'How do you ensure the memorization is retained long-term?', a: 'We use a structured 3-part system: new lesson (Sabaq), recent revision (Sabqi), and old revision (Manzil). This is the proven classical method used globally.' },
+      { q: 'How do you ensure the memorization is retained long-term?', a: 'Ask the academy which memorisation and revision approach the assigned teacher uses, and how progress and retention are reviewed.' },
     ],
-    syllabus: ['Tajweed correction before starting Hifz', 'Daily new lesson (Sabaq): 5–10 lines', 'Recent revision (Sabqi): last 7 days', 'Old revision (Manzil): full Quran cycle', 'Teacher-supervised recitation testing', 'Completion certificate upon Khatam'],
+    syllabus: ['Tajweed correction before starting Hifz', 'Daily new lesson (Sabaq): 5–10 lines', 'Recent revision (Sabqi): last 7 days', 'Old revision (Manzil): full Quran cycle', 'Teacher-supervised recitation testing', 'Discuss how completion and progress are recorded with the academy'],
   },
   'quran-translation': {
     title: 'Online Quran Translation Course | Word-by-Word Meaning – Almaas Academy',
     description: 'Learn the meaning of the Quran with our word-by-word translation course. Understand every verse with clarity under teacher guidance. Online classes for kids and adults worldwide.',
     faqs: [
       { q: 'What language is the translation taught in?', a: 'Translation is primarily taught in English and Urdu, catering to our global student base.' },
-      { q: 'Will I be able to understand Salah after this course?', a: 'Yes. A core goal of this course is that you understand the Surahs and duas recited in daily prayers, greatly improving your Khushu (focus) in Salah.' },
+      { q: 'Will I be able to understand Salah after this course?', a: 'The course may help learners explore the meanings of selected Quranic passages. Ask which Surahs and duas are included; understanding and personal outcomes vary.' },
       { q: 'Is Arabic grammar taught in the Translation course?', a: 'Basic Quranic vocabulary is covered. For in-depth Arabic grammar, our Arabic Language course is the natural next step.' },
     ],
-    syllabus: ['Core Quranic vocabulary (80% of repeated words)', 'Word-by-word breakdown of Juz Amma', 'Understanding Quranic sentence structure', 'Reflection exercises on key verses', 'Contextual meaning (Tafseer lite)', 'Application of meanings in daily Salah'],
+    syllabus: ['Common Quranic vocabulary and frequently occurring words', 'Word-by-word breakdown of Juz Amma', 'Understanding Quranic sentence structure', 'Reflection exercises on key verses', 'Contextual meaning (Tafseer lite)', 'Application of meanings in daily Salah'],
   },
   'quran-tafseer': {
     title: 'Online Quran Tafseer Course | In-Depth Quranic Commentary – Almaas Academy',
     description: 'Study Quran Tafseer online and explore the context, themes, wisdom, and guidance of Quranic verses. Advanced course for dedicated learners seeking deep understanding.',
     faqs: [
-      { q: 'Which Tafseer sources do you use?', a: 'We primarily use Tafseer ibn Kathir and Tafseer al-Jalalayn, supplemented with modern explanations to relate Quranic wisdom to contemporary life.' },
+      { q: 'Which Tafseer sources do you use?', a: 'Ask the academy which Tafseer references and teaching materials are used for the selected course and level.' },
       { q: 'What level should I be before joining Tafseer?', a: 'Students should be fluent in reading the Quran and ideally have some understanding of basic Arabic vocabulary (Translation level).' },
-      { q: 'Does the Tafseer course increase faith?', a: 'Almost universally, yes. Understanding the context and wisdom of the words of Allah directly strengthens Iman (faith) and provides clarity on complex Islamic concepts.' },
+      { q: 'Does the Tafseer course increase faith?', a: 'Studying Tafseer can deepen a learner’s understanding of Quranic themes. Personal spiritual outcomes vary.' },
     ],
     syllabus: ['Shan-e-Nuzool (context of revelation)', 'Linguistic analysis of key Arabic terms', 'Cross-referencing Ayahs with Hadith', 'Ahkam (legal rulings) derived from verses', 'Overarching themes of selected Surahs', 'Applying Quranic guidance to modern life'],
   },
@@ -1549,7 +1549,7 @@ const COURSE_SEO = {
     faqs: [
       { q: 'Is this Modern Standard Arabic or Quranic Arabic?', a: 'Our focus is Quranic Arabic (Classical Arabic), which is the language of the Holy Quran and the primary goal for Muslim students. Modern Standard Arabic elements are included where relevant.' },
       { q: 'How is Quranic Arabic different from conversational Arabic?', a: 'Quranic Arabic is the classical form of the language. While learning it improves overall comprehension, the primary goal is understanding the Quran, not everyday conversation.' },
-      { q: 'How long before I can read the Quran with understanding?', a: 'After 6 months of consistent study, most students gain the ability to recognize a significant portion of Quranic vocabulary and understand basic sentence structures.' },
+      { q: 'How long before I can read the Quran with understanding?', a: 'Progress depends on prior knowledge, lesson frequency and independent practice. Ask the academy to discuss realistic learning goals for your starting level.' },
     ],
     syllabus: ['Arabic alphabet and script mastery', 'Nahw (Syntax) – sentence structure', 'Sarf (Morphology) – verb conjugation', 'Quranic vocabulary (top 500 words)', 'Reading and parsing Quranic verses', 'Building sentences in Classical Arabic'],
   },
@@ -1558,8 +1558,8 @@ const COURSE_SEO = {
     description: 'A welcoming, step-by-step Islamic course for new Muslims. Learn Salah, Quran basics, Islamic beliefs, and daily practices through a guided online course. Free trial available.',
     faqs: [
       { q: 'Is this course only for people who recently converted?', a: 'This course is primarily designed for reverts (new Muslims), but anyone seeking to learn the fundamentals of Islam from scratch is welcome.' },
-      { q: 'Will I feel judged or rushed in this course?', a: 'Absolutely not. Our teachers are trained to provide a completely safe, non-judgmental, and welcoming environment. We go at your pace.' },
-      { q: 'Do you have teachers who speak my language?', a: 'We have teachers fluent in English and Urdu. Please contact us to arrange a teacher based on your language preference.' },
+      { q: 'Will I feel judged or rushed in this course?', a: 'Ask about the assigned teacher, lesson format and how the course can be adapted to your learning pace before enrolling.' },
+      { q: 'Do you have teachers who speak my language?', a: 'Contact the academy to confirm whether a teacher is available in your preferred language.' },
     ],
     syllabus: ['The Five Pillars of Islam', 'The Six Articles of Faith (Aqeedah)', 'How to perform Wudu (ablution)', 'Step-by-step method of Salah', 'Basic Quranic recitation (Qaida)', 'Halal/Haram basics and Islamic ethics'],
   },
@@ -1587,8 +1587,8 @@ const COURSE_SEO = {
     title: 'Dars e Nizami Online | Islamic Scholarship Program – Almaas Academy',
     description: 'Study Dars e Nizami online – the classical Islamic scholarship curriculum covering Fiqh, Hadith, Tafseer, and Arabic grammar. For dedicated students of Islamic sciences.',
     faqs: [
-      { q: 'How long does the full Dars e Nizami program take?', a: 'The complete Dars e Nizami curriculum traditionally spans 7–8 years. We offer it in modular levels so students can progress at their own pace.' },
-      { q: 'What career paths does this open?', a: 'Graduates of Dars e Nizami can become qualified scholars, Imams, Qadis, teachers, and community leaders with recognized Islamic authority.' },
+      { q: 'How long does the full Dars e Nizami program take?', a: 'The structure and duration depend on the programme being offered. Contact the academy to confirm its syllabus, levels, teacher qualifications and whether it follows a recognised curriculum.' },
+      { q: 'What career paths does this open?', a: 'Career eligibility and recognition depend on the institution, curriculum, accreditation and local requirements. Ask the academy what formal recognition, if any, applies to this course.' },
       { q: 'Do I need to know Arabic before enrolling?', a: 'A strong foundation in Arabic grammar (Nahw & Sarf) is required before the advanced levels. We can help assess and build your readiness.' },
     ],
     syllabus: ['Nahw (Arabic Syntax) & Sarf (Morphology)', 'Mantiq (Islamic Logic)', 'Usul al-Fiqh (Principles of Islamic Law)', 'Fiqh (Islamic Jurisprudence)', 'Hadith studies (Sihah al-Sittah)', 'Tafseer methodology and application'],
@@ -1598,8 +1598,8 @@ const COURSE_SEO = {
     description: 'Learn essential Shariah rulings for daily Muslim life. Our concise Short Shariah online course covers Salah, Zakat, fasting, Halal/Haram, and Islamic ethics. Beginner friendly.',
     faqs: [
       { q: 'Who is this Short Shariah course designed for?', a: 'This course is designed for busy Muslims who want clear, practical answers on essential Islamic rulings without committing to a long scholarly program.' },
-      { q: 'What Madhab (school of thought) do you teach?', a: 'We primarily follow the Hanafi madhab but we make students aware of other scholarly opinions where they are commonly followed.' },
-      { q: 'How quickly can I complete this course?', a: 'The course can be completed in 1–2 months with 2–3 classes per week, making it one of our most accessible programs.' },
+      { q: 'What Madhab (school of thought) do you teach?', a: 'Ask the academy which school of thought or scholarly references inform the course. For personal religious rulings, consult a qualified scholar you trust.' },
+      { q: 'How quickly can I complete this course?', a: 'The time required depends on the selected topics, learner’s starting point and lesson frequency. Ask the academy for the current study plan.' },
     ],
     syllabus: ['Fiqh of Taharah (Purification)', 'Fiqh of Salah (Prayer rules & conditions)', 'Fiqh of Zakat (Charity obligations)', 'Fiqh of Fasting (Ramadan rules)', 'Halal & Haram in food and business', 'Rights of family, neighbors & community'],
   },
@@ -1618,7 +1618,7 @@ const COURSE_SEO = {
     description: 'Learn Urdu online with our comprehensive language course. Master speaking, reading, writing, and grammar under teacher guidance. Structured classes for kids and adults worldwide.',
     faqs: [
       { q: 'Is this course suitable for someone who has no prior knowledge of Urdu?', a: 'Yes, our course is designed to take you from absolute basics (the alphabet and sounds) to advanced levels. No prior knowledge is required for beginners.' },
-      { q: 'Will I be able to read and write Urdu after this course?', a: 'Yes. Our curriculum emphasizes all four components of language learning: speaking, reading, writing, and comprehension, ensuring you develop full literacy.' },
+      { q: 'Will I be able to read and write Urdu after this course?', a: 'The course may cover speaking, reading, writing and comprehension. Ask which skills and learning materials are included; progress varies by learner.' },
       { q: 'Does this course cover Urdu poetry and literature?', a: 'For our advanced students, we offer specialized modules focused on Urdu poetry, literature, and formal writing styles to enrich your cultural understanding.' },
     ],
     syllabus: [
