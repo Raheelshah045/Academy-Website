@@ -28,9 +28,6 @@ const REGION_CONFIGS = {
     name: 'USA',
     currency: 'USD',
     symbol: '$',
-    timezones: 'EST/PST',
-    paymentMethods: 'Stripe/PayPal',
-    multiplier: 1.25,
     h1: "Online Quran Classes in the USA for Kids & Adults",
     seoTitle: "Online Quran Classes in USA | 1-on-1 Quran Tutors for Kids & Adults",
     seoDesc: "Explore one-to-one online Quran lessons for children and adults in the USA. Contact Almaas Academy to confirm available class times, current fees and introductory lesson arrangements.",
@@ -42,9 +39,6 @@ const REGION_CONFIGS = {
     name: 'UK',
     currency: 'GBP',
     symbol: '£',
-    timezones: 'GMT',
-    paymentMethods: 'Direct Transfer/Stripe',
-    multiplier: 1,
     h1: "Online Quran Classes in the UK for Kids & Adults",
     seoTitle: "Online Quran Classes UK | One-to-One Quran Tutors",
     seoDesc: "Explore one-to-one online Quran lessons for children and adults in the UK. Contact Almaas Academy to confirm available class times, current fees and introductory lesson arrangements.",
@@ -56,9 +50,6 @@ const REGION_CONFIGS = {
     name: 'UAE',
     currency: 'AED',
     symbol: 'Dhs ',
-    timezones: 'GST',
-    paymentMethods: 'Stripe/Bank Transfer',
-    multiplier: 4.6,
     h1: "Online Quran Classes in the UAE for Kids & Adults",
     seoTitle: "Online Quran Classes UAE | One-to-One Quran Tutors",
     seoDesc: "Explore one-to-one online Quran lessons for children and adults in the UAE, including Quran reading, Tajweed and Hifz. Contact the academy to confirm available class times and current fees.",
@@ -70,9 +61,6 @@ const REGION_CONFIGS = {
     name: 'Canada', 
     currency: 'CAD', 
     symbol: 'C$', 
-    timezones: 'EST/MST/PST', 
-    paymentMethods: 'Interac/Stripe', 
-    multiplier: 1.7, 
     langCode: "en-ca",
     slug: "quran-classes-canada",
     seoTitle: "Online Quran Classes Canada | One-to-One Quran Tutors",
@@ -83,16 +71,13 @@ const REGION_CONFIGS = {
     name: 'Australia', 
     currency: 'AUD', 
     symbol: 'A$', 
-    timezones: 'AEST/AWST', 
-    paymentMethods: 'Stripe/PayPal', 
-    multiplier: 1.9, 
     langCode: "en-au",
     slug: "quran-classes-australia",
     seoTitle: "Online Quran Classes Australia | One-to-One Quran Tutors",
     seoDesc: "Explore one-to-one online Quran lessons for children and adults in Australia, including Quran reading, Tajweed and Hifz. Contact the academy to confirm available class times and current fees.",
     keywords: ["online quran school australia", "quran learning sydney", "learn quran online australia", "online quran classes melbourne"]
   },
-  'Europe': { name: 'Europe', currency: 'EUR', symbol: '€', timezones: 'CET/EET', paymentMethods: 'IBAN/Stripe', multiplier: 1.15, langCode: "en-eu", seoTitle: "Online Quran Academy Europe | English Speaking Quran Tutor Online", seoDesc: "Leading Online Quran Academy for students in Europe. Learn with English speaking tutors at your own pace. Start your Quran journey today!", keywords: ["online quran academy europe", "english speaking quran tutor online", "learn quran online europe"] }
+  'Europe': { name: 'Europe', currency: 'EUR', symbol: '€', langCode: "en-eu", seoTitle: "Online Quran Academy Europe | English Speaking Quran Tutor Online", seoDesc: "Leading Online Quran Academy for students in Europe. Learn with English speaking tutors at your own pace. Start your Quran journey today!", keywords: ["online quran academy europe", "english speaking quran tutor online", "learn quran online europe"] }
 };
 
 const COURSE_TIER_MAPPING = {
@@ -2938,8 +2923,8 @@ const AlmaasQuranAcademy = () => {
         description = course.shortDesc;
       }
     } else if (path === '/pricing') {
-      title = "Affordable Quran Class Pricing | Monthly Plans & Fees";
-      description = "Check our flexible and affordable pricing plans for online Quran classes. Choose from 2 to 5 days a week schedules.";
+      title = "Quran Class Fees & Enrolment | Almaas Online Quran Academy";
+      description = "Ask Almaas Online Quran Academy about current one-to-one Quran lesson fees, available weekly schedules, course options and what is included before enrolling.";
     } else if (path === '/faq') {
       title = "Frequently Asked Questions | Almaas Online Quran Academy";
       description = "Find answers to common questions about our online Quran classes, teaching methods, and enrollment process.";
@@ -2948,10 +2933,10 @@ const AlmaasQuranAcademy = () => {
       description = "Read our latest articles on Quran memorization, Tajweed tips, and the benefits of Islamic education.";
     } else if (path === '/reviews') {
       title = "Student Reviews & Testimonials | Almaas Academy Feedback";
-      description = "Read what our students and parents say about their experience learning Quran online with Almaas Academy.";
+      description = "Read visitor-submitted feedback about Almaas Online Quran Academy. Reviews are displayed as submitted and are not independently verified.";
     } else if (path === '/contact') {
-      title = "Contact Us | Book Your Free Quran Trial Class";
-      description = "Get in touch with us to start your Quran learning journey. Book 3 free trial classes today!";
+      title = "Contact Almaas Online Quran Academy | Enquire About Lessons";
+      description = "Contact Almaas Online Quran Academy to ask about one-to-one Quran lessons, course options, current fees and whether introductory lessons are available.";
     } else if (path.startsWith('/quran-classes-canada')) {
       title = REGION_CONFIGS.Canada.seoTitle;
       description = REGION_CONFIGS.Canada.seoDesc;
