@@ -151,7 +151,7 @@ const COURSES_DETAILED = [
       "Correct pronunciation and articulation",
       "Joining letters and basic reading rules",
       "Practice with teacher supervision",
-      "Strong base for Quran reading"
+      "Preparation for further Quran reading practice"
     ],
     duration: "Depends on learner level and agreed study plan",
     level: "Beginner",
@@ -169,9 +169,9 @@ const COURSES_DETAILED = [
     image: "/images/online-quran-reading-course.webp",
     altText: "Online Quran Reading Course – Fluent and Confident Quran Recitation for Beginners",
     whatYouLearn: [
-      "Fluent Quran reading",
+      "Practice Quran reading with fluency and accuracy",
       "Correct pronunciation of words",
-      "Smooth recitation without hesitation",
+      "Practice smoother Quran recitation",
       "Correction of common mistakes",
       "Confidence in reading aloud"
     ],
@@ -191,11 +191,11 @@ const COURSES_DETAILED = [
     image: "/images/online-quran-memorization-hifz-classes.webp",
     altText: "Online Hifz Program – Online Quran Memorization for Kids at Home",
     whatYouLearn: [
-      "Systematic Quran memorization",
+      "Memorisation and revision routines",
       "Daily lesson and revision planning",
-      "Strong retention techniques",
+      "Revision strategies to support recall",
       "Tajweed during memorization",
-      "Confident recitation from memory"
+      "Recitation practice from memorised portions"
     ],
     duration: "Depends on learner level and agreed study plan",
     level: "Intermediate to Advanced",
@@ -235,11 +235,11 @@ const COURSES_DETAILED = [
     image: "/images/quran-tafseer-course-online.webp",
     altText: "Online Quran Tafseer Course – In-Depth Quranic Explanation and Context by Online Quran Teachers",
     whatYouLearn: [
-      "Detailed explanation of Quranic verses",
+      "Study of selected Quranic verses and explanations",
       "Shan-e-Nuzool (background of revelation)",
       "Quranic themes and wisdom",
       "Practical guidance for daily life",
-      "Deep spiritual understanding"
+      "Reflection on selected Quranic themes"
     ],
     duration: "Depends on learner level and agreed study plan",
     level: "Advanced",
@@ -261,7 +261,7 @@ const COURSES_DETAILED = [
       "Basic grammar rules",
       "Essential vocabulary",
       "Sentence formation",
-      "Improved Quran understanding"
+      "Arabic vocabulary relevant to Quran study"
     ],
     duration: "Depends on learner level and agreed study plan",
     level: "Beginner to Intermediate",
@@ -283,7 +283,7 @@ const COURSES_DETAILED = [
       "How to pray Salah",
       "Quran reading basics",
       "Daily Islamic practices",
-      "Living Islam confidently"
+      "Questions about everyday Islamic practice"
     ],
     duration: "Depends on learner level and agreed study plan",
     level: "Beginner",
@@ -318,7 +318,7 @@ const COURSES_DETAILED = [
   {
     title: "Tajweed and Tarteel",
     slug: "tajweed-rules",
-    shortDesc: "A detailed course focused on perfecting Quranic pronunciation (Tajweed) and reciting with rhythm and beauty (Tarteel), following the rules of proper recitation.",
+    shortDesc: "A course introducing Tajweed rules, Arabic articulation points and measured recitation. Ask about the current syllabus and how the teacher reviews pronunciation.",
     fullDesc: "This course focuses on perfecting Quran recitation by teaching Tajweed rules and the beauty of Tarteel. Students learn correct pronunciation, articulation points, and rhythmic recitation. Recite the Quran as it was revealed.\n\n**Learning Guides:** Deep dive into our expert guide on [How to Improve Your Tajweed (Practical Tips)](/blog/2) or explore [Makharij for Beginners](/blog/2).",
     image: "/images/quran-tajweed-tarteel-course-online.webp",
     altText: "Online Tajweed Course – Learn Quran with Proper Pronunciation",
@@ -326,8 +326,8 @@ const COURSES_DETAILED = [
       "Rules of Tajweed",
       "Makharij and letter characteristics",
       "Correct pronunciation",
-      "Beautiful recitation style",
-      "Confidence in reciting aloud"
+      "Tarteel and measured recitation",
+      "Practice reciting aloud with teacher feedback"
     ],
     duration: "Depends on learner level and agreed study plan",
     level: "Intermediate to Advanced",
@@ -340,7 +340,7 @@ const COURSES_DETAILED = [
   {
     title: "Dars e Nizami",
     slug: "islamic-scholarship",
-    shortDesc: "A traditional Islamic studies course covering core subjects like Fiqh, Hadith, Tafseer, and Arabic grammar designed to build strong scholarly foundations.",
+    shortDesc: "A programme introducing selected traditional Islamic studies subjects. Confirm the current syllabus, assessment, teacher qualifications and any formal recognition before enrolling.",
     fullDesc: "Dars-e-Nizami is a traditional Islamic studies program covering major Islamic sciences. It is designed for serious students seeking scholarly knowledge in Fiqh, Hadith, Tafseer, and Arabic grammar.",
     image: "/images/dars-e-nizami-islamic-scholarship-course.webp",
     altText: "Online Islamic studies course covering selected traditional subjects",
@@ -349,7 +349,7 @@ const COURSES_DETAILED = [
       "Hadith studies",
       "Tafseer methodology",
       "Arabic grammar (Nahw & Sarf)",
-      "Scholarly Islamic foundation"
+      "Introduction to selected traditional subjects"
     ],
     duration: "Depends on learner level and agreed study plan",
     level: "Advanced",
@@ -371,7 +371,7 @@ const COURSES_DETAILED = [
       "Halal and Haram rules",
       "Daily Islamic practices",
       "Ethics and manners",
-      "Living by Sunnah"
+      "Study of selected Sunnah-related topics"
     ],
     duration: "Depends on learner level and agreed study plan",
     level: "Beginner",
@@ -419,8 +419,8 @@ const COURSES_DETAILED = [
       "Reading Fluency with Graded Text",
       "Creative Writing & Formal Script Practice",
       "Interactive Speaking & Social Conversation",
-      "Advanced Urdu: Poetry, Prose & Literature",
-      "Regular Assessments & Progress Tracking",
+      "Ask whether advanced Urdu reading and literature are included",
+      "Ask about assessment and progress feedback",
       "Ask about any completion record or certificate offered for this course"
     ],
     duration: "Depends on learner level and agreed study plan",
@@ -700,7 +700,7 @@ const EnrollPopup = ({ showPopup, setShowPopup, handleSubmit, formStatus, COURSE
 const CoursesPage = ({ COURSES_DETAILED, navigateTo }) => (
   <div className="min-h-screen" style={{ background: 'linear-gradient(160deg, #FDFBF7 0%, #f3f0e8 50%, #FDFBF7 100%)' }}>
     <Helmet>
-      <title>Our Quran Courses | Comprehensive Islamic Education Online</title>
+      <title>Quran and Islamic Courses | Almaas Online Quran Academy</title>
       <meta name="description" content="Explore our range of online Quran and Islamic courses including Qaida, Hifz, Tajweed, and Arabic language for all ages." />
       <link rel="canonical" href="https://www.almaasonlinequranacademy.online/courses" />
     </Helmet>
