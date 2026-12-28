@@ -28,7 +28,7 @@ function buildRouteMetadata() {
   }
 
   add("/", "Online Quran Academy | One-to-One Quran Lessons with Tajweed",
-    "Join Almaas Online Quran Academy for one-to-one online Quran lessons with Tajweed for children and adults. Explore Quran reading, Hifz, Islamic studies and Arabic learning, with flexible online sessions.",
+    "Join Almaas Online Quran Academy for one-to-one online Quran lessons with Tajweed for children and adults. Explore Quran reading, Hifz, Islamic studies and Arabic learning. Contact the academy to confirm available class arrangements.",
     "Online Quran Lessons for Children and Adults");
   add("/courses", "Our Quran Courses | Comprehensive Islamic Education Online",
     "Explore online Quran and Islamic courses including Qaida, Quran reading, Hifz, Tajweed, Arabic and Islamic studies for children and adults.",
