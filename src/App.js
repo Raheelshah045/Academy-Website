@@ -2008,7 +2008,7 @@ const BlogDetailPage = ({ BLOGS, navigateTo, setShowPopup }) => {
       </Link>
       <div className="pt-8 md:pt-12 pb-20 px-2 sm:px-4 lg:px-6 w-full max-w-full">
         <article className="w-full mx-auto bg-white rounded-2xl md:rounded-3xl p-4 sm:p-8 md:p-12 shadow-2xl overflow-hidden">
-          <header className="mb-12 border-b pb-8 text-center"><span className="text-gold font-bold uppercase tracking-widest block mb-4 mx-auto">{blog.date}</span><h1 className="text-3xl md:text-5xl font-black text-navy leading-tight">{blog.title}</h1></header>
+          <header className="mb-12 border-b pb-8 text-center"><span className="text-gold font-bold uppercase tracking-widest block mb-4 mx-auto">{blog.date}</span><h1 className="text-3xl md:text-5xl font-black text-navy leading-tight">{blog.title}</h1><p className="mt-5 max-w-3xl mx-auto text-sm leading-6 text-darkgray/80">Editorial note: This article is for general learning and is not a source of religious rulings. Quranic and hadith references are provided for readers to check; consult a qualified scholar for detailed interpretation or personal religious questions.</p></header>
 
           {/* Aesthetic Image Display */}
           <div className="relative max-w-4xl mx-auto mb-16 md:mb-20 mt-8 px-4 md:px-8 flex justify-center items-center">
