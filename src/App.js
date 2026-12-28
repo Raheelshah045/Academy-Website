@@ -1066,7 +1066,7 @@ const MeetOurTeam = () => {
 const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigateTo, setShowPopup, pricingPlans, FAQS, BLOGS, reviews, activeFaq, setActiveFaq, handleReviewSubmit, newReview, setNewReview, reviewStatus, handleSubmit, formStatus, COURSES, selectedPricingCourse, setSelectedPricingCourse, selectedRegion, REGION_CONFIGS }) => {
   const orgSchema = {
     "@context": "https://schema.org",
-    "@type": "EducationOrganization",
+    "@type": "EducationalOrganization",
     "name": "Almaas Online Quran Academy",
     "url": "https://www.almaasonlinequranacademy.online/",
     "logo": "https://www.almaasonlinequranacademy.online/images/logo_v2.webp",
