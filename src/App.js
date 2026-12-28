@@ -226,7 +226,7 @@ const COURSES_DETAILED = [
     shortDesc: "A comprehensive course designed to help learners understand the meanings of Quranic verses through clear, word-by-word translation and spiritual reflection.",
     fullDesc: "This course helps learners understand the meanings of the Holy Quran through clear and easy word-by-word translation. Students develop an understanding of Quranic vocabulary and sentence structure while reflecting on the message of Allah. Ideal for learners who want to move beyond recitation and understand the Quran deeply.",
     image: "/images/quran-translation-course-online.webp",
-    altText: "Online Quran Translation Course – Learn Word-by-Word Quran Meanings with Expert Teachers",
+    altText: "Online Quran Translation Course – Learn Word-by-Word Quran Meanings with Online Quran Teachers",
     whatYouLearn: [
       "Word-by-word Quran translation",
       "Quranic vocabulary",
@@ -248,7 +248,7 @@ const COURSES_DETAILED = [
     shortDesc: "An in-depth course that explores the meanings, context, and wisdom behind Quranic verses helping learners connect deeply with the message of the Holy Quran.",
     fullDesc: "This advanced course provides detailed explanations of Quranic verses, including historical background, context, and wisdom. Students learn how Quranic teachings apply to real life and develop a deeper connection with Allah's message through authentic Tafseer.",
     image: "/images/quran-tafseer-course-online.webp",
-    altText: "Online Quran Tafseer Course – In-Depth Quranic Explanation and Context by Expert Teachers",
+    altText: "Online Quran Tafseer Course – In-Depth Quranic Explanation and Context by Online Quran Teachers",
     whatYouLearn: [
       "Detailed explanation of Quranic verses",
       "Shan-e-Nuzool (background of revelation)",
@@ -1173,7 +1173,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
               { icon: Clock, title: "Flexible Scheduling", desc: "Discuss available class times with the academy based on your local time zone and daily routine.", color: "from-gold/20 to-gold/5" },
               { icon: Users, title: "Personalized One-on-One", desc: "Focused individual attention on Microsoft Teams, allowing the student to progress at their own comfortable pace.", color: "from-navy/10 to-navy/5" },
               { icon: Globe, title: "Global Digital Campus", desc: "Learn from the comfort of your home. No commute, no stress—just pure Quranic learning on your device.", color: "from-gold/20 to-gold/5" },
-              { icon: CheckCircle, title: "3 Free Trial Sessions", desc: "We are confident in our quality. Experience 3 full class sessions for free before making any commitment.", color: "from-navy/10 to-navy/5" }
+              { icon: CheckCircle, title: "Three Free Lessons", desc: "Ask the academy about the three free lessons available before enrolment.", color: "from-navy/10 to-navy/5" }
             ].map((item, idx) => {
               const Icon = item.icon;
               return (
@@ -1492,7 +1492,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
             <h2 className="text-4xl md:text-6xl font-black mb-8 leading-tight">Start Your Quran Learning Journey Today</h2>
             <p className="text-xl mb-12 opacity-80 leading-relaxed">Explore one-to-one online Quran lessons for children and adults, including options such as Quran reading, Tajweed, and Hifz.</p>
             <div className="flex flex-col md:flex-row gap-6 justify-center">
-              <button onClick={() => setShowPopup(true)} className="bg-gold text-navy px-12 py-5 rounded-2xl font-black text-2xl hover:scale-105 transition shadow-2xl">Book 3 Free Classes</button>
+              <button onClick={() => setShowPopup(true)} className="bg-gold text-navy px-12 py-5 rounded-2xl font-black text-2xl hover:scale-105 transition shadow-2xl">Book Three Free Lessons</button>
               <a href="https://wa.me/923350277160" target="_blank" rel="noopener noreferrer" className="bg-white/10 border-2 border-white/20 px-12 py-5 rounded-2xl font-black text-2xl hover:bg-white/20 transition flex items-center justify-center gap-3"><MessageCircle className="w-8 h-8" /> WhatsApp Us</a>
             </div>
           </div>
@@ -1508,9 +1508,9 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
 const COURSE_SEO = {
   'qaida-basics': {
     title: 'Learn Noorani Qaida Online | Basic Quran Reading for Kids & Beginners',
-    description: 'Start your Quran journey with our Foundation Quran Course. Learn Arabic alphabet for kids, Noorani Qaida online, and basic pronunciation with expert teachers.',
+    description: 'Start your Quran journey with our Foundation Quran Course. Learn Arabic alphabet for kids, Noorani Qaida online, and basic pronunciation with online teachers.',
     faqs: [
-      { q: 'How old should a child be to start Qaida?', a: 'Children as young as 4 years old can start our Qaida course. We have specialized teachers trained in teaching young learners with patience and interactive methods.' },
+      { q: 'How old should a child be to start Qaida?', a: 'Children as young as 4 years old can start our Qaida course. We have teachers who work with young learners with patience and interactive methods.' },
       { q: 'How long does the Qaida course take to complete?', a: 'Typically 2–3 months depending on the student\'s age, learning pace, and frequency of classes per week.' },
       { q: 'Do I need any prior knowledge to enroll in Qaida?', a: 'No prior knowledge is required. This course is designed for absolute beginners starting from zero.' },
     ],
@@ -2197,7 +2197,7 @@ const ContactPage = ({ handleSubmit, formStatus, courses, navigateTo }) => (
           <div className="bg-white p-8 md:p-12 rounded-[40px] shadow-2xl border border-navy/5">
             <div className="mb-10">
               <h2 className="text-3xl font-black text-navy mb-2">Send a Message</h2>
-              <p className="text-darkgray">Book your 3 free classes or ask any questions.</p>
+              <p className="text-darkgray">Ask about the three free lessons or send us your questions.</p>
             </div>
 
             <form onSubmit={handleSubmit} className="space-y-6">
