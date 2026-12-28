@@ -33,8 +33,8 @@ function buildRouteMetadata() {
   add("/courses", "Our Quran Courses | Comprehensive Islamic Education Online",
     "Explore online Quran and Islamic courses including Qaida, Quran reading, Hifz, Tajweed, Arabic and Islamic studies for children and adults.",
     "Online Quran and Islamic Courses");
-  add("/pricing", "Affordable Quran Class Pricing | Monthly Plans & Fees",
-    "Explore flexible monthly plans for one-to-one online Quran lessons. Compare weekly schedules and contact Almaas Academy about course fees.",
+  add("/pricing", "Quran Class Fees & Enrolment | Almaas Online Quran Academy",
+    "Ask Almaas Online Quran Academy about current one-to-one Quran lesson fees, available weekly schedules, course options and what is included before enrolling.",
     "Online Quran Class Pricing");
   add("/faq", "Frequently Asked Questions | Almaas Online Quran Academy",
     "Find answers to common questions about online Quran lessons, course options, scheduling and enrollment at Almaas Online Quran Academy.",
