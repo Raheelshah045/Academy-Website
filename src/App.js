@@ -3,7 +3,7 @@ import LazySection from './components/LazySection';
 import HeroCarousel from './components/HeroCarousel';
 import { Menu, X, Phone, Clock, Users, Award, BookOpen, Star, CheckCircle, ChevronRight, MessageCircle, Mail, Globe, Shield, CreditCard, UserPlus, Newspaper, ChevronDown, Facebook, Instagram, Youtube, Linkedin, ArrowLeft, ArrowRight, Bot, Sparkles, Send } from 'lucide-react';
 import { createClient } from '@supabase/supabase-js';
-import { Routes, Route, useNavigate, useLocation, useParams, Navigate } from 'react-router-dom';
+import { Routes, Route, Link, useNavigate, useLocation, useParams, Navigate } from 'react-router-dom';
 import { Helmet } from 'react-helmet';
 import BLOGS from './data/blogsDB';
 
@@ -482,13 +482,13 @@ const Header = ({ scrolled, menuOpen, setMenuOpen, navigateTo, setShowPopup }) =
             </div>
           </div>
           <nav className="hidden lg:flex items-center gap-8">
-            <button onClick={() => navigateTo('/')} className={`font-medium transition-colors hover:text-gold ${textColor}`}>Home</button>
-            <button onClick={() => navigateTo('/courses')} className={`font-medium transition-colors hover:text-gold ${textColor}`}>Courses</button>
-            <button onClick={() => navigateTo('/pricing')} className={`font-medium transition-colors hover:text-gold ${textColor}`}>Pricing</button>
-            <button onClick={() => navigateTo('/blogs')} className={`font-medium transition-colors hover:text-gold ${textColor}`}>Blogs</button>
-            <button onClick={() => navigateTo('/faq')} className={`font-medium transition-colors hover:text-gold ${textColor}`}>FAQ</button>
-            <button onClick={() => navigateTo('/reviews')} className={`font-medium transition-colors hover:text-gold ${textColor}`}>Reviews</button>
-            <button onClick={() => navigateTo('/contact')} className={`font-medium transition-colors hover:text-gold ${textColor}`}>Contact</button>
+            <Link className={`font-medium transition-colors hover:text-gold ${textColor}`} to={'/'}>Home</Link>
+            <Link className={`font-medium transition-colors hover:text-gold ${textColor}`} to={'/courses'}>Courses</Link>
+            <Link className={`font-medium transition-colors hover:text-gold ${textColor}`} to={'/pricing'}>Pricing</Link>
+            <Link className={`font-medium transition-colors hover:text-gold ${textColor}`} to={'/blogs'}>Blogs</Link>
+            <Link className={`font-medium transition-colors hover:text-gold ${textColor}`} to={'/faq'}>FAQ</Link>
+            <Link className={`font-medium transition-colors hover:text-gold ${textColor}`} to={'/reviews'}>Reviews</Link>
+            <Link className={`font-medium transition-colors hover:text-gold ${textColor}`} to={'/contact'}>Contact</Link>
             <button onClick={() => setShowPopup(true)} className="bg-navy text-white px-6 py-3.5 md:py-2.5 rounded-lg font-bold shadow-lg hover:bg-navy/90 transition-all">Start Free Trial</button>
           </nav>
           <button onClick={() => setMenuOpen(!menuOpen)} className={`lg:hidden p-2 transition-colors ${textColor}`}>
@@ -498,13 +498,13 @@ const Header = ({ scrolled, menuOpen, setMenuOpen, navigateTo, setShowPopup }) =
       {menuOpen && (
         <div className="lg:hidden mt-4 pb-4 bg-white/80 backdrop-blur-xl rounded-2xl border-2 border-navy/20 shadow-2xl">
           <div className="flex flex-col gap-2 p-4">
-            <button onClick={() => navigateTo('/')} className="text-darkgray hover:text-navy py-3 px-4 rounded-lg text-left font-medium">Home</button>
-            <button onClick={() => navigateTo('/courses')} className="text-darkgray hover:text-navy py-3 px-4 rounded-lg text-left font-medium">Courses</button>
-            <button onClick={() => navigateTo('/pricing')} className="text-darkgray hover:text-navy py-3 px-4 rounded-lg text-left font-medium">Pricing</button>
-            <button onClick={() => navigateTo('/blogs')} className="text-darkgray hover:text-navy py-3 px-4 rounded-lg text-left font-medium">Blogs</button>
-            <button onClick={() => navigateTo('/faq')} className="text-darkgray hover:text-navy py-3 px-4 rounded-lg text-left font-medium">FAQ</button>
-            <button onClick={() => navigateTo('/reviews')} className="text-darkgray hover:text-navy py-3 px-4 rounded-lg text-left font-medium">Reviews</button>
-            <button onClick={() => navigateTo('/contact')} className="text-darkgray hover:text-navy py-3 px-4 rounded-lg text-left font-medium">Contact</button>
+            <Link className="text-darkgray hover:text-navy py-3 px-4 rounded-lg text-left font-medium" to={'/'}>Home</Link>
+            <Link className="text-darkgray hover:text-navy py-3 px-4 rounded-lg text-left font-medium" to={'/courses'}>Courses</Link>
+            <Link className="text-darkgray hover:text-navy py-3 px-4 rounded-lg text-left font-medium" to={'/pricing'}>Pricing</Link>
+            <Link className="text-darkgray hover:text-navy py-3 px-4 rounded-lg text-left font-medium" to={'/blogs'}>Blogs</Link>
+            <Link className="text-darkgray hover:text-navy py-3 px-4 rounded-lg text-left font-medium" to={'/faq'}>FAQ</Link>
+            <Link className="text-darkgray hover:text-navy py-3 px-4 rounded-lg text-left font-medium" to={'/reviews'}>Reviews</Link>
+            <Link className="text-darkgray hover:text-navy py-3 px-4 rounded-lg text-left font-medium" to={'/contact'}>Contact</Link>
             <button onClick={() => setShowPopup(true)} className="bg-navy text-white px-6 py-3 rounded-lg font-bold mt-2">Start Free Trial</button>
           </div>
         </div>
@@ -863,15 +863,14 @@ const CoursesPage = ({ COURSES_DETAILED, navigateTo }) => (
                   </div>
 
                   {/* CTA Button */}
-                  <button
-                    onClick={() => navigateTo(`/courses/${course.slug}`)}
+                  <Link
                     className="self-start flex items-center gap-2 text-sm font-bold px-6 py-3 rounded-xl text-white"
                     style={{
                       background: 'linear-gradient(135deg, #0A1D37 0%, #112952 100%)',
                       boxShadow: '0 4px 16px rgba(10,29,55,0.3)',
                       transition: 'transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease',
                     }}
-                    onMouseEnter={e => {
+                    onMouseEnter={e = to={`/courses/${course.slug}`}> {
                       e.currentTarget.style.transform = 'scale(1.04)';
                       e.currentTarget.style.boxShadow = '0 8px 28px rgba(10,29,55,0.4)';
                       e.currentTarget.style.background = 'linear-gradient(135deg, #112952 0%, #1c3e76 100%)';
@@ -885,7 +884,7 @@ const CoursesPage = ({ COURSES_DETAILED, navigateTo }) => (
                     <BookOpen className="w-4 h-4" />
                     Learn More About {course.title}
                     <ChevronRight className="w-4 h-4" style={{ color: '#C5A059' }} />
-                  </button>
+                  </Link>
                 </div>
               </div>
             </div>
@@ -1110,12 +1109,12 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
         <meta property="og:url" content="https://www.almaasonlinequranacademy.online/" />
 
         {/* Advanced Hreflang Implementation */}
-        <link rel="alternate" hreflang="en-gb" href="https://www.almaasonlinequranacademy.online/uk/" />
-        <link rel="alternate" hreflang="en-us" href="https://www.almaasonlinequranacademy.online/usa/" />
-        <link rel="alternate" hreflang="en-ae" href="https://www.almaasonlinequranacademy.online/uae/" />
-        <link rel="alternate" hreflang="en-ca" href="https://www.almaasonlinequranacademy.online/quran-classes-canada" />
-        <link rel="alternate" hreflang="en-au" href="https://www.almaasonlinequranacademy.online/quran-classes-australia" />
-        <link rel="alternate" hreflang="x-default" href="https://www.almaasonlinequranacademy.online/" />
+        <link rel="alternate" hrefLang="en-gb" href="https://www.almaasonlinequranacademy.online/uk/" />
+        <link rel="alternate" hrefLang="en-us" href="https://www.almaasonlinequranacademy.online/usa/" />
+        <link rel="alternate" hrefLang="en-ae" href="https://www.almaasonlinequranacademy.online/uae/" />
+        <link rel="alternate" hrefLang="en-ca" href="https://www.almaasonlinequranacademy.online/quran-classes-canada/" />
+        <link rel="alternate" hrefLang="en-au" href="https://www.almaasonlinequranacademy.online/quran-classes-australia/" />
+        <link rel="alternate" hrefLang="x-default" href="https://www.almaasonlinequranacademy.online/" />
 
         <script type="application/ld+json">{JSON.stringify(orgSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
@@ -1276,7 +1275,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
                   <p className="text-white/80 text-sm mb-8 leading-relaxed line-clamp-3">{course.shortDesc}</p>
                   <div className="flex flex-col sm:flex-row gap-4">
                     <button onClick={() => setShowPopup(true)} className="flex-1 bg-gradient-to-r from-gold to-amber-600 hover:from-white hover:to-white hover:text-navy text-navy py-4 px-4 rounded-2xl font-bold transition-all shadow-lg active:scale-95">Start Now</button>
-                    <button onClick={() => navigateTo(`/courses/${course.slug}`)} className="flex-1 bg-white/10 hover:bg-white/20 text-white py-4 px-4 rounded-2xl font-bold transition shadow-lg border border-white/20">Details</button>
+                    <Link className="flex-1 bg-white/10 hover:bg-white/20 text-white py-4 px-4 rounded-2xl font-bold transition shadow-lg border border-white/20" to={`/courses/${course.slug}`}>Details</Link>
                   </div>
                 </div>
               </div>
@@ -1311,9 +1310,9 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
           </div>
 
           <div className="text-center mt-16">
-            <button onClick={() => navigateTo('/courses')} className="bg-navy text-white px-10 py-5 rounded-2xl font-black text-xl hover:bg-gold hover:text-navy transition-all shadow-2xl inline-flex items-center gap-3 group">
+            <Link className="bg-navy text-white px-10 py-5 rounded-2xl font-black text-xl hover:bg-gold hover:text-navy transition-all shadow-2xl inline-flex items-center gap-3 group" to={'/courses'}>
               Explore All Courses <ChevronRight className="w-6 h-6 group-hover:translate-x-1 transition-transform" />
-            </button>
+            </Link>
           </div>
         </div>
       </section>
@@ -1433,7 +1432,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
                 </div>
               ))}
             </div>
-            <button onClick={() => navigateTo('/faq')} className="mt-12 text-navy font-black flex items-center gap-2 mx-auto hover:text-gold transition text-lg">View All FAQs <ChevronRight className="w-6 h-6" /></button>
+            <Link className="mt-12 text-navy font-black flex items-center gap-2 mx-auto hover:text-gold transition text-lg" to={'/faq'}>View All FAQs <ChevronRight className="w-6 h-6" /></Link>
           </div>
         </section>
 
@@ -1452,14 +1451,14 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
                     <h3 className="text-xl font-black text-navy mb-4 group-hover:text-gold transition-colors">{blog.title}</h3>
                     <p className="text-darkgray text-sm mb-6 line-clamp-3">{blog.excerpt}</p>
                     <div className="mt-auto">
-                      <button onClick={() => navigateTo(`/blog/${blog.id}`)} className="text-navy font-black flex items-center gap-2 hover:text-gold transition">Read More <ChevronRight className="w-4 h-4" /></button>
+                      <Link className="text-navy font-black flex items-center gap-2 hover:text-gold transition" to={`/blog/${blog.id}`}>Read More <ChevronRight className="w-4 h-4" /></Link>
                     </div>
                   </div>
                 </div>
               ))}
             </div>
             <div className="text-center mt-12">
-              <button onClick={() => navigateTo('/blogs')} className="bg-navy/5 text-navy px-8 py-3 rounded-xl font-black hover:bg-navy hover:text-white transition inline-flex items-center gap-2">Explore All Articles <ChevronRight className="w-5 h-5" /></button>
+              <Link className="bg-navy/5 text-navy px-8 py-3 rounded-xl font-black hover:bg-navy hover:text-white transition inline-flex items-center gap-2" to={'/blogs'}>Explore All Articles <ChevronRight className="w-5 h-5" /></Link>
             </div>
           </div>
         </section>
@@ -1481,7 +1480,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
                 </div>
               ))}
             </div>
-            <div className="text-center mb-20"><button onClick={() => navigateTo('/reviews')} className="text-navy font-black flex items-center gap-2 mx-auto hover:text-gold transition text-lg">View All Reviews <ChevronRight className="w-6 h-6" /></button></div>
+            <div className="text-center mb-20"><Link className="text-navy font-black flex items-center gap-2 mx-auto hover:text-gold transition text-lg" to={'/reviews'}>View All Reviews <ChevronRight className="w-6 h-6" /></Link></div>
             {/* Inline Review Form */}
             <ReviewForm handleReviewSubmit={handleReviewSubmit} newReview={newReview} setNewReview={setNewReview} reviewStatus={reviewStatus} />
           </div>
@@ -1732,9 +1731,9 @@ const CourseDetailPage = ({ COURSES_DETAILED, navigateTo, setShowPopup }) => {
         <div className="absolute inset-0 flex flex-col justify-end p-6 md:p-16">
           {/* Breadcrumb */}
           <nav className="flex items-center gap-2 text-white/60 text-sm mb-4">
-            <button onClick={() => navigateTo('/')} className="hover:text-gold transition">Home</button>
+            <Link className="hover:text-gold transition" to={'/'}>Home</Link>
             <span>/</span>
-            <button onClick={() => navigateTo('/courses')} className="hover:text-gold transition">Courses</button>
+            <Link className="hover:text-gold transition" to={'/courses'}>Courses</Link>
             <span>/</span>
             <span className="text-gold font-semibold">{course.title}</span>
           </nav>
@@ -1745,9 +1744,9 @@ const CourseDetailPage = ({ COURSES_DETAILED, navigateTo, setShowPopup }) => {
             <span className="bg-gold text-navy px-4 py-1.5 rounded-full text-sm font-bold flex items-center gap-2"><Star className="w-4 h-4 fill-navy" />3 Free Trial Classes</span>
           </div>
         </div>
-        <button onClick={() => navigateTo('/courses')} className="absolute top-6 left-6 bg-white/20 backdrop-blur text-white px-4 py-2 rounded-xl flex items-center gap-2 hover:bg-white/30 transition font-semibold text-sm">
+        <Link className="absolute top-6 left-6 bg-white/20 backdrop-blur text-white px-4 py-2 rounded-xl flex items-center gap-2 hover:bg-white/30 transition font-semibold text-sm" to={'/courses'}>
           <ArrowLeft className="w-4 h-4" /> All Courses
-        </button>
+        </Link>
       </div>
 
       <div className="max-w-5xl mx-auto px-4 py-16 space-y-16">
@@ -2010,7 +2009,7 @@ const BlogPage = ({ BLOGS, navigateTo }) => (
                   <span className="text-gold font-bold text-sm tracking-widest uppercase mb-2 block">{blog.date}</span>
                   <h2 className="text-3xl font-black text-navy mb-4 group-hover:text-gold transition-colors">{blog.title}</h2>
                   <p className="text-darkgray text-lg mb-6 leading-relaxed">{blog.excerpt}</p>
-                  <button onClick={() => navigateTo(`/blog/${blog.id}`)} className="flex items-center gap-2 text-navy font-black hover:text-gold transition">Read Full Article <ChevronRight className="w-5 h-5" /></button>
+                  <Link className="flex items-center gap-2 text-navy font-black hover:text-gold transition" to={`/blog/${blog.id}`}>Read Full Article <ChevronRight className="w-5 h-5" /></Link>
                 </div>
               </div>
             </article>
@@ -2050,9 +2049,9 @@ const BlogDetailPage = ({ BLOGS, navigateTo, setShowPopup }) => {
         <meta property="og:image" content="https://www.almaasonlinequranacademy.online/images/almaas-online-quran-academy-logo.webp" />
         {faqSchema && <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>}
       </Helmet>
-      <button onClick={() => navigateTo('/blogs')} className="fixed bottom-6 left-6 z-50 bg-navy text-white p-3.5 rounded-xl shadow-2xl hover:bg-navy/90 hover:scale-110 transition-all flex items-center justify-center group" aria-label="Back to Blogs">
+      <Link className="fixed bottom-6 left-6 z-50 bg-navy text-white p-3.5 rounded-xl shadow-2xl hover:bg-navy/90 hover:scale-110 transition-all flex items-center justify-center group" aria-label="Back to Blogs" to={'/blogs'}>
         <ArrowLeft className="w-6 h-6 group-hover:-translate-x-1 transition-transform" />
-      </button>
+      </Link>
       <div className="pt-8 md:pt-12 pb-20 px-2 sm:px-4 lg:px-6 w-full max-w-full">
         <article className="w-full mx-auto bg-white rounded-2xl md:rounded-3xl p-4 sm:p-8 md:p-12 shadow-2xl overflow-hidden">
           <header className="mb-12 border-b pb-8 text-center"><span className="text-gold font-bold uppercase tracking-widest block mb-4 mx-auto">{blog.date}</span><h1 className="text-3xl md:text-5xl font-black text-navy leading-tight">{blog.title}</h1></header>
@@ -2088,7 +2087,7 @@ const BlogDetailPage = ({ BLOGS, navigateTo, setShowPopup }) => {
                 <p key={idx} className="text-darkgray text-lg leading-relaxed">
                   {block.text.split(/(\[.*?\]\(.*?\))/g).map((part, i) => {
                     const match = part.match(/\[(.*?)\]\((.*?)\)/);
-                    if (match) return <button key={i} onClick={() => navigateTo(match[2])} className="text-navy font-bold underline decoration-gold/50 hover:text-gold transition-all">{match[1]}</button>;
+                    if (match) return <a key={i} href={match[2]} className="text-navy font-bold underline decoration-gold/50 hover:text-gold transition-all">{match[1]}</a>;
                     return part;
                   })}
                 </p>
@@ -2424,12 +2423,12 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
         <link rel="canonical" href={`https://www.almaasonlinequranacademy.online/${currentRegion.slug}/`} />
 
         {/* Advanced Hreflang Implementation */}
-        <link rel="alternate" hreflang="en-gb" href="https://www.almaasonlinequranacademy.online/uk/" />
-        <link rel="alternate" hreflang="en-us" href="https://www.almaasonlinequranacademy.online/usa/" />
-        <link rel="alternate" hreflang="en-ae" href="https://www.almaasonlinequranacademy.online/uae/" />
-        <link rel="alternate" hreflang="en-ca" href="https://www.almaasonlinequranacademy.online/quran-classes-canada" />
-        <link rel="alternate" hreflang="en-au" href="https://www.almaasonlinequranacademy.online/quran-classes-australia" />
-        <link rel="alternate" hreflang="x-default" href="https://www.almaasonlinequranacademy.online/" />
+        <link rel="alternate" hrefLang="en-gb" href="https://www.almaasonlinequranacademy.online/uk/" />
+        <link rel="alternate" hrefLang="en-us" href="https://www.almaasonlinequranacademy.online/usa/" />
+        <link rel="alternate" hrefLang="en-ae" href="https://www.almaasonlinequranacademy.online/uae/" />
+        <link rel="alternate" hrefLang="en-ca" href="https://www.almaasonlinequranacademy.online/quran-classes-canada/" />
+        <link rel="alternate" hrefLang="en-au" href="https://www.almaasonlinequranacademy.online/quran-classes-australia/" />
+        <link rel="alternate" hrefLang="x-default" href="https://www.almaasonlinequranacademy.online/" />
 
         <script type="application/ld+json">{JSON.stringify(regionalSchema)}</script>
       </Helmet>
@@ -2473,7 +2472,7 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
             New Learning Resource:
           </span>
           <p className="text-darkgray font-medium">
-            Discover the eternal rewards: <button onClick={() => navigateTo('/blog/1')} className="text-navy font-black underline decoration-gold/50 hover:text-gold transition-all cursor-pointer">10 Benefits of Learning the Quran (According to Quran & Hadith)</button>
+            Discover the eternal rewards: <Link className="text-navy font-black underline decoration-gold/50 hover:text-gold transition-all cursor-pointer" to={'/blog/1'}>10 Benefits of Learning the Quran (According to Quran & Hadith)</Link>
           </p>
         </div>
       </div>
@@ -2486,7 +2485,7 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
               <h2 className="text-4xl font-black text-navy mb-4">Popular Courses in {currentRegion.name}</h2>
               <p className="text-darkgray text-lg">From basic Qaida to advanced Tajweed and Hifz, we cover it all.</p>
             </div>
-            <button onClick={() => navigateTo('/courses')} className="bg-navy/5 text-navy px-6 py-3 rounded-xl font-bold flex items-center gap-2 hover:bg-navy hover:text-white transition">View All Courses <ChevronRight className="w-5 h-5" /></button>
+            <Link className="bg-navy/5 text-navy px-6 py-3 rounded-xl font-bold flex items-center gap-2 hover:bg-navy hover:text-white transition" to={'/courses'}>View All Courses <ChevronRight className="w-5 h-5" /></Link>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {COURSES_DETAILED.slice(0, 4).map((course, idx) => (
@@ -3283,12 +3282,12 @@ const AlmaasQuranAcademy = () => {
         <link rel="apple-touch-icon" href="/images/almaas-online-quran-academy-logo.webp?v=2" />
 
         {/* Global Hreflang Tags for SEO */}
-        <link rel="alternate" hreflang="en-us" href="https://www.almaasonlinequranacademy.online/usa/" />
-        <link rel="alternate" hreflang="en-gb" href="https://www.almaasonlinequranacademy.online/uk/" />
-        <link rel="alternate" hreflang="en-ae" href="https://www.almaasonlinequranacademy.online/uae/" />
-        <link rel="alternate" hreflang="en-ca" href="https://www.almaasonlinequranacademy.online/quran-classes-canada" />
-        <link rel="alternate" hreflang="en-au" href="https://www.almaasonlinequranacademy.online/quran-classes-australia" />
-        <link rel="alternate" hreflang="x-default" href="https://www.almaasonlinequranacademy.online/" />
+        <link rel="alternate" hrefLang="en-us" href="https://www.almaasonlinequranacademy.online/usa/" />
+        <link rel="alternate" hrefLang="en-gb" href="https://www.almaasonlinequranacademy.online/uk/" />
+        <link rel="alternate" hrefLang="en-ae" href="https://www.almaasonlinequranacademy.online/uae/" />
+        <link rel="alternate" hrefLang="en-ca" href="https://www.almaasonlinequranacademy.online/quran-classes-canada/" />
+        <link rel="alternate" hrefLang="en-au" href="https://www.almaasonlinequranacademy.online/quran-classes-australia/" />
+        <link rel="alternate" hrefLang="x-default" href="https://www.almaasonlinequranacademy.online/" />
       </Helmet>
       <Header scrolled={scrolled} menuOpen={menuOpen} setMenuOpen={setMenuOpen} navigateTo={navigateTo} setShowPopup={setShowPopup} />
 
