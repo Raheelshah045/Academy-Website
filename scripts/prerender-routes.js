@@ -236,6 +236,7 @@ function main() {
     html = replaceMeta(html, "description", page.description);
     html = replaceMeta(html, "twitter:title", page.title);
     html = replaceMeta(html, "twitter:description", page.description);
+    html = replaceMeta(html, "twitter:url", canonical);
     html = replaceProperty(html, "og:title", page.title);
     html = replaceProperty(html, "og:description", page.description);
     html = replaceProperty(html, "og:url", canonical);
