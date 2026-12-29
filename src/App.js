@@ -1482,7 +1482,7 @@ const COURSE_SEO = {
     title: 'Learn Noorani Qaida Online | Basic Quran Reading for Kids & Beginners',
     description: 'Start your Quran journey with our Foundation Quran Course. Learn Arabic alphabet for kids, Noorani Qaida online, and basic pronunciation with online teachers.',
     faqs: [
-      { q: 'How old should a child be to start Qaida?', a: 'Children as young as 4 years old can start our Qaida course. We have teachers who work with young learners with patience and interactive methods.' },
+      { q: 'How old should a child be to start Qaida?', a: 'Ask the academy whether the current Qaida course is suitable for the child’s age and learning level, and how lessons are adapted for younger learners.' },
       { q: 'How long does the Qaida course take to complete?', a: 'The time required varies with the learner’s starting point, practice and lesson frequency. Ask the academy to discuss an individual study plan.' },
       { q: 'Do I need any prior knowledge to enroll in Qaida?', a: 'No prior knowledge is required. This course is designed for absolute beginners starting from zero.' },
     ],
@@ -1493,7 +1493,7 @@ const COURSE_SEO = {
     description: 'Explore guided Quran reading lessons for children and adults, with practice in pronunciation, reading flow and recitation. Contact the academy to confirm the current syllabus.',
     faqs: [
       { q: 'What is the prerequisite for the Quran Reading course?', a: 'Students should have completed the Qaida or already be able to recognize Arabic letters and basic vowel signs.' },
-      { q: 'How many classes per week are recommended?', a: 'We recommend at least 3 classes per week for steady progress. Weekend-only plans are also available.' },
+      { q: 'How many classes per week are recommended?', a: 'A suitable weekly schedule depends on the learner’s goals and availability. Contact the academy to confirm current class frequency and available days.' },
       { q: 'Will I learn Tajweed in this course?', a: 'Basic Tajweed rules are introduced as they appear in the text. For full Tajweed mastery, our dedicated Tajweed & Tarteel course is recommended.' },
     ],
     syllabus: ['Review of Qaida fundamentals', 'Juz Amma – short Surahs for fluency', 'Pause (Waqf) and continuation rules', 'Basic Tajweed as applied in text', 'Confidence building in recitation', 'Consistent reading speed (Tarteel)'],
@@ -1502,11 +1502,11 @@ const COURSE_SEO = {
     title: 'Online Hifz Program | Memorize Quran at Home with Private Hifz Tutor',
     description: 'Explore online Quran memorization lessons for learners who want to work on memorisation, revision and recitation. Ask the academy about the teacher, lesson structure and available study plan.',
     faqs: [
-      { q: 'Can adults memorize the Quran online?', a: 'Absolutely. Many adults successfully complete Hifz through our structured program. We provide customized plans based on your schedule and memorization speed.' },
-      { q: 'What is the daily commitment required for Hifz?', a: 'A minimum of 30–60 minutes of new memorization and 30 minutes of revision daily is recommended for consistent progress.' },
+      { q: 'Can adults memorize the Quran online?', a: 'Adults can discuss Quran memorisation as a learning goal. Contact the academy to confirm whether an appropriate teacher, lesson structure and revision plan are currently available.' },
+      { q: 'What is the daily commitment required for Hifz?', a: 'Daily practice requirements vary by learner, starting level and study plan. Ask the assigned teacher to recommend a realistic memorisation and revision routine.' },
       { q: 'How do you ensure the memorization is retained long-term?', a: 'Ask the academy which memorisation and revision approach the assigned teacher uses, and how progress and retention are reviewed.' },
     ],
-    syllabus: ['Tajweed correction before starting Hifz', 'Daily new lesson (Sabaq): 5–10 lines', 'Recent revision (Sabqi): last 7 days', 'Old revision (Manzil): full Quran cycle', 'Teacher-supervised recitation testing', 'Discuss how completion and progress are recorded with the academy'],
+    syllabus: ['Tajweed correction before starting Hifz', 'New memorisation lesson (Sabaq), paced according to the learner’s level', 'Recent revision (Sabqi), according to the agreed revision plan', 'Long-term revision (Manzil), according to the agreed revision plan', 'Teacher-supervised recitation testing', 'Discuss how completion and progress are recorded with the academy'],
   },
   'quran-translation': {
     title: 'Online Quran Translation Course | Word-by-Word Meaning – Almaas Academy',
@@ -1553,7 +1553,7 @@ const COURSE_SEO = {
     description: 'Study the life and character of Prophet Muhammad (PBUH) online. Learn from his biography, moral teachings, and key events. A spiritually enriching course for Muslims of all ages.',
     faqs: [
       { q: 'Why should I study Seerah?', a: 'The Prophet Muhammad (PBUH) is the ultimate role model for every Muslim. Studying his life gives us practical guidance on character, leadership, family, and faith.' },
-      { q: 'Is this course suitable for children?', a: 'Yes. We have age-appropriate versions of this course specifically tailored for younger students, making the stories of the Prophet (PBUH) engaging and inspiring.' },
+      { q: 'Is this course suitable for children?', a: 'Ask the academy whether the current Seerah course is suitable for the learner’s age and which topics and materials are included.' },
       { q: 'What time period does the Seerah course cover?', a: 'The course covers the Prophet\'s life chronologically from his birth in Makkah, through the years of revelation, migration to Madinah, and the establishment of the Islamic state.' },
     ],
     syllabus: ['Early life of the Prophet (PBUH) in Makkah', 'The beginning of revelation (Wahy)', 'Persecution and patience of early Muslims', 'Hijrah (Migration) to Madinah', 'Key battles and Islamic constitution', 'Final sermon and the Prophet\'s legacy'],
@@ -1604,7 +1604,7 @@ const COURSE_SEO = {
     faqs: [
       { q: 'Is this course suitable for someone who has no prior knowledge of Urdu?', a: 'Yes, our course is designed to take you from absolute basics (the alphabet and sounds) to advanced levels. No prior knowledge is required for beginners.' },
       { q: 'Will I be able to read and write Urdu after this course?', a: 'The course may cover speaking, reading, writing and comprehension. Ask which skills and learning materials are included; progress varies by learner.' },
-      { q: 'Does this course cover Urdu poetry and literature?', a: 'For our advanced students, we offer specialized modules focused on Urdu poetry, literature, and formal writing styles to enrich your cultural understanding.' },
+      { q: 'Does this course cover Urdu poetry and literature?', a: 'Ask the academy whether advanced Urdu poetry, literature or formal writing topics are included in the current syllabus.' },
     ],
     syllabus: [
       'Urdu alphabet & correct pronunciation',
