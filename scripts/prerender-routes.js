@@ -172,12 +172,45 @@ function renderFallback(page, route, routeMetadata) {
       .filter(function (entry) { return entry[0].startsWith("/blog/"); })
       .map(function (entry) { return [entry[0], entry[1].heading]; });
   } else if (route.startsWith("/courses/")) {
-    contextualLinks = Array.from(routeMetadata.entries())
-      .filter(function (entry) { return entry[0].startsWith("/courses/") && entry[0] !== route; })
-      .slice(0, 5)
-      .map(function (entry) { return [entry[0], entry[1].heading]; });
+    const relatedCourseRoutes = {
+      "/courses/qaida-basics": ["/courses/quran-reading", "/courses/tajweed-rules", "/courses/arabic-language"],
+      "/courses/quran-reading": ["/courses/qaida-basics", "/courses/tajweed-rules", "/courses/hifz-memorization"],
+      "/courses/hifz-memorization": ["/courses/quran-reading", "/courses/tajweed-rules", "/courses/quran-translation"],
+      "/courses/quran-translation": ["/courses/quran-tafseer", "/courses/arabic-language", "/courses/seerat-un-nabi"],
+      "/courses/quran-tafseer": ["/courses/quran-translation", "/courses/arabic-language", "/courses/islamic-scholarship"],
+      "/courses/arabic-language": ["/courses/qaida-basics", "/courses/quran-translation", "/courses/quran-tafseer"],
+      "/courses/new-muslim-guide": ["/courses/qaida-basics", "/courses/quran-reading", "/courses/essential-knowledge"],
+      "/courses/seerat-un-nabi": ["/courses/quran-translation", "/courses/quran-tafseer", "/courses/basic-fiqh"],
+      "/courses/tajweed-rules": ["/courses/quran-reading", "/courses/qaida-basics", "/courses/hifz-memorization"],
+      "/courses/islamic-scholarship": ["/courses/quran-tafseer", "/courses/basic-fiqh", "/courses/essential-knowledge"],
+      "/courses/basic-fiqh": ["/courses/essential-knowledge", "/courses/seerat-un-nabi", "/courses/new-muslim-guide"],
+      "/courses/essential-knowledge": ["/courses/basic-fiqh", "/courses/new-muslim-guide", "/courses/seerat-un-nabi"],
+      "/courses/urdu-language": ["/courses/arabic-language", "/courses/seerat-un-nabi", "/courses/qaida-basics"]
+    };
+    const related = relatedCourseRoutes[route] || [];
+    contextualLinks = related
+      .filter(function (path) { return routeMetadata.has(path); })
+      .map(function (path) { return [path, routeMetadata.get(path).heading]; });
+    const relatedBlogRoutes = {
+      "/courses/qaida-basics": ["/blog/1"],
+      "/courses/quran-reading": ["/blog/8"],
+      "/courses/hifz-memorization": ["/blog/3"],
+      "/courses/tajweed-rules": ["/blog/2"]
+    };
+    (relatedBlogRoutes[route] || []).forEach(function (path) {
+      if (routeMetadata.has(path)) contextualLinks.push([path, routeMetadata.get(path).heading]);
+    });
   } else if (route.startsWith("/blog/")) {
-    contextualLinks = [["/blogs", "All Quran learning articles"], ["/courses", "Explore Quran courses"]];
+    const blogCourseRoutes = {
+      "/blog/1": ["/courses/qaida-basics", "/courses/quran-reading"],
+      "/blog/2": ["/courses/tajweed-rules", "/courses/quran-reading"],
+      "/blog/3": ["/courses/hifz-memorization", "/courses/quran-reading"],
+      "/blog/8": ["/courses/quran-reading", "/courses/qaida-basics"]
+    };
+    contextualLinks = [["/blogs", "All Quran learning articles"]];
+    (blogCourseRoutes[route] || ["/courses"]).forEach(function (path) {
+      if (routeMetadata.has(path)) contextualLinks.push([path, routeMetadata.get(path).heading]);
+    });
   } else if (/^\/(usa|uk|uae|quran-classes-canada|quran-classes-australia)$/.test(route)) {
     contextualLinks = Array.from(routeMetadata.entries())
       .filter(function (entry) { return /^\/(usa|uk|uae|quran-classes-canada|quran-classes-australia)$/.test(entry[0]) && entry[0] !== route; })
