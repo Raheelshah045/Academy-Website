@@ -29,8 +29,8 @@ const REGION_CONFIGS = {
     currency: 'USD',
     symbol: '$',
     h1: "Online Quran Classes in the USA for Kids & Adults",
-    seoTitle: "Online Quran Classes in USA | 1-on-1 Quran Tutors for Kids & Adults",
-    seoDesc: "Explore one-to-one online Quran lessons for children and adults in the USA. Contact Almaas Academy to confirm available class times, current fees and introductory lesson arrangements.",
+    seoTitle: "Quran Classes Online in USA | One-to-One Quran Lessons",
+    seoDesc: "Looking for Quran classes online in the USA? Explore one-to-one lessons in Quran reading, Tajweed and Hifz for children and adults. Ask about current schedules and fees.",
     keywords: ["online quran academy usa", "learn quran online usa", "hifz classes online usa", "online quran classes for kids in usa with tajweed", "best online quran tutor new york", "Online Quran Academy USA", "Online Quran Teacher New York", "Quran Academy for Kids in Texas", "Arabic Teacher for Kids in USA", "Online Quran Center Chicago", "Quran Classes Houston"],
     langCode: "en-us",
     slug: "usa"
