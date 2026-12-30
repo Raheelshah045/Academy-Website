@@ -1510,7 +1510,7 @@ const COURSE_SEO = {
   },
   'quran-translation': {
     title: 'Online Quran Translation Course | Word-by-Word Meaning – Almaas Academy',
-    description: 'Learn the meaning of the Quran with our word-by-word translation course. Understand every verse with clarity under teacher guidance. Online lessons for children and adults; contact the academy to confirm availability for your location.',
+    description: 'Explore Quran translation lessons and ask whether word-by-word study, selected Surahs and supporting explanations are included in the current syllabus. Confirm learner suitability and availability with the academy.',
     faqs: [
       { q: 'What language is the translation taught in?', a: 'Ask the academy which teaching-language options are currently available for Quran translation lessons.' },
       { q: 'Will I be able to understand Salah after this course?', a: 'The course may help learners explore the meanings of selected Quranic passages. Ask which Surahs and duas are included; understanding and personal outcomes vary.' },
@@ -1520,7 +1520,7 @@ const COURSE_SEO = {
   },
   'quran-tafseer': {
     title: 'Online Quran Tafseer Course | In-Depth Quranic Commentary – Almaas Academy',
-    description: 'Study Quran Tafseer online and explore the context, themes, wisdom, and guidance of Quranic verses. Advanced course for dedicated learners seeking deep understanding.',
+    description: 'Explore online Quran Tafseer learning and ask about the selected Surahs, teaching references, expected starting level and whether this course is currently available.',
     faqs: [
       { q: 'Which Tafseer sources do you use?', a: 'Ask the academy which Tafseer references and teaching materials are used for the selected course and level.' },
       { q: 'What level should I be before joining Tafseer?', a: 'A learner who can read the Quran and has some familiarity with basic Arabic vocabulary may find Tafseer study more accessible. Contact the academy to discuss the expected starting level.' },
@@ -1532,7 +1532,7 @@ const COURSE_SEO = {
     title: 'Online Arabic Language Course | Learn Quranic Arabic – Almaas Academy',
     description: 'Explore Quranic Arabic topics such as reading, writing, grammar (Nahw and Sarf) and vocabulary. Contact the academy to confirm the current syllabus and suitable learner level.',
     faqs: [
-      { q: 'Is this Modern Standard Arabic or Quranic Arabic?', a: 'Our focus is Quranic Arabic (Classical Arabic), which is the language of the Holy Quran and the primary goal for Muslim students. Modern Standard Arabic elements are included where relevant.' },
+      { q: 'Is this Modern Standard Arabic or Quranic Arabic?', a: 'Ask the academy whether the current Arabic course focuses on Quranic Arabic, Modern Standard Arabic or a combination, and which grammar and vocabulary topics are included.' },
       { q: 'How is Quranic Arabic different from conversational Arabic?', a: 'Quranic Arabic is the classical form of the language. While learning it improves overall comprehension, the primary goal is understanding the Quran, not everyday conversation.' },
       { q: 'How long before I can read the Quran with understanding?', a: 'Progress depends on prior knowledge, lesson frequency and independent practice. Ask the academy to discuss realistic learning goals for your starting level.' },
     ],
@@ -1542,7 +1542,7 @@ const COURSE_SEO = {
     title: 'Online Quran & Islam Course for New Muslims | Almaas Academy',
     description: 'A welcoming, step-by-step Islamic course for new Muslims. Learn Salah, Quran basics, Islamic beliefs, and daily practices through a guided online course. Ask the academy whether an introductory lesson is available.',
     faqs: [
-      { q: 'Is this course only for people who recently converted?', a: 'This course is primarily designed for reverts (new Muslims), but anyone seeking to learn the fundamentals of Islam from scratch is welcome.' },
+      { q: 'Is this course only for people who recently converted?', a: 'Ask the academy whether the current course is intended for new Muslims, beginners or both, and which foundational topics are covered.' },
       { q: 'Will I feel judged or rushed in this course?', a: 'Ask about the assigned teacher, lesson format and how the course can be adapted to your learning pace before enrolling.' },
       { q: 'Do you have teachers who speak my language?', a: 'Contact the academy to confirm whether a teacher is available in your preferred language.' },
     ],
@@ -1550,7 +1550,7 @@ const COURSE_SEO = {
   },
   'seerat-un-nabi': {
     title: 'Seerat un Nabi Course Online | Life of Prophet Muhammad (PBUH) – Almaas',
-    description: 'Study the life and character of Prophet Muhammad (PBUH) online. Learn from his biography, moral teachings, and key events. A spiritually enriching course for Muslims of all ages.',
+    description: 'Explore online Seerah learning about the life of Prophet Muhammad (PBUH), including biography, key events and teachings. Contact the academy to confirm the current syllabus and suitable learner levels.',
     faqs: [
       { q: 'Why should I study Seerah?', a: 'The Prophet Muhammad (PBUH) is the ultimate role model for every Muslim. Studying his life gives us practical guidance on character, leadership, family, and faith.' },
       { q: 'Is this course suitable for children?', a: 'Ask the academy whether the current Seerah course is suitable for the learner’s age and which topics and materials are included.' },
@@ -1560,17 +1560,17 @@ const COURSE_SEO = {
   },
   'tajweed-rules': {
     title: 'Online Tajweed Course | Learn Quran with Proper Pronunciation & Tarteel',
-    description: 'Study Tajweed and Tarteel online, including Tajweed rules, Makharij, and rhythmic recitation. Beautify your Quran today.',
+    description: 'Explore online Tajweed and Tarteel lessons covering pronunciation rules, Makharij and measured Quran recitation. Ask the academy about the current syllabus and lesson arrangements.',
     faqs: [
-      { q: 'Is learning Tajweed obligatory (Fard)?', a: 'Scholars agree that applying Tajweed to avoid changing the meaning of words is obligatory (Fard al-Ayn) for every Muslim who recites the Quran.' },
-      { q: 'I can already read Quran. Why do I need a Tajweed course?', a: 'Most self-taught reciters have pronunciation habits that need correction. A Tajweed course provides live feedback from a trained teacher to correct these errors systematically.' },
+      { q: 'Is learning Tajweed obligatory (Fard)?', a: 'The religious ruling on Tajweed and its details should be discussed with a qualified scholar you trust. Contact the academy to ask what practical recitation topics the course covers.' },
+      { q: 'I can already read Quran. Why do I need a Tajweed course?', a: 'A teacher may listen to your recitation and identify areas for pronunciation practice. Ask the academy how feedback is provided and what teacher qualifications apply.' },
       { q: 'What is the difference between Tajweed and Tarteel?', a: 'Tajweed refers to the rules of pronunciation. Tarteel refers to the measured, rhythmic, and beautiful style of recitation. Both are covered in this course.' },
     ],
     syllabus: ['Makharij al-Huroof (articulation points)', 'Sifaat (characteristics of letters)', 'Rules of Noon & Meem Sakinah', 'Madd (elongation) rules', 'Waqf (pause) and Ibtida (resumption)', 'Tarteel practice with Quranic passages'],
   },
   'islamic-scholarship': {
     title: 'Dars e Nizami Online | Islamic Scholarship Program – Almaas Academy',
-    description: 'Study Dars e Nizami online – the classical Islamic scholarship curriculum covering Fiqh, Hadith, Tafseer, and Arabic grammar. For dedicated students of Islamic sciences.',
+    description: 'Ask about the current Dars-e-Nizami syllabus, including whether Fiqh, Hadith, Tafseer and Arabic grammar are covered, the available levels, teacher qualifications and any formal recognition.',
     faqs: [
       { q: 'How long does the full Dars e Nizami program take?', a: 'The structure and duration depend on the programme being offered. Contact the academy to confirm its syllabus, levels, teacher qualifications and whether it follows a recognised curriculum.' },
       { q: 'What career paths does this open?', a: 'Career eligibility and recognition depend on the institution, curriculum, accreditation and local requirements. Ask the academy what formal recognition, if any, applies to this course.' },
@@ -1580,9 +1580,9 @@ const COURSE_SEO = {
   },
   'basic-fiqh': {
     title: 'Short Shariah Course Online | Basic Islamic Law & Daily Rulings – Almaas',
-    description: 'Learn essential Shariah rulings for daily Muslim life. Our concise Short Shariah online course covers Salah, Zakat, fasting, Halal/Haram, and Islamic ethics. Beginner friendly.',
+    description: 'Explore the listed Short Shariah topics, which may include Salah, Zakat, fasting, Halal and Haram, and Islamic ethics. Confirm the current syllabus and scholarly references with the academy.',
     faqs: [
-      { q: 'Who is this Short Shariah course designed for?', a: 'This course is designed for busy Muslims who want clear, practical answers on essential Islamic rulings without committing to a long scholarly program.' },
+      { q: 'Who is this Short Shariah course designed for?', a: 'Ask the academy which topics, scholarly references and teaching approach are included in the current Short Shariah course.' },
       { q: 'What Madhab (school of thought) do you teach?', a: 'Ask the academy which school of thought or scholarly references inform the course. For personal religious rulings, consult a qualified scholar you trust.' },
       { q: 'How quickly can I complete this course?', a: 'The time required depends on the selected topics, learner’s starting point and lesson frequency. Ask the academy for the current study plan.' },
     ],
@@ -1590,10 +1590,10 @@ const COURSE_SEO = {
   },
   'essential-knowledge': {
     title: 'Online Islamic Classes for Children | Learn Dua, Salah & Pillars of Islam',
-    description: 'Join our Online Islamic Classes for Children. Learn essential Islamic knowledge, how to pray Salah, basic Islamic history, and the Seerah of Prophet Muhammad (PBUH).',
+    description: 'Explore online Islamic learning topics for children, including foundational knowledge, Salah, Islamic history and Seerah. Contact the academy to confirm the current syllabus and suitable learner level.',
     faqs: [
       { q: 'What is Farz-e-Uloom?', a: 'Farz-e-Uloom (obligatory knowledge) refers to the minimum Islamic knowledge that is an individual duty (Farz al-Ayn) upon every Muslim to learn, such as correct Aqeedah, how to pray, and basic Islamic duties.' },
-      { q: 'Is this course suitable for someone who grew up Muslim but never learned formally?', a: 'This is the most common student for this course. Many Muslims who grew up in the faith have gaps in foundational knowledge that this course addresses comprehensively.' },
+      { q: 'Is this course suitable for someone who grew up Muslim but never learned formally?', a: 'Learners can ask the academy whether the course is suitable for their current knowledge and which foundational topics are included.' },
       { q: 'How is this different from the Short Shariah course?', a: 'Farz-e-Uloom focuses specifically on the obligatory minimum knowledge, with more emphasis on Aqeedah (beliefs). Short Shariah is broader in its coverage of legal rulings.' },
     ],
     syllabus: ["Aqeedah (Islamic Beliefs) – the Six Pillars", 'Correct method of Wudu and Ghusl', 'Complete method of Salah (all 5 prayers)', 'Essentials of Fasting in Ramadan', 'Rights of parents, neighbors & Muslims', "Sins of the heart to avoid (Kibr, Hasad, etc.)"],
@@ -1602,7 +1602,7 @@ const COURSE_SEO = {
     title: 'Online Urdu Language Course | Beginner to Advanced – Almaas Academy',
     description: 'Learn Urdu online with our comprehensive language course. Ask about the current syllabus and whether speaking, reading, writing and grammar are included. One-to-one Urdu learning options for children and adults. Contact the academy to confirm location availability, syllabus and lesson arrangements.',
     faqs: [
-      { q: 'Is this course suitable for someone who has no prior knowledge of Urdu?', a: 'Yes, our course is designed to take you from absolute basics (the alphabet and sounds) to advanced levels. No prior knowledge is required for beginners.' },
+      { q: 'Is this course suitable for someone who has no prior knowledge of Urdu?', a: 'Ask the academy whether the current Urdu syllabus supports complete beginners and which speaking, reading, writing or grammar levels are offered.' },
       { q: 'Will I be able to read and write Urdu after this course?', a: 'The course may cover speaking, reading, writing and comprehension. Ask which skills and learning materials are included; progress varies by learner.' },
       { q: 'Does this course cover Urdu poetry and literature?', a: 'Ask the academy whether advanced Urdu poetry, literature or formal writing topics are included in the current syllabus.' },
     ],
