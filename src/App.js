@@ -387,7 +387,7 @@ const COURSES_DETAILED = [
     shortDesc: "A course introducing foundational Islamic topics such as beliefs, purification, prayer and daily obligations. Confirm the syllabus and scholarly references with the academy before enrolling.",
     fullDesc: "This course is listed as an introduction to foundational Islamic topics, including beliefs, purification, prayer and daily obligations. Ask the academy to confirm the current syllabus, references and suitable learner level.",
     image: "/images/farz-e-uloom-essential-islamic-knowledge.webp",
-    altText: "Online Islamic Classes for Children – Learn Dua and Salah Online",
+    altText: "Farz-e-Uloom online course covering foundational Islamic topics",
     whatYouLearn: [
       "Basic Islamic beliefs",
       "Purification and cleanliness",
@@ -1589,8 +1589,8 @@ const COURSE_SEO = {
     syllabus: ['Fiqh of Taharah (Purification)', 'Fiqh of Salah (Prayer rules & conditions)', 'Fiqh of Zakat (Charity obligations)', 'Fiqh of Fasting (Ramadan rules)', 'Halal & Haram in food and business', 'Rights of family, neighbors & community'],
   },
   'essential-knowledge': {
-    title: 'Online Islamic Classes for Children | Learn Dua, Salah & Pillars of Islam',
-    description: 'Explore online Islamic learning topics for children, including foundational knowledge, Salah, Islamic history and Seerah. Contact the academy to confirm the current syllabus and suitable learner level.',
+    title: 'Farz-e-Uloom Course Online | Foundational Islamic Studies',
+    description: 'Explore an introductory Farz-e-Uloom course covering selected foundational Islamic topics. Contact the academy to confirm the current syllabus, scholarly references and suitable learner level.',
     faqs: [
       { q: 'What is Farz-e-Uloom?', a: 'Farz-e-Uloom (obligatory knowledge) refers to the minimum Islamic knowledge that is an individual duty (Farz al-Ayn) upon every Muslim to learn, such as correct Aqeedah, how to pray, and basic Islamic duties.' },
       { q: 'Is this course suitable for someone who grew up Muslim but never learned formally?', a: 'Learners can ask the academy whether the course is suitable for their current knowledge and which foundational topics are included.' },
@@ -2856,6 +2856,7 @@ const AlmaasQuranAcademy = () => {
           const country = ipData.country_name;
 
           if (country === 'United Kingdom') setSelectedRegion('UK');
+          else if (country === 'United Arab Emirates') setSelectedRegion('UAE');
           else if (country === 'Canada') setSelectedRegion('Canada');
           else if (country === 'Australia') setSelectedRegion('Australia');
           else if (ipData.continent_code === 'EU') setSelectedRegion('Europe');
@@ -2876,7 +2877,8 @@ const AlmaasQuranAcademy = () => {
         // Fallback: Timezone-based detection
         const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
         if (tz.includes('London') || tz.includes('Europe/London')) setSelectedRegion('UK');
-        else if (tz.includes('Dubai') || tz.includes('Riyadh') || tz.includes('Qatar') || tz.includes('Asia/Dubai')) setSelectedRegion('Europe'); // Middle East often grouped or uses USD/EUR pricing patterns
+        else if (tz.includes('Dubai') || tz.includes('Asia/Dubai')) setSelectedRegion('UAE');
+        else if (tz.includes('Riyadh') || tz.includes('Qatar')) setSelectedRegion('UAE');
         else if (tz.includes('America/New_York') || tz.includes('America/Chicago') || tz.includes('America/Los_Angeles')) setSelectedRegion('USA');
         else if (tz.includes('America/Toronto') || tz.includes('America/Vancouver')) setSelectedRegion('Canada');
         else if (tz.includes('Australia')) setSelectedRegion('Australia');
