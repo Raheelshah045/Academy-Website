@@ -341,7 +341,7 @@ const COURSES_DETAILED = [
     title: "Dars e Nizami",
     slug: "islamic-scholarship",
     shortDesc: "A programme introducing selected traditional Islamic studies subjects. Confirm the current syllabus, assessment, teacher qualifications and any formal recognition before enrolling.",
-    fullDesc: "Dars-e-Nizami is a traditional Islamic studies program covering major Islamic sciences. It is designed for serious students seeking scholarly knowledge in Fiqh, Hadith, Tafseer, and Arabic grammar.",
+    fullDesc: "This page introduces a course listed as Dars e Nizami. The academy should confirm whether it follows a formal Dars-e-Nizami curriculum, which subjects and levels are currently taught, and what assessment or recognition (if any) is provided.",
     image: "/images/dars-e-nizami-islamic-scholarship-course.webp",
     altText: "Online Islamic studies course covering selected traditional subjects",
     whatYouLearn: [
@@ -363,7 +363,7 @@ const COURSES_DETAILED = [
     title: "Short Shariah",
     slug: "basic-fiqh",
     shortDesc: "A course introducing selected topics in Islamic law, daily worship and ethics. Contact the academy to confirm the syllabus, references and teaching approach.",
-    fullDesc: "This concise course introduces the basic principles of Islamic law in a simple and practical way. It focuses on daily worship, ethics, and personal responsibilities according to Quran and Sunnah.",
+    fullDesc: "This course is listed as an introduction to selected topics in Islamic law, worship and ethics. Ask the academy for the current syllabus, the scholarly references used and the teacher’s qualifications before enrolling.",
     image: "/images/short-shariah-course-online.webp",
     altText: "Short Shariah Course Online – Learn Basic Islamic Law and Daily Practices with Qualified Teachers",
     whatYouLearn: [
@@ -377,15 +377,15 @@ const COURSES_DETAILED = [
     level: "Beginner",
     summary: "Simple and practical Shariah learning. Guidance for everyday Islamic life.",
     cta: "Enroll Now and learn Shariah for daily life",
-    whoFor: "For busy Muslims who want to ensure their daily lives are aligned with Islamic law but don't have the time for a full scholarly program. It's for those who want clear answers on the essentials of worship and social dealings.",
-    curriculumDepth: "We cover the 'Fiqh of Worship' (the rulings of Salah, Zakat, Fasting, and Hajj) and the 'Fiqh of Transactions' (basic ethics of business and family law). The focus is on the most common issues a Muslim faces in their daily life in a modern environment.",
+    whoFor: "This course may suit learners seeking an introduction to selected topics in worship and everyday Islamic practice. Confirm the intended learner level and course scope with the academy. For personal religious rulings, consult a qualified scholar.",
+    curriculumDepth: "The actual subjects and references should be confirmed with the academy. Topics may include selected areas of worship, ethics or daily practice, but the course should not be treated as a source of personal fatwas or a substitute for qualified scholarly guidance.",
     benefitsExt: "This course may introduce selected topics related to worship, ethics and everyday transactions. Completing a course does not itself certify that an individual’s worship or financial dealings are valid; ask about the syllabus and consult a qualified scholar for personal rulings."
   },
   {
     title: "Farz-e-Uloom",
     slug: "essential-knowledge",
     shortDesc: "A course introducing foundational Islamic topics such as beliefs, purification, prayer and daily obligations. Confirm the syllabus and scholarly references with the academy before enrolling.",
-    fullDesc: "This essential course covers the basic Islamic knowledge that every Muslim must know. It explains beliefs, worship, and obligations clearly to ensure correct practice in daily life.",
+    fullDesc: "This course is listed as an introduction to foundational Islamic topics, including beliefs, purification, prayer and daily obligations. Ask the academy to confirm the current syllabus, references and suitable learner level.",
     image: "/images/farz-e-uloom-essential-islamic-knowledge.webp",
     altText: "Online Islamic Classes for Children – Learn Dua and Salah Online",
     whatYouLearn: [
@@ -397,11 +397,11 @@ const COURSES_DETAILED = [
     ],
     duration: "Depends on learner level and agreed study plan",
     level: "Beginner",
-    summary: "Essential Islamic knowledge for every Muslim. Learn what is obligatory in daily life.",
+    summary: "An introduction to selected foundational Islamic topics. Confirm the current syllabus and learner level.",
     cta: "Enroll Now and complete your essential Islamic knowledge",
-    whoFor: "Seeking the essential knowledge of religion is an individual obligation (Farz al-Ayn) upon every Muslim. This course is for everyone who wants to fulfill this obligation and ensure they have the minimum required knowledge to be a practicing Muslim.",
-    curriculumDepth: "We cover 'Aqaid' (Beliefs) to ensure your Tawheed is sound, and 'Masail' (Rulings) regarding Taharah (Purification) and Salah. We also touch upon the basic rights of parents, neighbors, and fellow Muslims, as well as the 'sins of the heart' to avoid.",
-    benefitsExt: "This course is your spiritual insurance. It protects you from the major mistakes that can nullify your worship. It gives you a firm footing in your faith and prepares you to face the challenges of life with a clear Islamic perspective."
+    whoFor: "This course may suit learners seeking an introduction to foundational Islamic topics. Confirm its scope and intended learner level with the academy. For a personal assessment of religious obligations, consult a qualified scholar.",
+    curriculumDepth: "The academy should confirm the current syllabus and scholarly references. Listed topics may include beliefs, purification, prayer and everyday conduct; exact coverage and depth should be verified before enrolment.",
+    benefitsExt: "The course is presented as an introduction to selected foundational topics. Completion should not be taken as certification of religious knowledge or as a personal ruling on worship; consult a qualified scholar when individual guidance is needed."
   },
   {
     title: "Urdu Language Course",
