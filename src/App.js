@@ -15,10 +15,10 @@ const supabase = (SUPABASE_URL && SUPABASE_KEY) ? createClient(SUPABASE_URL, SUP
 
 // --- STATIC DATA ---
 const TAGLINES = [
-  "Master Quran Recitation with Tajweed",
-  "The Best Place to Start Your Quran Journey",
-  "Expert Teachers for Kids and Adults",
-  "Flexible Timings for Your Busy Schedule",
+  "Learn Quran Recitation with Tajweed",
+  "A Place to Begin Your Quran Learning Journey",
+  "One-to-One Quran Lessons for Kids and Adults",
+  "Ask About Available Quran Lesson Times",
   "Learn with Precision, Love with Passion"
 ];
 
@@ -28,13 +28,10 @@ const REGION_CONFIGS = {
     name: 'USA',
     currency: 'USD',
     symbol: '$',
-    timezones: 'EST/PST',
-    paymentMethods: 'Stripe/PayPal',
-    multiplier: 1.25,
     h1: "Online Quran Classes in the USA for Kids & Adults",
-    seoTitle: "Online Quran Classes in USA | 1-on-1 Quran Tutors for Kids & Adults",
-    seoDesc: "Learn Quran online in the USA with one-to-one lessons for children and adults. Choose flexible class times aligned with US time zones and try three free lessons before enrolling.",
-    keywords: ["online quran academy usa", "learn quran online usa", "hifz classes online usa", "online quran classes for kids in usa with tajweed", "best online quran tutor new york", "affordable quran classes monthly fee usd", "Online Quran Academy USA", "Online Quran Teacher New York", "Quran Academy for Kids in Texas", "Arabic Teacher for Kids in USA", "Online Quran Center Chicago", "Quran Classes Houston"],
+    seoTitle: "Quran Classes Online in USA | One-to-One Quran Lessons",
+    seoDesc: "Looking for Quran classes online in the USA? Explore one-to-one lessons in Quran reading, Tajweed and Hifz for children and adults. Ask about current schedules and fees.",
+    keywords: ["online quran academy usa", "learn quran online usa", "hifz classes online usa", "online quran classes for kids in usa with tajweed", "best online quran tutor new york", "Online Quran Academy USA", "Online Quran Teacher New York", "Quran Academy for Kids in Texas", "Arabic Teacher for Kids in USA", "Online Quran Center Chicago", "Quran Classes Houston"],
     langCode: "en-us",
     slug: "usa"
   },
@@ -42,12 +39,9 @@ const REGION_CONFIGS = {
     name: 'UK',
     currency: 'GBP',
     symbol: '£',
-    timezones: 'GMT',
-    paymentMethods: 'Direct Transfer/Stripe',
-    multiplier: 1,
     h1: "Online Quran Classes in the UK for Kids & Adults",
     seoTitle: "Online Quran Classes UK | One-to-One Quran Tutors",
-    seoDesc: "Learn Quran online in the UK with one-to-one lessons for children and adults. Choose flexible class times around school and work, with schedules aligned to UK time.",
+    seoDesc: "Explore one-to-one online Quran lessons for children and adults in the UK. Contact Almaas Academy to confirm available class times, current fees and introductory lesson arrangements.",
     keywords: ["online quran classes uk", "quran teacher london", "quran classes for kids uk", "online quran classes uk fees", "one to one quran lessons manchester", "Best Quran Classes in London", "Learn Quran Online Manchester", "Quran Tutor for Kids in Birmingham"],
     langCode: "en-gb",
     slug: "uk"
@@ -56,12 +50,9 @@ const REGION_CONFIGS = {
     name: 'UAE',
     currency: 'AED',
     symbol: 'Dhs ',
-    timezones: 'GST',
-    paymentMethods: 'Stripe/Bank Transfer',
-    multiplier: 4.6,
     h1: "Online Quran Classes in the UAE for Kids & Adults",
     seoTitle: "Online Quran Classes UAE | One-to-One Quran Tutors",
-    seoDesc: "Learn Quran online in the UAE with one-to-one lessons for children and adults. Choose flexible class times aligned with UAE time and explore Quran reading, Tajweed and Hifz.",
+    seoDesc: "Explore one-to-one online Quran lessons for children and adults in the UAE, including Quran reading, Tajweed and Hifz. Contact the academy to confirm available class times and current fees.",
     keywords: ["online quran classes uae", "quran tutor dubai", "learn quran with tajweed abu dhabi", "personalized quran classes dubai for adults", "online quran teacher sharjah", "quran and islamic studies for kids uae"],
     langCode: "en-ae",
     slug: "uae"
@@ -70,29 +61,23 @@ const REGION_CONFIGS = {
     name: 'Canada', 
     currency: 'CAD', 
     symbol: 'C$', 
-    timezones: 'EST/MST/PST', 
-    paymentMethods: 'Interac/Stripe', 
-    multiplier: 1.7, 
     langCode: "en-ca",
     slug: "quran-classes-canada",
     seoTitle: "Online Quran Classes Canada | One-to-One Quran Tutors",
-    seoDesc: "Learn Quran online in Canada with one-to-one lessons for children and adults. Explore Quran reading, Tajweed and Hifz with flexible class times.",
+    seoDesc: "Explore one-to-one online Quran lessons for children and adults in Canada, including Quran reading, Tajweed and Hifz. Contact the academy to confirm available class times and current fees.",
     keywords: ["quran tutor canada", "online islamic classes toronto", "learn quran online canada", "best quran teacher canada"]
   },
   'Australia': { 
     name: 'Australia', 
     currency: 'AUD', 
     symbol: 'A$', 
-    timezones: 'AEST/AWST', 
-    paymentMethods: 'Stripe/PayPal', 
-    multiplier: 1.9, 
     langCode: "en-au",
     slug: "quran-classes-australia",
     seoTitle: "Online Quran Classes Australia | One-to-One Quran Tutors",
-    seoDesc: "Learn Quran online in Australia with one-to-one lessons for children and adults. Explore Quran reading, Tajweed and Hifz with flexible class times.",
+    seoDesc: "Explore one-to-one online Quran lessons for children and adults in Australia, including Quran reading, Tajweed and Hifz. Contact the academy to confirm available class times and current fees.",
     keywords: ["online quran school australia", "quran learning sydney", "learn quran online australia", "online quran classes melbourne"]
   },
-  'Europe': { name: 'Europe', currency: 'EUR', symbol: '€', timezones: 'CET/EET', paymentMethods: 'IBAN/Stripe', multiplier: 1.15, langCode: "en-eu", seoTitle: "Online Quran Academy Europe | English Speaking Quran Tutor Online", seoDesc: "Leading Online Quran Academy for students in Europe. Learn with English speaking tutors at your own pace. Start your Quran journey today!", keywords: ["online quran academy europe", "english speaking quran tutor online", "learn quran online europe"] }
+  'Europe': { name: 'Europe', currency: 'EUR', symbol: '€', langCode: "en-eu", seoTitle: "Online Quran Academy Europe | English Speaking Quran Tutor Online", seoDesc: "Leading Online Quran Academy for students in Europe. Learn with English speaking tutors at your own pace. Start your Quran journey today!", keywords: ["online quran academy europe", "english speaking quran tutor online", "learn quran online europe"] }
 };
 
 const COURSE_TIER_MAPPING = {
@@ -132,25 +117,25 @@ const COURSES = [
 ];
 
 const FAQS = [
-  { q: "What are the best online Quran classes for kids in the USA?", a: "The best classes are those that combine expert Tajweed instruction with engaging, child-friendly methods. At Almaas Academy, our USA-focused program offers 1-on-1 sessions scheduled for EST/PST, ensuring your child learns at their own pace without the pressure of a group setting." },
-  { q: "Is learning Quran online effective for adults in Dubai?", a: "Absolutely. Our online platform provides high-quality video and audio, making it feel like the teacher is right next to you. For busy professionals in UAE, we offer flexible timings that work around work schedules and GST time zones." },
-  { q: "What is the best way to choose an online Quran academy?", a: "Look for academies that offer qualified teachers with Ijazah, flexible scheduling in your local time zone, and a transparent pricing structure. Always start with a free trial to ensure the teaching style matches your learning needs." },
-  { q: "Who can enroll in our online Quran lessons?", a: "Our classes are open to everyone, including toddlers (starting age 4), school-going children, university students, and busy adults. We have specialized modules for both beginners and advanced students." },
+  { q: "What are the best online Quran classes for kids in the USA?", a: "When comparing online Quran classes, ask about the assigned teacher’s Tajweed training, lesson format, available class times and how progress is discussed with parents. Contact Almaas Academy to confirm which arrangements are currently available for your time zone." },
+  { q: "Is learning Quran online effective for adults in Dubai?", a: "Online lessons allow learners to connect with a teacher remotely. Contact the academy to confirm available class times, lesson format and whether the arrangements suit your schedule." },
+  { q: "What is the best way to choose an online Quran academy?", a: "Look for clear course information, teacher credentials you can verify, transparent fees, and class arrangements that suit your needs. Ask the academy about the assigned teacher and teaching approach before enrolling." },
+  { q: "Who can enroll in our online Quran lessons?", a: "The academy lists Quran learning options for children aged 4 and above and for adults. Contact the academy to discuss the learner’s age, current level and suitable course." },
   { q: "How do I schedule classes around my UK school or work hours?", a: "Class times can be discussed around your preferred days and local time zone. Contact the academy with your availability to confirm suitable slots." },
   { q: "Are your teachers qualified to teach Tajweed and Tarteel?", a: "Teacher qualifications can vary by instructor and course. Contact the academy before enrolling to confirm the assigned teacher’s Tajweed training and relevant credentials." },
   { q: "Do I need a laptop for my online Quran classes?", a: "You can join using any device—laptop, tablet, or smartphone. However, for the best learning experience, we recommend a tablet or laptop with a stable internet connection and a pair of headphones." },
-  { q: "What if I miss a class?", a: "Missed classes can be rescheduled depending on prior notice provided to the teacher or academy." },
-  { q: "What time zones do you cover?", a: "Classes are available worldwide including the USA, UK, Canada, Australia, and Middle East. We adapt to your local time zone." },
-  { q: "Do you offer a free trial class?", a: "Yes, we offer a free trial class so students can experience our teaching method before committing to enrollment." },
-  { q: "What are the monthly fees?", a: "Fees vary depending on classes per week and course type. Please check our pricing section or contact us for a detailed fee structure." },
-  { q: "How can I make payment?", a: "Payments can be made via bank transfer, online transfer, or various international payment methods." },
-  { q: "Is online Quran learning safe for kids?", a: "Parents can contact the academy before enrolling to discuss lesson arrangements, teacher details and any supervision preferences." },
-  { q: "How do you keep children engaged?", a: "We use interactive teaching, gentle correction, motivation techniques, and structured lesson plans tailored for younger minds." },
-  { q: "Is learning the Quran online permissible in Islam?", a: "Yes. Seeking knowledge is obligatory in Islam. As long as proper Tajweed and teacher supervision are maintained, online learning is highly beneficial." },
-  { q: "Will students learn proper Tajweed?", a: "Absolutely. Tajweed rules are applied and corrected live during every session to ensure accurate and beautiful recitation." },
-  { q: "How long will it take to become fluent in Urdu?", a: "The duration depends on the student’s pace and starting level; typically, it takes between 3 to 12 months to achieve significant fluency." },
-  { q: "Are the Urdu classes suitable for children?", a: "Yes, our Urdu Language Course is specifically designed for both children and adults, with personalized lessons for every age group." },
-  { q: "What resources are provided for the Urdu course?", a: "We provide interactive exercises, reading and writing worksheets, vocabulary guides, and continuous teacher support for practical conversation." }
+  { q: "What if I miss a class?", a: "Ask the academy for its current missed-class, cancellation and make-up lesson rules, and obtain them in writing before enrolling." },
+  { q: "What time zones do you cover?", a: "Contact the academy to confirm whether classes can be arranged for your location and preferred time zone." },
+  { q: "Do you offer a free trial class?", a: "Contact the academy to ask whether an introductory lesson is available and confirm any eligibility or scheduling details." },
+  { q: "What are the monthly fees?", a: "Contact the academy to confirm current fees, currency, lesson frequency, payment schedule and any additional charges before paying." },
+  { q: "How can I make payment?", a: "Please confirm the accepted payment methods, currency, fees and payment schedule directly with the academy before making a payment." },
+  { q: "Is online Quran learning safe for kids?", a: "Parents should discuss teacher identity, lesson platform, communication arrangements, supervision and privacy expectations with the academy before enrolling." },
+  { q: "How do you keep children engaged?", a: "Ask the academy about the lesson format, learning materials, progress feedback and how lessons are adapted to a child’s age and level." },
+  { q: "Is learning the Quran online permissible in Islam?", a: "Online lessons are a way to deliver instruction remotely. For a personal religious ruling about a particular learning arrangement, consult a qualified scholar." },
+  { q: "Will students learn proper Tajweed?", a: "Tajweed instruction and correction can be discussed with the assigned teacher based on the course and lesson plan." },
+  { q: "How long will it take to become fluent in Urdu?", a: "Progress depends on the learner’s starting level, practice, attendance and learning goals. We do not promise a fixed fluency timeline." },
+  { q: "Are the Urdu classes suitable for children?", a: "The academy lists Urdu learning options for children and adults. Contact the academy to confirm the suitable level, syllabus and teaching arrangements." },
+  { q: "What resources are provided for the Urdu course?", a: "Ask the academy which learning materials and practice resources are included with the selected Urdu course." }
 ];
 
 const COURSES_DETAILED = [
@@ -166,56 +151,56 @@ const COURSES_DETAILED = [
       "Correct pronunciation and articulation",
       "Joining letters and basic reading rules",
       "Practice with teacher supervision",
-      "Strong base for Quran reading"
+      "Preparation for further Quran reading practice"
     ],
-    duration: "2 – 3 Months",
+    duration: "Depends on learner level and agreed study plan",
     level: "Beginner",
     summary: "A perfect starting point for learning Arabic letters and pronunciation. Builds a strong foundation for smooth Quran reading.",
     cta: "Enroll Now and begin your Quran journey from the basics",
     whoFor: "This course is ideal for children as young as 4 years old, adults who have never learned Arabic, and new Muslims who want to begin their journey with the Quran from the very first letter. It is designed for absolute beginners who have zero prior knowledge of the Arabic language.",
     curriculumDepth: "The curriculum starts with the recognition of individual Arabic letters and their various shapes (beginning, middle, and end of words). We then move to the 'Makharij' (points of articulation) to ensure every letter is pronounced from its correct origin. Moving forward, students learn the signs of Harakaat (Fatha, Kasra, Damma), Tanween, Sukoon, and Shaddah. By the end of the course, students are able to join letters to form words and eventually read complete sentences from the Noorani Qaida.",
-    benefitsExt: "Completing the Qaida course provides the essential foundation required for fluent Quran reading. Without this base, a student will struggle with the rules of Tajweed later on. It builds confidence in pronunciation, removes hesitation in reading, and instills a love for the Arabic language. Our teachers use an interactive and patient approach, ensuring that the student never feels overwhelmed by the new script."
+    benefitsExt: "Qaida study can introduce Arabic letters, vowel signs and basic reading patterns that support later Quran reading. The learner’s progress depends on their starting level, practice and lesson plan. Ask the academy which Qaida materials and teaching approach are currently used."
   },
   {
     title: "Quran Reading",
     slug: "quran-reading",
-    shortDesc: "A guided course designed to help learners read the Holy Quran fluently, focusing on correct pronunciation, smooth recitation, and building confidence in every verse.",
-    fullDesc: "This course helps students read the Holy Quran fluently and confidently with correct pronunciation. Learners are guided step by step to improve flow, accuracy, and consistency in recitation. Teachers focus on correcting mistakes and strengthening reading skills through regular practice. Ideal for students who can read basic Arabic and want to improve Quran recitation.\n\n**Learning Guides:** Master your schedule with our latest guide on [How to Balance Secular Education and Quranic Studies](/blog/8).",
+    shortDesc: "A guided course for learners who want to practise Quran reading, pronunciation and recitation with teacher feedback.",
+    fullDesc: "This course supports learners as they practise reading the Holy Quran and work on pronunciation, reading flow and consistency in recitation. Teachers focus on correcting mistakes and strengthening reading skills through regular practice. Ideal for students who can read basic Arabic and want to improve Quran recitation.\n\n**Learning Guides:** Explore general ideas for balancing school and Quran study in our [learning guide](/blog/8).",
     image: "/images/online-quran-reading-course.webp",
     altText: "Online Quran Reading Course – Fluent and Confident Quran Recitation for Beginners",
     whatYouLearn: [
-      "Fluent Quran reading",
+      "Practice Quran reading with fluency and accuracy",
       "Correct pronunciation of words",
-      "Smooth recitation without hesitation",
+      "Practice smoother Quran recitation",
       "Correction of common mistakes",
       "Confidence in reading aloud"
     ],
-    duration: "3 – 6 Months",
+    duration: "Depends on learner level and agreed study plan",
     level: "Beginner to Intermediate",
     summary: "Improve your Quran reading with clarity and confidence. A guided course for smooth and correct recitation.",
     cta: "Enroll Now and start reading the Quran with confidence",
     whoFor: "This course is designed for students who have successfully completed the Qaida and can recognize Arabic letters and basic vowel signs. It is perfect for both children and adults who want to transition from reading individual words to reciting full verses (Ayahs) of the Quran with flow and accuracy.",
     curriculumDepth: "We begin with the smaller Surahs of Juz Amma to build momentum and correct any lingering foundational mistakes. The course emphasizes 'Tarteel' (slow and measured recitation) rather than speed. Students are taught how to pause correctly at the end of verses and how to sustain their breath during longer recitations. We also introduce basic Tajweed rules as they appear in the text to make the learning practical and immediate.",
-    benefitsExt: "The primary benefit of this course is the ability to recite the Word of Allah independently and correctly. Fluent recitation allows the believer to connect more deeply with the Quran during daily prayers and personal study. It eliminates the fear of making mistakes and encourages regular interaction with the Holy Book, which is a source of immense blessings (Barakah) in one's life."
+    benefitsExt: "The course provides an opportunity to practise Quran reading and discuss pronunciation with a teacher. Progress and the level of independent recitation vary by learner and should be reviewed as part of the study plan."
   },
   {
     title: "Quran Memorization (Hifz)",
     slug: "hifz-memorization",
-    shortDesc: "A structured course that helps students memorize the Holy Quran with accuracy, daily revision plans, and expert guidance to retain and recite confidently.",
-    fullDesc: "This structured course is designed to help students memorize the Holy Quran accurately and effectively. A disciplined system of daily lessons, revision plans, and continuous supervision ensures strong memorization and retention. Suitable for children and adults aspiring to become Hafiz or Hafiza.\n\n**Learning Guides:** Discover our proven [Memorizing Quran: Complete Step-by-Step Guide](/blog/3) or learn [How to Balance Secular Education and Quranic Studies](/blog/8) to fast-track your Hifz journey.",
+    shortDesc: "A course for learners who want to work towards Quran memorisation through new lessons, revision and teacher guidance. The pace and study plan depend on the learner’s level and circumstances.",
+    fullDesc: "This course is intended for children and adults who want to work towards Quran memorisation. Ask about the current revision approach, teacher feedback, lesson frequency and study plan. You can also read our [Quran memorisation guide](/blog/3) for general study and revision ideas.",
     image: "/images/online-quran-memorization-hifz-classes.webp",
     altText: "Online Hifz Program – Online Quran Memorization for Kids at Home",
     whatYouLearn: [
-      "Systematic Quran memorization",
+      "Memorisation and revision routines",
       "Daily lesson and revision planning",
-      "Strong retention techniques",
+      "Revision strategies to support recall",
       "Tajweed during memorization",
-      "Confident recitation from memory"
+      "Recitation practice from memorised portions"
     ],
-    duration: "Flexible (1–3 Years)",
+    duration: "Depends on learner level and agreed study plan",
     level: "Intermediate to Advanced",
-    summary: "A complete and structured Hifz program. Focuses on accuracy, revision, and long-term retention.",
-    cta: "Enroll Now and begin your journey to become a Hafiz/Hafiza",
+    summary: "A memorisation study plan can focus on accuracy, revision and retention, depending on learner level.",
+    cta: "Enquire about a personalised Quran memorisation study plan",
     whoFor: `Becoming a 'Hafiz-ul-Quran' is one of the highest honors a Muslim can achieve. This course is for dedicated students—children and adults alike—who have a strong desire to preserve the Quran in their hearts. It requires commitment, discipline, and a love for the Word of Allah. Whether you want to memorize a few Surahs or the entire Quran, our teachers provide the specialized guidance needed for this sacred journey.`,
     curriculumDepth: `The Hifz curriculum is divided into three critical components that ensure both speed of memorization and strength of retention:`,
     benefitsExt: `The benefits of Hifz-ul-Quran are manifold, spanning spiritual, cognitive, and social dimensions. In the Hereafter, the Hafiz will be told to 'Recite and rise in status' in Jannah, with their final resting place being at the last verse they recite.`
@@ -223,10 +208,10 @@ const COURSES_DETAILED = [
   {
     title: "Quran Translation",
     slug: "quran-translation",
-    shortDesc: "A comprehensive course designed to help learners understand the meanings of Quranic verses through clear, word-by-word translation and spiritual reflection.",
+    shortDesc: "A course introducing meanings of selected Quranic verses through translation and guided reflection. Confirm the current syllabus and translation references with the academy.",
     fullDesc: "This course helps learners understand the meanings of the Holy Quran through clear and easy word-by-word translation. Students develop an understanding of Quranic vocabulary and sentence structure while reflecting on the message of Allah. Ideal for learners who want to move beyond recitation and understand the Quran deeply.",
     image: "/images/quran-translation-course-online.webp",
-    altText: "Online Quran Translation Course – Learn Word-by-Word Quran Meanings with Expert Teachers",
+    altText: "Online Quran Translation Course – Learn Word-by-Word Quran Meanings with Online Quran Teachers",
     whatYouLearn: [
       "Word-by-word Quran translation",
       "Quranic vocabulary",
@@ -234,12 +219,12 @@ const COURSES_DETAILED = [
       "Spiritual reflection",
       "Practical life lessons from Quran"
     ],
-    duration: "6 – 9 Months",
+    duration: "Depends on learner level and agreed study plan",
     level: "Intermediate",
     summary: "Understand the Quran beyond recitation. Learn meanings that guide daily life.",
     cta: "Enroll Now and understand the Quran deeply",
     whoFor: "This course is for those who find themselves reciting the Quran but not fully grasping the divine message. It is aimed at students who want to bridge the gap between recitation and comprehension. If you want to know what Allah is saying to you directly in your daily prayers, this course is for you.",
-    curriculumDepth: "We use a word-for-word translation methodology. Instead of just learning a general summary, students learn the specific meaning of each Arabic word as it appears in the verse. We cover the core vocabulary of the Quran—over 80% of which repeats frequently. This allows the student to start recognizing patterns and meanings even when reading Surahs they haven't specifically studied yet.",
+    curriculumDepth: "We use a word-for-word translation methodology. Instead of just learning a general summary, students learn the specific meaning of each Arabic word as it appears in the verse. The course may introduce frequently occurring Quranic vocabulary and word-by-word translation. Ask for the current syllabus, selected translation references and the level of Arabic knowledge expected.",
     benefitsExt: "Understanding the Quran transforms your 'Khushu' (focus) in Salah. When you know the meaning of the verses being recited, your heart connects with the prayer on a much deeper level. It turns the Quran from a book of recitation into a book of guidance (Hidayah) that you can apply to your daily decisions, ethics, and spirituality."
   },
   {
@@ -248,21 +233,21 @@ const COURSES_DETAILED = [
     shortDesc: "An in-depth course that explores the meanings, context, and wisdom behind Quranic verses helping learners connect deeply with the message of the Holy Quran.",
     fullDesc: "This advanced course provides detailed explanations of Quranic verses, including historical background, context, and wisdom. Students learn how Quranic teachings apply to real life and develop a deeper connection with Allah's message through authentic Tafseer.",
     image: "/images/quran-tafseer-course-online.webp",
-    altText: "Online Quran Tafseer Course – In-Depth Quranic Explanation and Context by Expert Teachers",
+    altText: "Online Quran Tafseer Course – In-Depth Quranic Explanation and Context by Online Quran Teachers",
     whatYouLearn: [
-      "Detailed explanation of Quranic verses",
+      "Study of selected Quranic verses and explanations",
       "Shan-e-Nuzool (background of revelation)",
       "Quranic themes and wisdom",
       "Practical guidance for daily life",
-      "Deep spiritual understanding"
+      "Reflection on selected Quranic themes"
     ],
-    duration: "9 – 12 Months",
+    duration: "Depends on learner level and agreed study plan",
     level: "Advanced",
     summary: "Explore the deeper meanings of the Quran. Strengthen faith through understanding Allah's message.",
     cta: "Enroll Now and explore the deeper meanings of the Quran",
     whoFor: "Designed for intermediate and advanced students, this course is for those who want to dive into the deep ocean of Quranic wisdom. It is for seekers of knowledge who want to understand the 'Why' and 'How' behind the revelations.",
-    curriculumDepth: "We study specific 'Surahs' in depth, looking at their 'Shan-e-Nuzool' (the context and circumstances under which they were revealed). We rely on authentic classical sources like Tafsir ibn Kathir and Tafsir al-Jalalayn, while making the lessons relevant to modern-day challenges. The course covers linguistic nuances, legal rulings (Ahkam) derived from verses, and the overarching themes of each Surah.",
-    benefitsExt: "Tafseer provides the intellectual framework to understand Islam as a complete way of life. It resolves doubts, provides clarity on complex issues, and strengthens faith through knowledge. By understanding the wisdom of Allah, the student becomes more resilient in their faith and more capable of sharing the message of Islam with others."
+    curriculumDepth: "Ask the academy which Surahs, Tafseer references and topics are included in the current syllabus. Tafseer study may cover context, themes and explanations, but the actual material and scholarly references should be confirmed before enrolment.",
+    benefitsExt: "Tafseer study can help learners explore the meanings, themes and context of selected Quranic passages. The syllabus and references should be confirmed with the academy. For personal religious rulings or complex questions, consult a qualified scholar."
   },
   {
     title: "Arabic Language",
@@ -276,9 +261,9 @@ const COURSES_DETAILED = [
       "Basic grammar rules",
       "Essential vocabulary",
       "Sentence formation",
-      "Improved Quran understanding"
+      "Arabic vocabulary relevant to Quran study"
     ],
-    duration: "6 – 12 Months",
+    duration: "Depends on learner level and agreed study plan",
     level: "Beginner to Intermediate",
     summary: "Learn Arabic from scratch with ease. Enhance Quran understanding through language.",
     cta: "Enroll Now and start learning Arabic step by step",
@@ -290,19 +275,19 @@ const COURSES_DETAILED = [
     title: "New Muslim",
     slug: "new-muslim-guide",
     shortDesc: "A supportive course tailored for new Muslims, covering the basics of Islam, daily prayers, Quran reading, and essential beliefs to help start your spiritual journey.",
-    fullDesc: "This supportive course is designed for new Muslims to learn Islam in a clear, simple, and welcoming way. It covers essential beliefs, worship, and daily Islamic practices to help new Muslims feel confident and comfortable in their faith.",
+    fullDesc: "This course is intended to introduce selected topics in Islamic belief, worship and daily practice. Contact the academy to confirm the syllabus, references, teaching approach and whether the course suits your current learning needs.",
     image: "/images/new-muslim-quran-course-online.webp",
-    altText: "New Muslim Quran and Islam Course – Start Your Islamic Journey with Expert Guidance Online",
+    altText: "Online course introducing foundational Quran reading and Islamic learning topics",
     whatYouLearn: [
       "Basic Islamic beliefs",
       "How to pray Salah",
       "Quran reading basics",
       "Daily Islamic practices",
-      "Living Islam confidently"
+      "Questions about everyday Islamic practice"
     ],
-    duration: "2 – 4 Months",
+    duration: "Depends on learner level and agreed study plan",
     level: "Beginner",
-    summary: "A complete beginner guide for new Muslims. Learn Islam step by step with confidence.",
+    summary: "An introductory course covering selected foundational topics for new Muslims.",
     cta: "Enroll Now and start your Islamic journey with confidence",
     whoFor: "Specifically designed for reverts (New Muslims), this course provides a safe, non-judgmental space to ask questions and learn the essentials. We know that entering a new faith can be overwhelming, so we take things one step at a time.",
     curriculumDepth: "We start with the 'Five Pillars' and the 'Six Articles of Faith'. A major focus is on practical worship: performing Wudu and learning the movements and recitations of Salah. We also cover basics of 'Halal and Haram' in food and ethics, and how to navigate social and family changes after embracing Islam.",
@@ -322,7 +307,7 @@ const COURSES_DETAILED = [
       "Moral and spiritual lessons",
       "Practical guidance for life"
     ],
-    duration: "3 – 5 Months",
+    duration: "Depends on learner level and agreed study plan",
     level: "Beginner to Intermediate",
     summary: "Learn from the life of the Prophet ﷺ. A source of guidance and inspiration.",
     cta: "Enroll Now and learn from the life of the Prophet ﷺ",
@@ -333,18 +318,18 @@ const COURSES_DETAILED = [
   {
     title: "Tajweed and Tarteel",
     slug: "tajweed-rules",
-    shortDesc: "A detailed course focused on perfecting Quranic pronunciation (Tajweed) and reciting with rhythm and beauty (Tarteel), following the rules of proper recitation.",
-    fullDesc: "This course focuses on perfecting Quran recitation by teaching Tajweed rules and the beauty of Tarteel. Students learn correct pronunciation, articulation points, and rhythmic recitation. Recite the Quran as it was revealed.\n\n**Learning Guides:** Deep dive into our expert guide on [How to Improve Your Tajweed (Practical Tips)](/blog/2) or explore [Makharij for Beginners](/blog/2).",
+    shortDesc: "A course introducing Tajweed rules, Arabic articulation points and measured recitation. Ask about the current syllabus and how the teacher reviews pronunciation.",
+    fullDesc: "This course introduces Tajweed rules and Tarteel, with practice in pronunciation, articulation points and measured recitation. Learners can discuss the current syllabus and their starting level with the academy.\n\n**Learning Guides:** Deep dive into our expert guide on [How to Improve Your Tajweed (Practical Tips)](/blog/2) or explore [Makharij for Beginners](/blog/2).",
     image: "/images/quran-tajweed-tarteel-course-online.webp",
     altText: "Online Tajweed Course – Learn Quran with Proper Pronunciation",
     whatYouLearn: [
       "Rules of Tajweed",
       "Makharij and letter characteristics",
       "Correct pronunciation",
-      "Beautiful recitation style",
-      "Confidence in reciting aloud"
+      "Tarteel and measured recitation",
+      "Practice reciting aloud with teacher feedback"
     ],
-    duration: "4 – 6 Months",
+    duration: "Depends on learner level and agreed study plan",
     level: "Intermediate to Advanced",
     summary: "Perfect your Quran recitation. Recite with accuracy, beauty, and confidence.",
     cta: "Enroll Now and beautify your Quran recitation",
@@ -355,30 +340,30 @@ const COURSES_DETAILED = [
   {
     title: "Dars e Nizami",
     slug: "islamic-scholarship",
-    shortDesc: "A traditional Islamic studies course covering core subjects like Fiqh, Hadith, Tafseer, and Arabic grammar designed to build strong scholarly foundations.",
-    fullDesc: "Dars-e-Nizami is a traditional Islamic studies program covering major Islamic sciences. It is designed for serious students seeking scholarly knowledge in Fiqh, Hadith, Tafseer, and Arabic grammar.",
+    shortDesc: "A programme introducing selected traditional Islamic studies subjects. Confirm the current syllabus, assessment, teacher qualifications and any formal recognition before enrolling.",
+    fullDesc: "This page introduces a course listed as Dars e Nizami. The academy should confirm whether it follows a formal Dars-e-Nizami curriculum, which subjects and levels are currently taught, and what assessment or recognition (if any) is provided.",
     image: "/images/dars-e-nizami-islamic-scholarship-course.webp",
-    altText: "Dars e Nizami Islamic Studies Course Online – Traditional Islamic Scholarship with Expert Scholars",
+    altText: "Online Islamic studies course covering selected traditional subjects",
     whatYouLearn: [
       "Fiqh and Islamic rulings",
       "Hadith studies",
       "Tafseer methodology",
       "Arabic grammar (Nahw & Sarf)",
-      "Scholarly Islamic foundation"
+      "Introduction to selected traditional subjects"
     ],
-    duration: "5 – 8 Years",
+    duration: "Depends on learner level and agreed study plan",
     level: "Advanced",
-    summary: "A complete path to Islamic scholarship. Build deep knowledge of Islamic sciences.",
-    cta: "Enroll Now and begin your scholarly Islamic journey",
-    whoFor: "This is for the 'Tulab-ul-Ilm' (Students of Knowledge) who want to become future leaders, teachers, and scholars of Islam. It is a long-term commitment for those who want to study the religion systematically from its primary sources.",
-    curriculumDepth: "The Dars-e-Nizami curriculum is the gold standard for Islamic scholarship. It includes advanced Arabic grammar, Logic (Mantiq), Islamic Jurisprudence (Fiqh), Principles of Fiqh (Usul al-Fiqh), Hadith studies (including the Sihah al-Sittah), and Tafseer. We offer this program in levels, allowing students to progress from foundational years to specialization.",
-    benefitsExt: "Graduates of this program gain a deep, comprehensive understanding of Islam that allows them to provide guidance to their communities. It builds critical thinking, linguistic mastery, and a firm grounding in the Islamic intellectual tradition, enabling them to navigate modern challenges with classical wisdom."
+    summary: "A programme introducing selected subjects in Islamic studies. Confirm the current curriculum, assessment and recognition before enrolment.",
+    cta: "Ask about the current syllabus and study pathway",
+    whoFor: "This programme may suit learners interested in structured study of traditional Islamic subjects. Ask the academy to confirm the syllabus, entry requirements, teacher qualifications and whether the programme has any formal recognition.",
+    curriculumDepth: "The academy should confirm whether this programme currently follows a formal Dars-e-Nizami syllabus. Ask for the course outline, levels, teaching staff, assessment method and any formal recognition before enrolling. Topics in traditional programmes may include Arabic grammar, logic, fiqh, usul al-fiqh, hadith and tafseer, but the actual syllabus can vary by institution.",
+    benefitsExt: "This programme is intended to introduce selected Islamic sciences. Course completion should not be represented as conferring scholar status or formal recognition unless the academy can document the relevant curriculum, assessment and accreditation."
   },
   {
     title: "Short Shariah",
     slug: "basic-fiqh",
-    shortDesc: "A concise course introducing the basic principles of Islamic law, covering daily practices, ethics, and worship according to the teachings of the Quran and Sunnah.",
-    fullDesc: "This concise course introduces the basic principles of Islamic law in a simple and practical way. It focuses on daily worship, ethics, and personal responsibilities according to Quran and Sunnah.",
+    shortDesc: "A course introducing selected topics in Islamic law, daily worship and ethics. Contact the academy to confirm the syllabus, references and teaching approach.",
+    fullDesc: "This course is listed as an introduction to selected topics in Islamic law, worship and ethics. Ask the academy for the current syllabus, the scholarly references used and the teacher’s qualifications before enrolling.",
     image: "/images/short-shariah-course-online.webp",
     altText: "Short Shariah Course Online – Learn Basic Islamic Law and Daily Practices with Qualified Teachers",
     whatYouLearn: [
@@ -386,23 +371,23 @@ const COURSES_DETAILED = [
       "Halal and Haram rules",
       "Daily Islamic practices",
       "Ethics and manners",
-      "Living by Sunnah"
+      "Study of selected Sunnah-related topics"
     ],
-    duration: "1 – 2 Months",
+    duration: "Depends on learner level and agreed study plan",
     level: "Beginner",
     summary: "Simple and practical Shariah learning. Guidance for everyday Islamic life.",
     cta: "Enroll Now and learn Shariah for daily life",
-    whoFor: "For busy Muslims who want to ensure their daily lives are aligned with Islamic law but don't have the time for a full scholarly program. It's for those who want clear answers on the essentials of worship and social dealings.",
-    curriculumDepth: "We cover the 'Fiqh of Worship' (the rulings of Salah, Zakat, Fasting, and Hajj) and the 'Fiqh of Transactions' (basic ethics of business and family law). The focus is on the most common issues a Muslim faces in their daily life in a modern environment.",
-    benefitsExt: "This course provides peace of mind that your worship is valid and your earnings are Halal. It simplifies complex legal concepts into actionable knowledge, helping you live a life that is pleasing to Allah while fulfilling your worldly responsibilities."
+    whoFor: "This course may suit learners seeking an introduction to selected topics in worship and everyday Islamic practice. Confirm the intended learner level and course scope with the academy. For personal religious rulings, consult a qualified scholar.",
+    curriculumDepth: "The actual subjects and references should be confirmed with the academy. Topics may include selected areas of worship, ethics or daily practice, but the course should not be treated as a source of personal fatwas or a substitute for qualified scholarly guidance.",
+    benefitsExt: "This course may introduce selected topics related to worship, ethics and everyday transactions. Completing a course does not itself certify that an individual’s worship or financial dealings are valid; ask about the syllabus and consult a qualified scholar for personal rulings."
   },
   {
     title: "Farz-e-Uloom",
     slug: "essential-knowledge",
-    shortDesc: "An essential course covering the basic Islamic knowledge every Muslim must know like beliefs, prayer, purification, and daily obligations in light of the Shariah.",
-    fullDesc: "This essential course covers the basic Islamic knowledge that every Muslim must know. It explains beliefs, worship, and obligations clearly to ensure correct practice in daily life.",
+    shortDesc: "A course introducing foundational Islamic topics such as beliefs, purification, prayer and daily obligations. Confirm the syllabus and scholarly references with the academy before enrolling.",
+    fullDesc: "This course is listed as an introduction to foundational Islamic topics, including beliefs, purification, prayer and daily obligations. Ask the academy to confirm the current syllabus, references and suitable learner level.",
     image: "/images/farz-e-uloom-essential-islamic-knowledge.webp",
-    altText: "Online Islamic Classes for Children – Learn Dua and Salah Online",
+    altText: "Farz-e-Uloom online course covering foundational Islamic topics",
     whatYouLearn: [
       "Basic Islamic beliefs",
       "Purification and cleanliness",
@@ -410,19 +395,19 @@ const COURSES_DETAILED = [
       "Fasting and obligations",
       "Essential daily rulings"
     ],
-    duration: "2 – 3 Months",
+    duration: "Depends on learner level and agreed study plan",
     level: "Beginner",
-    summary: "Essential Islamic knowledge for every Muslim. Learn what is obligatory in daily life.",
+    summary: "An introduction to selected foundational Islamic topics. Confirm the current syllabus and learner level.",
     cta: "Enroll Now and complete your essential Islamic knowledge",
-    whoFor: "Seeking the essential knowledge of religion is an individual obligation (Farz al-Ayn) upon every Muslim. This course is for everyone who wants to fulfill this obligation and ensure they have the minimum required knowledge to be a practicing Muslim.",
-    curriculumDepth: "We cover 'Aqaid' (Beliefs) to ensure your Tawheed is sound, and 'Masail' (Rulings) regarding Taharah (Purification) and Salah. We also touch upon the basic rights of parents, neighbors, and fellow Muslims, as well as the 'sins of the heart' to avoid.",
-    benefitsExt: "This course is your spiritual insurance. It protects you from the major mistakes that can nullify your worship. It gives you a firm footing in your faith and prepares you to face the challenges of life with a clear Islamic perspective."
+    whoFor: "This course may suit learners seeking an introduction to foundational Islamic topics. Confirm its scope and intended learner level with the academy. For a personal assessment of religious obligations, consult a qualified scholar.",
+    curriculumDepth: "The academy should confirm the current syllabus and scholarly references. Listed topics may include beliefs, purification, prayer and everyday conduct; exact coverage and depth should be verified before enrolment.",
+    benefitsExt: "The course is presented as an introduction to selected foundational topics. Completion should not be taken as certification of religious knowledge or as a personal ruling on worship; consult a qualified scholar when individual guidance is needed."
   },
   {
     title: "Urdu Language Course",
     slug: "urdu-language",
-    shortDesc: "A structured, deep-dive language course designed to take students from absolute basics to advanced fluency in Urdu. Perfect for non-native speakers who wish to connect with their heritage, academic goals, or professional needs.",
-    fullDesc: "Our Urdu Language Course is one of the most comprehensive online programs available, focusing on the four core pillars of language mastery: speaking, reading, writing, and comprehension. Using a modern, interactive teaching methodology, we move beyond simple memorization to ensure students truly understand the nuances of the language. \n\nStarting with the unique Urdu script and phonetics, learners progress to building complex sentences, mastering essential grammar rules, and developing a rich vocabulary for daily use. All sessions are 1-on-1, allowing the teacher to adapt the pace and style to the student's individual learning curve. Whether you are a child starting from scratch or an adult looking to polish your formal Urdu skills, our certified native teachers provide the personalized guidance required for success.\n\n**Learning Guides:** Includes our exclusive [Complete Urdu Language Guide – Master Urdu Fast](/contact) which provides step-by-step instructions for effective retention and daily practice routines.",
+    shortDesc: "An Urdu language course for learners interested in developing their speaking, reading or writing skills. Contact the academy to confirm the current syllabus, learner levels and lesson arrangements.",
+    fullDesc: "The Urdu course may cover speaking, reading, writing and comprehension, depending on the current syllabus and learner level. Contact the academy to confirm which skills, materials and assessments are included. \n\nStarting with the unique Urdu script and phonetics, learners progress to building complex sentences, mastering essential grammar rules, and developing a rich vocabulary for daily use. All sessions are 1-on-1, allowing the teacher to adapt the pace and style to the student's individual learning curve. Whether you are a child starting from scratch or an adult looking to polish your formal Urdu skills, our teachers provide guidance tailored to the student's learning needs.\n\n**Learning Guides:** Ask the academy for the current Urdu syllabus, suggested practice materials and available lesson arrangements.",
     image: "/images/urdu-language-course-online.webp",
     bannerImage: "/images/urdu-language-course-banner.webp",
     altText: "Urdu Language Course for Kids and Adults – Learn to Speak, Read, and Write Urdu Online at Almaas Academy",
@@ -434,21 +419,21 @@ const COURSES_DETAILED = [
       "Reading Fluency with Graded Text",
       "Creative Writing & Formal Script Practice",
       "Interactive Speaking & Social Conversation",
-      "Advanced Urdu: Poetry, Prose & Literature",
-      "Regular Assessments & Progress Tracking",
-      "Professional Completion Certificate"
+      "Ask whether advanced Urdu reading and literature are included",
+      "Ask about assessment and progress feedback",
+      "Ask about any completion record or certificate offered for this course"
     ],
-    duration: "Flexible (3–12 Months)",
+    duration: "Depends on learner level and agreed study plan",
     level: "Beginner to Advanced",
-    summary: "A complete journey from the first letter to advanced fluency. Master the beauty of Urdu with expert native teachers.",
-    cta: "Enroll Now and join the thousands of students mastering the language of poetry and grace",
+    summary: "Learn Urdu through lessons covering speaking, reading and writing. Ask about the course level and teaching approach before enrolling.",
+    cta: "Enquire about Urdu lessons and course arrangements",
     whoFor: "This course is specifically curated for English-speaking students, including children who want to connect with their cultural roots and adults who require Urdu for personal interest, travel, or career advancement. It is perfect for those who have zero prior experience with the Arabic/Urdu script, as we start from the very foundation. It is also highly beneficial for students of Islamic history and South Asian literature who wish to access original texts.",
     curriculumDepth: "The curriculum is divided into three major phases: Foundations (Alphabet, basic sounds, and simple words), Intermediate (Grammar, sentence formation, and daily dialogs), and Advanced (Complex literature, poetry analysis, and formal presentation). Each phase is supported by digital worksheets, audio-visual aids, and real-time feedback. We emphasize practical application, so students start speaking simple sentences from the very first week.",
-    benefitsExt: "Beyond linguistic proficiency, this course enhances cognitive flexibility and memory. For children, it builds a bridge to their family heritage and identity. For professionals, it opens doors to communication in one of the most widely spoken languages in South Asia. Graduates will not only be able to communicate effectively but will also gain a deep appreciation for the rich cultural nuances and beautiful literature that Urdu offers."
+    benefitsExt: "Learning Urdu can help learners explore communication, literature and language used by family or community. Outcomes depend on prior knowledge, practice and the course content."
   }
 ];
 const LogoImage = ({ className }) => (
-  <img src="/images/almaas-online-quran-academy-logo.webp" alt="Almaas Online Quran Academy – Best Online Quran Academy for Kids and Adults" className={className} width="64" height="64" />
+  <img src="/images/almaas-online-quran-academy-logo.webp" alt="Almaas Online Quran Academy logo" className={className} width="64" height="64" />
 );
 
 
@@ -489,7 +474,7 @@ const Header = ({ scrolled, menuOpen, setMenuOpen, navigateTo, setShowPopup }) =
             <Link className={`font-medium transition-colors hover:text-gold ${textColor}`} to={'/faq'}>FAQ</Link>
             <Link className={`font-medium transition-colors hover:text-gold ${textColor}`} to={'/reviews'}>Reviews</Link>
             <Link className={`font-medium transition-colors hover:text-gold ${textColor}`} to={'/contact'}>Contact</Link>
-            <button onClick={() => setShowPopup(true)} className="bg-navy text-white px-6 py-3.5 md:py-2.5 rounded-lg font-bold shadow-lg hover:bg-navy/90 transition-all">Start Free Trial</button>
+            <button onClick={() => setShowPopup(true)} className="bg-navy text-white px-6 py-3.5 md:py-2.5 rounded-lg font-bold shadow-lg hover:bg-navy/90 transition-all">Ask About Introductory Lessons</button>
           </nav>
           <button onClick={() => setMenuOpen(!menuOpen)} className={`lg:hidden p-2 transition-colors ${textColor}`}>
             {menuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -505,7 +490,7 @@ const Header = ({ scrolled, menuOpen, setMenuOpen, navigateTo, setShowPopup }) =
             <Link className="text-darkgray hover:text-navy py-3 px-4 rounded-lg text-left font-medium" to={'/faq'}>FAQ</Link>
             <Link className="text-darkgray hover:text-navy py-3 px-4 rounded-lg text-left font-medium" to={'/reviews'}>Reviews</Link>
             <Link className="text-darkgray hover:text-navy py-3 px-4 rounded-lg text-left font-medium" to={'/contact'}>Contact</Link>
-            <button onClick={() => setShowPopup(true)} className="bg-navy text-white px-6 py-3 rounded-lg font-bold mt-2">Start Free Trial</button>
+            <button onClick={() => setShowPopup(true)} className="bg-navy text-white px-6 py-3 rounded-lg font-bold mt-2">Ask About Introductory Lessons</button>
           </div>
         </div>
       )}
@@ -545,7 +530,7 @@ const Footer = ({ navigateTo }) => (
             </div>
           </div>
           <p className="text-sm leading-relaxed opacity-60 font-medium max-w-xs">
-            Spreading the light of Quranic wisdom across the globe through expert-led, personalized online education for all generations.
+            Online Quran learning information and course options for children and adults. Contact the academy to discuss current teaching arrangements.
           </p>
           <div className="flex gap-4">
             {[
@@ -641,7 +626,7 @@ const Footer = ({ navigateTo }) => (
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-gold opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-gold"></span>
               </div>
-              <span className="text-[11px] font-black uppercase tracking-[0.2em] text-white/40">Flexible Online Scheduling Worldwide</span>
+              <span className="text-[11px] font-black uppercase tracking-[0.2em] text-white/40">Ask About Class Availability in Your Time Zone</span>
             </div>
           </div>
         </div>
@@ -673,10 +658,10 @@ const EnrollPopup = ({ showPopup, setShowPopup, handleSubmit, formStatus, COURSE
         </button>
         <div className="text-center mb-8">
           <h2 className="text-3xl font-black text-white mb-2">Start Your Journey</h2>
-          <p className="text-white/60">Fill the form for 3 FREE trial classes</p>
+          <p className="text-white/60">Fill the form to enquire about introductory lessons</p>
         </div>
         <form onSubmit={handleSubmit} className="space-y-4">
-          <input type="text" name="_honeypot" style={{ display: 'none' }} />
+          <input type="text" name="_honey" style={{ display: 'none' }} tabIndex={-1} autoComplete="off" aria-hidden="true" />
           <div className="grid grid-cols-2 gap-4">
             <input type="text" name="firstName" placeholder="First Name" className="px-4 py-3 rounded-lg bg-offwhite/10 border border-white/20 text-white placeholder-white/60 focus:outline-none" required />
             <input type="text" name="lastName" placeholder="Last Name" className="px-4 py-3 rounded-lg bg-offwhite/10 border border-white/20 text-white placeholder-white/60 focus:outline-none" required />
@@ -715,7 +700,7 @@ const EnrollPopup = ({ showPopup, setShowPopup, handleSubmit, formStatus, COURSE
 const CoursesPage = ({ COURSES_DETAILED, navigateTo }) => (
   <div className="min-h-screen" style={{ background: 'linear-gradient(160deg, #FDFBF7 0%, #f3f0e8 50%, #FDFBF7 100%)' }}>
     <Helmet>
-      <title>Our Quran Courses | Comprehensive Islamic Education Online</title>
+      <title>Quran and Islamic Courses | Almaas Online Quran Academy</title>
       <meta name="description" content="Explore our range of online Quran and Islamic courses including Qaida, Hifz, Tajweed, and Arabic language for all ages." />
       <link rel="canonical" href="https://www.almaasonlinequranacademy.online/courses" />
     </Helmet>
@@ -905,12 +890,12 @@ const ReviewForm = ({ handleReviewSubmit, newReview, setNewReview, reviewStatus 
       <p className="text-white/70 text-center mb-8">Your feedback helps us improve our service</p>
       <form onSubmit={handleReviewSubmit} className="space-y-4">
         <div className="grid grid-cols-2 gap-4">
-          <input type="text" placeholder="Your Name" className="bg-white/10 border border-white/20 rounded-xl px-6 py-4 text-white placeholder-white/50 focus:outline-none focus:border-gold" value={newReview.name} onChange={(e) => setNewReview({ ...newReview, name: e.target.value })} required />
+          <input type="text" placeholder="Your Name" maxLength={80} className="bg-white/10 border border-white/20 rounded-xl px-6 py-4 text-white placeholder-white/50 focus:outline-none focus:border-gold" value={newReview.name} onChange={(e) => setNewReview({ ...newReview, name: e.target.value })} required />
           <div className="bg-white/10 border border-white/20 rounded-xl px-6 py-4 flex items-center justify-between"><span className="text-white/50 text-sm">Rating:</span><select className="bg-transparent text-gold font-bold focus:outline-none cursor-pointer" value={newReview.rating} onChange={(e) => setNewReview({ ...newReview, rating: parseInt(e.target.value) })}>{[5, 4, 3, 2, 1].map(n => <option key={n} value={n} className="bg-navy text-gold">{n} Stars</option>)}</select></div>
         </div>
-        <textarea placeholder="Tell us about your experience..." rows="4" className="w-full bg-white/10 border border-white/20 rounded-xl px-6 py-4 text-white placeholder-white/50 focus:outline-none focus:border-gold resize-none" value={newReview.text} onChange={(e) => setNewReview({ ...newReview, text: e.target.value })} required></textarea>
-        <button type="submit" disabled={reviewStatus.submitting} className="w-full bg-gold text-navy py-5 rounded-xl font-black text-xl hover:bg-gold/90 transition transform hover:-translate-y-1 shadow-2xl disabled:opacity-50">{reviewStatus.submitting ? 'Posting...' : 'Post My Review'}</button>
-        {reviewStatus.success && <div className="p-4 bg-green-500/20 text-green-200 rounded-xl text-center font-bold">Thank you! Your review has been posted successfully.</div>}
+        <textarea placeholder="Tell us about your experience..." rows="4" maxLength={1500} minLength={10} className="w-full bg-white/10 border border-white/20 rounded-xl px-6 py-4 text-white placeholder-white/50 focus:outline-none focus:border-gold resize-none" value={newReview.text} onChange={(e) => setNewReview({ ...newReview, text: e.target.value })} required></textarea>
+        <button type="submit" disabled={reviewStatus.submitting} className="w-full bg-gold text-navy py-5 rounded-xl font-black text-xl hover:bg-gold/90 transition transform hover:-translate-y-1 shadow-2xl disabled:opacity-50">{reviewStatus.submitting ? 'Submitting...' : 'Submit for Review'}</button>
+        {reviewStatus.success && <div className="p-4 bg-green-500/20 text-green-200 rounded-xl text-center font-bold">Thank you. Your review has been submitted and will appear after moderation.</div>}
       </form>
     </div>
   </div>
@@ -923,27 +908,27 @@ const TrustCredibilitySection = ({ selectedRegion, REGION_CONFIGS }) => {
   const credentials = [
     {
       icon: Award,
-      title: "Ijazah Certified Tutors",
-      desc: "Our teachers hold multiple Ijazahs in Quran recitation and Tajweed from world-renowned scholars, ensuring authentic learning."
+      title: "Teacher Qualifications",
+      desc: "Contact the academy to ask about an assigned teacher's Quranic training, Ijazah status, and teaching experience."
     },
     {
       icon: MessageCircle,
-      title: "Fluent English Speakers",
-      desc: "Our tutors are native-level English speakers, ensuring clear communication and effective instruction for students worldwide."
+      title: "Language Support",
+      desc: "Ask the academy about language options and communication preferences before enrolling."
     }
   ];
 
   return (
     <section className="py-24 px-4 bg-white border-y border-navy/5 overflow-hidden">
       <div className="max-w-7xl mx-auto text-center">
-        <div className="inline-block bg-navy/5 text-navy px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-widest mb-6">Expertise & Qualification</div>
-        <h2 className="text-4xl md:text-5xl font-black text-navy mb-4">Highly Qualified & Vetted Tutors</h2>
-        <p className="text-darkgray text-lg mb-16 max-w-2xl mx-auto">We hand-pick our teachers to ensure the highest standards of E-E-A-T (Experience, Expertise, Authoritativeness, and Trustworthiness) for your family.</p>
+        <div className="inline-block bg-navy/5 text-navy px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-widest mb-6">Teacher Information</div>
+        <h2 className="text-4xl md:text-5xl font-black text-navy mb-4">Learn About Our Teachers</h2>
+        <p className="text-darkgray text-lg mb-16 max-w-2xl mx-auto">Contact the academy to ask about teacher selection, relevant training, teaching experience, and available class arrangements.</p>
 
         {isWesternMarket && (
           <div className="mb-16 inline-flex flex-wrap items-center justify-center gap-4 bg-gold/5 border-2 border-gold/20 p-2 sm:p-1 pr-6 rounded-3xl sm:rounded-full text-navy font-black text-sm md:text-base group hover:border-gold/40 transition-colors">
             <div className="w-10 h-10 bg-gold rounded-full flex items-center justify-center text-navy shadow-lg"><Shield className="w-5 h-5" /></div>
-            <span className="py-2">Tutors specialized in Western Student Pedagogy – 100% English Medium Instruction</span>
+            <span className="py-2">Ask about English-language instruction and learning support for students in your region.</span>
           </div>
         )}
 
@@ -970,28 +955,28 @@ const TrustCredibilitySection = ({ selectedRegion, REGION_CONFIGS }) => {
 const MeetOurTeam = () => {
   const team = [
     {
-      name: "Hafiz Syed Raheel Shah",
+      name: "Syed Raheel Shah",
       role: "Founder & CEO",
-      bio: "Hafiz-ul-Quran with eight years of teaching experience. Serving as Founder and CEO, he combines traditional scholarship with technical expertise, graduating in Computer Science from SZABIST University.",
+      bio: "Leads the academy and oversees its direction, course planning and day-to-day coordination.",
       image: "/images/team/raheel.webp",
       link: "https://raheeljamal.vercel.app"
     },
     {
-      name: "Hafiz Muhammad Huzaifa Ansari",
-      role: "Aalim & Arabic Specialist",
-      bio: "Aalim and Hafiz-ul-Quran with eight years of experience. Proficient in Arabic teaching and Shariah courses, he brings deep academic weight. Currently pursuing CMA qualifications.",
+      name: "Muhammad Huzaifa Ansari",
+      role: "Academic Team",
+      bio: "Supports the academy’s academic coordination and course-related enquiries.",
       image: "/images/team/huzaifa.webp"
     },
     {
-      name: "Hafiz Usaid Siddiqui",
-      role: "Senior Manager & Trainer",
-      bio: "Hafiz-ul-Quran with five years of experience. Worked as a tutor, trainer, and senior manager in various online academies, overseeing pedagogical quality and staff training.",
+      name: "Usaid Siddiqui",
+      role: "Operations Team",
+      bio: "Supports lesson coordination and the academy’s day-to-day operations.",
       image: "/images/team/usaid.webp"
     },
     {
-      name: "Hafiz Syed Subhan Shah",
-      role: "Senior Quran Tutor",
-      bio: "Hafiz-ul-Quran with five years of specialized experience. Having taught in numerous online academies, he brings a patient and effective approach to one-on-one student mentorship.",
+      name: "Syed Subhan Shah",
+      role: "Teaching Team",
+      bio: "Supports one-to-one lesson delivery and student learning activities.",
       image: "/images/team/subhan.webp"
     }
   ];
@@ -1002,14 +987,14 @@ const MeetOurTeam = () => {
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-20">
           <div className="inline-block bg-navy/5 text-navy px-6 py-2 rounded-full text-xs font-black uppercase tracking-widest mb-8 border border-navy/10 shadow-sm backdrop-blur">
-            Academic Excellence
+            Our Team
           </div>
           <h2 className="text-4xl md:text-6xl font-black text-navy mb-6 tracking-tight leading-none">
             Meet Our <span className="text-gold">Leadership</span>
           </h2>
           <div className="w-24 h-1.5 bg-gold mx-auto mb-6 rounded-full"></div>
           <p className="text-darkgray text-xl font-medium max-w-2xl mx-auto italic">
-            Expert educators combining classical scholarship with modern digital pedagogical techniques.
+            Team members supporting academy coordination, course enquiries and online learning activities.
           </p>
         </div>
 
@@ -1070,7 +1055,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
     "name": "Almaas Online Quran Academy",
     "url": "https://www.almaasonlinequranacademy.online/",
     "logo": "https://www.almaasonlinequranacademy.online/images/logo_v2.webp",
-    "description": "Almaas Online Quran Academy is a premier educational institution specialized in Tajweed, Hifz, and comprehensive Islamic studies for children and adults worldwide.",
+    "description": "Almaas Online Quran Academy is a premier educational institution specialized in Tajweed, Hifz, and comprehensive Islamic studies for children and adults; contact the academy to confirm location availability.",
     "contactPoint": {
       "@type": "ContactPoint",
       "telephone": "+92-315-2267416",
@@ -1083,28 +1068,16 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
     ]
   };
 
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": FAQS.map(faq => ({
-      "@type": "Question",
-      "name": faq.q,
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": faq.a
-      }
-    }))
-  };
   return (
     <div className="min-h-screen">
       <Helmet>
         <title>Online Quran Academy | One-to-One Quran Lessons with Tajweed</title>
-        <meta name="description" content="Join Almaas Online Quran Academy for one-to-one online Quran lessons with Tajweed for children and adults. Explore Quran reading, Hifz, Islamic studies and Arabic learning, with flexible online sessions." />
+        <meta name="description" content="Join Almaas Online Quran Academy for one-to-one online Quran lessons with Tajweed for children and adults. Explore Quran reading, Hifz, Islamic studies and Arabic learning. Contact the academy to confirm available class arrangements." />
         <link rel="canonical" href="https://www.almaasonlinequranacademy.online/" />
         <meta name="robots" content="index, follow" />
-        <meta name="keywords" content="Online Quran Academy, Learn Quran Online, Best Online Quran Classes, Online Quran Tutor, Quran Teaching Online, Quran Classes for Kids, Quran Classes for Adults, One-on-One Quran Lessons, Professional Quran Teacher, Online Quran School, Live Quran Classes, Affordable Quran Classes" />
+        <meta name="keywords" content="Online Quran Academy, Learn Quran Online, Best Online Quran Classes, Online Quran Tutor, Quran Teaching Online, Quran Classes for Kids, Quran Classes for Adults, One-on-One Quran Lessons, Professional Quran Teacher, Online Quran School, Live Quran Classes" />
         <meta property="og:title" content="Online Quran Academy | One-to-One Quran Lessons with Tajweed" />
-        <meta property="og:description" content="Join Almaas Online Quran Academy for one-to-one online Quran lessons with Tajweed for children and adults. Explore Quran reading, Hifz, Islamic studies and Arabic learning, with flexible online sessions." />
+        <meta property="og:description" content="Join Almaas Online Quran Academy for one-to-one online Quran lessons with Tajweed for children and adults. Explore Quran reading, Hifz, Islamic studies and Arabic learning. Contact the academy to confirm available class arrangements." />
         <meta property="og:image" content="https://www.almaasonlinequranacademy.online/images/almaas-online-quran-academy-logo.webp" />
         <meta property="og:url" content="https://www.almaasonlinequranacademy.online/" />
 
@@ -1117,7 +1090,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
         <link rel="alternate" hrefLang="x-default" href="https://www.almaasonlinequranacademy.online/" />
 
         <script type="application/ld+json">{JSON.stringify(orgSchema)}</script>
-        <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
+
       </Helmet>
       {/* Hero Section – Dynamic Carousel */}
       <HeroCarousel setShowPopup={setShowPopup} navigateTo={navigateTo} />
@@ -1127,7 +1100,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-3xl font-black text-navy mb-6">About Almaas Online Quran Academy</h2>
           <p className="text-darkgray text-lg leading-relaxed mb-6">
-            Welcome to Almaas Online Academy, the leading <strong>Low Cost Online Quran Academy</strong>. We provide professional and <strong>Affordable Quran Classes</strong> for students of all ages. Whether you are a beginner looking to <strong>Learn Quran Online</strong> with Tajweed or seeking <strong>Flexible Timings Quran Classes</strong>, our teachers are here to help you work towards your learning goals from the comfort of your home via <strong>Microsoft Teams</strong>.
+            Almaas Online Quran Academy lists one-to-one online learning options for children and adults, including Qaida, Quran reading, Tajweed, memorisation and Islamic studies. Contact the academy to confirm the current course details, teaching platform, fees and available class times before enrolling.
           </p>
 
           <details className="group">
@@ -1138,13 +1111,13 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
             </summary>
             <div className="mt-8 text-left space-y-4 text-darkgray animate-in fade-in slide-in-from-top-4 duration-500">
               <p>
-                Our mission is to spread the light of the Holy Quran to every corner of the world. At Almaas Academy, we understand that every student has a unique learning pace. That's why we focus on personalized education where certified teachers provide individual attention to ensure proper Tajweed (pronunciation) and deep understanding.
+                Our mission is to spread the light of the Holy Quran to every corner of the world. At Almaas Academy, we understand that every student has a unique learning pace. That's why we focus on personalized education, with individual attention to help students work on Tajweed (pronunciation) and understanding.
               </p>
               <p>
-                With a roster of highly qualified male and female teachers, we cater to a diverse global community. Whether you are a parent looking for a safe and engaging environment for your child to learn Qaida, or an adult seeking to perfect your recitation or memorize the Quran (Hifz), we have a structured curriculum tailored for you.
+                Families can contact the academy to discuss available teacher options and learning preferences. Children can begin with Qaida, while adults can enquire about improving recitation or studying Quran memorization (Hifz) through the available courses.
               </p>
               <p>
-                We utilize the latest online teaching tools to make lessons interactive and effective. Our 24/7 availability ensures that you can fit your spiritual growth into your busy lifestyle, no matter where you are in the world. Join thousands of satisfied students and start your journey with the Book of Allah today.
+                Online lessons allow students to learn from their own location. Contact the academy to discuss available class times, course options, and a suitable learning schedule.
               </p>
             </div>
           </details>
@@ -1163,17 +1136,17 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
               Why Choose <span className="text-gold">Almaas Academy?</span>
             </h2>
             <div className="w-24 h-1.5 bg-gold mx-auto mb-6 rounded-full"></div>
-            <p className="text-darkgray text-xl font-medium max-w-2xl mx-auto">We combine traditional Quranic teaching with modern technology to provide the best learning experience.</p>
+            <p className="text-darkgray text-xl font-medium max-w-2xl mx-auto">Meet the people who help coordinate academy enquiries, course information and online learning arrangements.</p>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
-              { icon: Award, title: "Verified Quran Scholars", desc: "All teachers are certified Ijazah holders from reputable Islamic universities with years of pedagogical experience.", color: "from-gold/20 to-gold/5" },
-              { icon: Shield, title: "Affordable Monthly Fees", desc: "High-quality education should be accessible. We offer various plans with a 100% satisfaction guarantee.", color: "from-navy/10 to-navy/5" },
-              { icon: Clock, title: "Total Timing Flexibility", desc: "Our global network of tutors allows us to offer 24/7 classes. Choose your own time slots from anywhere.", color: "from-gold/20 to-gold/5" },
-              { icon: Users, title: "Personalized One-on-One", desc: "Focused individual attention on Microsoft Teams, allowing the student to progress at their own comfortable pace.", color: "from-navy/10 to-navy/5" },
-              { icon: Globe, title: "Global Digital Campus", desc: "Learn from the comfort of your home. No commute, no stress—just pure Quranic learning on your device.", color: "from-gold/20 to-gold/5" },
-              { icon: CheckCircle, title: "3 Free Trial Sessions", desc: "We are confident in our quality. Experience 3 full class sessions for free before making any commitment.", color: "from-navy/10 to-navy/5" }
+              { icon: Award, title: "Teacher Information", desc: "Contact the academy to ask about an assigned teacher's Quranic training, teaching experience, and credentials.", color: "from-gold/20 to-gold/5" },
+              { icon: Shield, title: "Monthly Fee Options", desc: "Review the available class plans and fees with the academy before deciding which option suits your learning needs.", color: "from-navy/10 to-navy/5" },
+              { icon: Clock, title: "Flexible Scheduling", desc: "Discuss available class times with the academy based on your local time zone and daily routine.", color: "from-gold/20 to-gold/5" },
+              { icon: Users, title: "Personalized One-on-One", desc: "Ask the academy which online teaching platform is currently used and how one-to-one lesson arrangements are made.", color: "from-navy/10 to-navy/5" },
+              { icon: Globe, title: "Online Learning", desc: "Ask the academy about available online lesson arrangements and suitable device requirements.", color: "from-gold/20 to-gold/5" },
+              { icon: CheckCircle, title: "Introductory Lessons", desc: "Contact the academy to ask whether an introductory lesson is available before enrolment.", color: "from-navy/10 to-navy/5" }
             ].map((item, idx) => {
               const Icon = item.icon;
               return (
@@ -1210,10 +1183,10 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
             
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-10 relative z-10">
               {[
-                { num: "01", title: "Register for Free", desc: "Fill the quick form for your Free Trial Quran Session", icon: UserPlus },
-                { num: "02", title: "Teams Setup", desc: "Our team helps you setup Microsoft Teams easily at home", icon: BookOpen },
-                { num: "03", title: "Pick Your Plan", desc: "Choose from our Highly Affordable Quran Classes", icon: Clock },
-                { num: "04", title: "Start Learning", desc: "Begin your one-to-one personalized Quran Class", icon: Star }
+                { num: "01", title: "Send an Enquiry", desc: "Share your course interest and preferred class times", icon: UserPlus },
+                { num: "02", title: "Confirm Lesson Details", desc: "Ask about the teaching platform, lesson format and assigned teacher", icon: BookOpen },
+                { num: "03", title: "Confirm Fees & Schedule", desc: "Review current fees, payment terms and available class times before enrolling", icon: Clock },
+                { num: "04", title: "Begin Learning", desc: "Start lessons after the arrangements are confirmed", icon: Star }
               ].map((step, idx) => {
                 const Icon = step.icon;
                 return (
@@ -1326,7 +1299,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
               Affordable <span className="text-gold">Pricing</span>
             </h2>
             <div className="w-24 h-1.5 bg-gold mx-auto mb-6 rounded-full"></div>
-            <p className="text-darkgray text-xl font-medium max-w-2xl mx-auto italic">Highly affordable Quran plans designed for quality learning and consistency.</p>
+            <p className="text-darkgray text-xl font-medium max-w-2xl mx-auto italic">Contact the academy to confirm current fees, payment terms, available lesson frequency and what is included before enrolling.</p>
           </div>
 
           <div className="max-w-xl mx-auto mb-20 px-4">
@@ -1362,7 +1335,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
               >
                 {plan.popular && (
                   <div className="absolute top-0 right-0 py-2 px-10 bg-gold text-navy font-black text-[10px] uppercase tracking-[0.2em] transform rotate-45 translate-x-10 translate-y-6 shadow-xl">
-                    BEST VALUE
+                    FEATURED PLAN
                   </div>
                 )}
 
@@ -1379,7 +1352,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
                     <span className="text-6xl font-black">{plan.price}</span>
                     <span className={`text-xl font-bold ${plan.popular ? 'text-white/60' : 'text-navy/40'}`}>/mo</span>
                   </div>
-                  <p className={`text-xs font-bold uppercase tracking-widest ${plan.popular ? 'text-gold' : 'text-gold'}`}>Customized Group Sessions</p>
+                  <p className={`text-xs font-bold uppercase tracking-widest ${plan.popular ? 'text-gold' : 'text-gold'}`}>One-to-One Lessons</p>
                 </div>
 
                 <ul className="space-y-6 mb-12 flex-1">
@@ -1401,10 +1374,10 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
                     : 'bg-navy text-white hover:bg-gold hover:text-navy hover:scale-105'
                   }`}
                 >
-                  Start 3 Free Trials
+                  Ask About Introductory Lessons
                 </button>
                 
-                <p className={`mt-6 text-center text-[10px] font-black uppercase tracking-widest opacity-40`}>No Registration Fee Required</p>
+                <p className={`mt-6 text-center text-[10px] font-black uppercase tracking-widest opacity-40`}>Confirm all fees before enrolment</p>
               </div>
             ))}
           </div>
@@ -1468,8 +1441,7 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
           <div className="max-w-7xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-4xl md:text-5xl font-black mb-4">What Our <span className="text-navy">Students Say</span></h2>
-              <div className="flex justify-center text-gold gap-1 mb-4">{[...Array(5)].map((_, i) => <Star key={i} className="w-6 h-6 fill-gold" />)}</div>
-              <p className="text-darkgray text-lg font-medium">Real feedback from our global community</p>
+              <p className="text-darkgray text-lg font-medium">Feedback submitted by visitors. Individual experiences may vary; submissions are not independently verified.</p>
             </div>
             <div className="grid md:grid-cols-3 gap-8 mb-12">
               {reviews.slice(0, 6).map((review) => (
@@ -1490,9 +1462,9 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
         <section className="py-24 px-4 bg-navy text-white text-center">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-4xl md:text-6xl font-black mb-8 leading-tight">Start Your Quran Learning Journey Today</h2>
-            <p className="text-xl mb-12 opacity-80 leading-relaxed">Join thousands of students worldwide and learn with expert teachers from the comfort of your home.</p>
+            <p className="text-xl mb-12 opacity-80 leading-relaxed">Explore one-to-one online Quran lessons for children and adults, including options such as Quran reading, Tajweed, and Hifz.</p>
             <div className="flex flex-col md:flex-row gap-6 justify-center">
-              <button onClick={() => setShowPopup(true)} className="bg-gold text-navy px-12 py-5 rounded-2xl font-black text-2xl hover:scale-105 transition shadow-2xl">Book 3 Free Classes</button>
+              <button onClick={() => setShowPopup(true)} className="bg-gold text-navy px-12 py-5 rounded-2xl font-black text-2xl hover:scale-105 transition shadow-2xl">Ask About Introductory Lessons</button>
               <a href="https://wa.me/923350277160" target="_blank" rel="noopener noreferrer" className="bg-white/10 border-2 border-white/20 px-12 py-5 rounded-2xl font-black text-2xl hover:bg-white/20 transition flex items-center justify-center gap-3"><MessageCircle className="w-8 h-8" /> WhatsApp Us</a>
             </div>
           </div>
@@ -1508,131 +1480,131 @@ const HomePage = ({ TAGLINES, currentTagline, counts, COURSES_DETAILED, navigate
 const COURSE_SEO = {
   'qaida-basics': {
     title: 'Learn Noorani Qaida Online | Basic Quran Reading for Kids & Beginners',
-    description: 'Start your Quran journey with our Foundation Quran Course. Learn Arabic alphabet for kids, Noorani Qaida online, and basic pronunciation with expert teachers.',
+    description: 'Start your Quran journey with our Foundation Quran Course. Learn Arabic alphabet for kids, Noorani Qaida online, and basic pronunciation with online teachers.',
     faqs: [
-      { q: 'How old should a child be to start Qaida?', a: 'Children as young as 4 years old can start our Qaida course. We have specialized teachers trained in teaching young learners with patience and interactive methods.' },
-      { q: 'How long does the Qaida course take to complete?', a: 'Typically 2–3 months depending on the student\'s age, learning pace, and frequency of classes per week.' },
+      { q: 'How old should a child be to start Qaida?', a: 'Ask the academy whether the current Qaida course is suitable for the child’s age and learning level, and how lessons are adapted for younger learners.' },
+      { q: 'How long does the Qaida course take to complete?', a: 'The time required varies with the learner’s starting point, practice and lesson frequency. Ask the academy to discuss an individual study plan.' },
       { q: 'Do I need any prior knowledge to enroll in Qaida?', a: 'No prior knowledge is required. This course is designed for absolute beginners starting from zero.' },
     ],
     syllabus: ['Arabic alphabet recognition (Huroof-e-Hijai)', 'Makharij – correct articulation points', 'Harakaat: Fatha, Kasra, Damma', 'Tanween, Sukoon, Shaddah', 'Joining letters to form words', 'Reading complete sentences from Noorani Qaida'],
   },
   'quran-reading': {
-    title: 'Online Quran Reading Course | Fluent & Confident Recitation – Almaas Academy',
-    description: 'Improve your Quran reading with our guided online course. Learn fluent, accurate recitation with correct pronunciation from certified teachers. One-on-one classes for kids and adults.',
+    title: 'Online Quran Reading Course | Build Recitation Skills – Almaas Academy',
+    description: 'Explore guided Quran reading lessons for children and adults, with practice in pronunciation, reading flow and recitation. Contact the academy to confirm the current syllabus.',
     faqs: [
       { q: 'What is the prerequisite for the Quran Reading course?', a: 'Students should have completed the Qaida or already be able to recognize Arabic letters and basic vowel signs.' },
-      { q: 'How many classes per week are recommended?', a: 'We recommend at least 3 classes per week for steady progress. Weekend-only plans are also available.' },
+      { q: 'How many classes per week are recommended?', a: 'A suitable weekly schedule depends on the learner’s goals and availability. Contact the academy to confirm current class frequency and available days.' },
       { q: 'Will I learn Tajweed in this course?', a: 'Basic Tajweed rules are introduced as they appear in the text. For full Tajweed mastery, our dedicated Tajweed & Tarteel course is recommended.' },
     ],
     syllabus: ['Review of Qaida fundamentals', 'Juz Amma – short Surahs for fluency', 'Pause (Waqf) and continuation rules', 'Basic Tajweed as applied in text', 'Confidence building in recitation', 'Consistent reading speed (Tarteel)'],
   },
   'hifz-memorization': {
-    title: 'Online Hifz Program | Memorize Quran at Home with Private Hifz Tutor',
-    description: 'Join our structured Online Hifz Program. Online Quran Memorization for Kids and Adults with daily revision plans, private tutors, and Tajweed focus. Become a Hafiz today.',
+    title: 'Online Quran Memorization (Hifz) Classes | Almaas Academy',
+    description: 'Explore online Quran memorization lessons for learners who want to work on memorisation, revision and recitation. Ask the academy about the teacher, lesson structure and available study plan.',
     faqs: [
-      { q: 'Can adults memorize the Quran online?', a: 'Absolutely. Many adults successfully complete Hifz through our structured program. We provide customized plans based on your schedule and memorization speed.' },
-      { q: 'What is the daily commitment required for Hifz?', a: 'A minimum of 30–60 minutes of new memorization and 30 minutes of revision daily is recommended for consistent progress.' },
-      { q: 'How do you ensure the memorization is retained long-term?', a: 'We use a structured 3-part system: new lesson (Sabaq), recent revision (Sabqi), and old revision (Manzil). This is the proven classical method used globally.' },
+      { q: 'Can adults memorize the Quran online?', a: 'Adults can discuss Quran memorisation as a learning goal. Contact the academy to confirm whether an appropriate teacher, lesson structure and revision plan are currently available.' },
+      { q: 'What is the daily commitment required for Hifz?', a: 'Daily practice requirements vary by learner, starting level and study plan. Ask the assigned teacher to recommend a realistic memorisation and revision routine.' },
+      { q: 'How do you ensure the memorization is retained long-term?', a: 'Ask the academy which memorisation and revision approach the assigned teacher uses, and how progress and retention are reviewed.' },
     ],
-    syllabus: ['Tajweed correction before starting Hifz', 'Daily new lesson (Sabaq): 5–10 lines', 'Recent revision (Sabqi): last 7 days', 'Old revision (Manzil): full Quran cycle', 'Teacher-supervised recitation testing', 'Completion certificate upon Khatam'],
+    syllabus: ['Tajweed correction before starting Hifz', 'New memorisation lesson (Sabaq), paced according to the learner’s level', 'Recent revision (Sabqi), according to the agreed revision plan', 'Long-term revision (Manzil), according to the agreed revision plan', 'Teacher-supervised recitation testing', 'Discuss how completion and progress are recorded with the academy'],
   },
   'quran-translation': {
-    title: 'Online Quran Translation Course | Word-by-Word Meaning – Almaas Academy',
-    description: 'Learn the meaning of the Quran with our word-by-word translation course. Understand every verse with clarity under expert guidance. Online classes for kids and adults worldwide.',
+    title: 'Online Quran Translation Course | Meaning & Vocabulary – Almaas',
+    description: 'Explore Quran translation lessons and ask whether word-by-word study, selected Surahs and supporting explanations are included in the current syllabus. Confirm learner suitability and availability with the academy.',
     faqs: [
-      { q: 'What language is the translation taught in?', a: 'Translation is primarily taught in English and Urdu, catering to our global student base.' },
-      { q: 'Will I be able to understand Salah after this course?', a: 'Yes. A core goal of this course is that you understand the Surahs and duas recited in daily prayers, greatly improving your Khushu (focus) in Salah.' },
+      { q: 'What language is the translation taught in?', a: 'Ask the academy which teaching-language options are currently available for Quran translation lessons.' },
+      { q: 'Will I be able to understand Salah after this course?', a: 'The course may help learners explore the meanings of selected Quranic passages. Ask which Surahs and duas are included; understanding and personal outcomes vary.' },
       { q: 'Is Arabic grammar taught in the Translation course?', a: 'Basic Quranic vocabulary is covered. For in-depth Arabic grammar, our Arabic Language course is the natural next step.' },
     ],
-    syllabus: ['Core Quranic vocabulary (80% of repeated words)', 'Word-by-word breakdown of Juz Amma', 'Understanding Quranic sentence structure', 'Reflection exercises on key verses', 'Contextual meaning (Tafseer lite)', 'Application of meanings in daily Salah'],
+    syllabus: ['Common Quranic vocabulary and frequently occurring words', 'Word-by-word breakdown of Juz Amma', 'Understanding Quranic sentence structure', 'Reflection exercises on key verses', 'Contextual meaning (Tafseer lite)', 'Application of meanings in daily Salah'],
   },
   'quran-tafseer': {
-    title: 'Online Quran Tafseer Course | In-Depth Quranic Commentary – Almaas Academy',
-    description: 'Study Quran Tafseer online with certified scholars. Explore the historical context, wisdom, and guidance of Quranic verses. Advanced course for dedicated learners seeking deep understanding.',
+    title: 'Online Quran Tafseer Course | Selected Surahs & Themes – Almaas',
+    description: 'Explore online Quran Tafseer learning and ask about the selected Surahs, teaching references, expected starting level and whether this course is currently available.',
     faqs: [
-      { q: 'Which Tafseer sources do you use?', a: 'We primarily use Tafseer ibn Kathir and Tafseer al-Jalalayn, supplemented with modern explanations to relate Quranic wisdom to contemporary life.' },
-      { q: 'What level should I be before joining Tafseer?', a: 'Students should be fluent in reading the Quran and ideally have some understanding of basic Arabic vocabulary (Translation level).' },
-      { q: 'Does the Tafseer course increase faith?', a: 'Almost universally, yes. Understanding the context and wisdom of the words of Allah directly strengthens Iman (faith) and provides clarity on complex Islamic concepts.' },
+      { q: 'Which Tafseer sources do you use?', a: 'Ask the academy which Tafseer references and teaching materials are used for the selected course and level.' },
+      { q: 'What level should I be before joining Tafseer?', a: 'A learner who can read the Quran and has some familiarity with basic Arabic vocabulary may find Tafseer study more accessible. Contact the academy to discuss the expected starting level.' },
+      { q: 'Does the Tafseer course increase faith?', a: 'Studying Tafseer can deepen a learner’s understanding of Quranic themes. Personal spiritual outcomes vary.' },
     ],
     syllabus: ['Shan-e-Nuzool (context of revelation)', 'Linguistic analysis of key Arabic terms', 'Cross-referencing Ayahs with Hadith', 'Ahkam (legal rulings) derived from verses', 'Overarching themes of selected Surahs', 'Applying Quranic guidance to modern life'],
   },
   'arabic-language': {
     title: 'Online Arabic Language Course | Learn Quranic Arabic – Almaas Academy',
-    description: 'Learn Arabic online with our structured Quranic Arabic course. Master reading, writing, grammar (Nahw & Sarf) and vocabulary. Beginner to intermediate classes for all ages.',
+    description: 'Explore Quranic Arabic topics such as reading, writing, grammar (Nahw and Sarf) and vocabulary. Contact the academy to confirm the current syllabus and suitable learner level.',
     faqs: [
-      { q: 'Is this Modern Standard Arabic or Quranic Arabic?', a: 'Our focus is Quranic Arabic (Classical Arabic), which is the language of the Holy Quran and the primary goal for Muslim students. Modern Standard Arabic elements are included where relevant.' },
+      { q: 'Is this Modern Standard Arabic or Quranic Arabic?', a: 'Ask the academy whether the current Arabic course focuses on Quranic Arabic, Modern Standard Arabic or a combination, and which grammar and vocabulary topics are included.' },
       { q: 'How is Quranic Arabic different from conversational Arabic?', a: 'Quranic Arabic is the classical form of the language. While learning it improves overall comprehension, the primary goal is understanding the Quran, not everyday conversation.' },
-      { q: 'How long before I can read the Quran with understanding?', a: 'After 6 months of consistent study, most students gain the ability to recognize a significant portion of Quranic vocabulary and understand basic sentence structures.' },
+      { q: 'How long before I can read the Quran with understanding?', a: 'Progress depends on prior knowledge, lesson frequency and independent practice. Ask the academy to discuss realistic learning goals for your starting level.' },
     ],
-    syllabus: ['Arabic alphabet and script mastery', 'Nahw (Syntax) – sentence structure', 'Sarf (Morphology) – verb conjugation', 'Quranic vocabulary (top 500 words)', 'Reading and parsing Quranic verses', 'Building sentences in Classical Arabic'],
+    syllabus: ['Arabic alphabet and script practice', 'Nahw (Syntax) – sentence structure', 'Sarf (Morphology) – verb conjugation', 'Quranic vocabulary and commonly used words', 'Reading and parsing Quranic verses', 'Building sentences in Classical Arabic'],
   },
   'new-muslim-guide': {
     title: 'Online Quran & Islam Course for New Muslims | Almaas Academy',
-    description: 'A welcoming, step-by-step Islamic course for new Muslims. Learn Salah, Quran basics, Islamic beliefs, and daily practices with a patient certified teacher. Free trial available.',
+    description: 'A welcoming, step-by-step Islamic course for new Muslims. Learn Salah, Quran basics, Islamic beliefs, and daily practices through a guided online course. Ask the academy whether an introductory lesson is available.',
     faqs: [
-      { q: 'Is this course only for people who recently converted?', a: 'This course is primarily designed for reverts (new Muslims), but anyone seeking to learn the fundamentals of Islam from scratch is welcome.' },
-      { q: 'Will I feel judged or rushed in this course?', a: 'Absolutely not. Our teachers are trained to provide a completely safe, non-judgmental, and welcoming environment. We go at your pace.' },
-      { q: 'Do you have teachers who speak my language?', a: 'We have teachers fluent in English and Urdu. Please contact us to arrange a teacher based on your language preference.' },
+      { q: 'Is this course only for people who recently converted?', a: 'Ask the academy whether the current course is intended for new Muslims, beginners or both, and which foundational topics are covered.' },
+      { q: 'Will I feel judged or rushed in this course?', a: 'Ask about the assigned teacher, lesson format and how the course can be adapted to your learning pace before enrolling.' },
+      { q: 'Do you have teachers who speak my language?', a: 'Contact the academy to confirm whether a teacher is available in your preferred language.' },
     ],
     syllabus: ['The Five Pillars of Islam', 'The Six Articles of Faith (Aqeedah)', 'How to perform Wudu (ablution)', 'Step-by-step method of Salah', 'Basic Quranic recitation (Qaida)', 'Halal/Haram basics and Islamic ethics'],
   },
   'seerat-un-nabi': {
     title: 'Seerat un Nabi Course Online | Life of Prophet Muhammad (PBUH) – Almaas',
-    description: 'Study the life and character of Prophet Muhammad (PBUH) online. Learn from his biography, moral teachings, and key events. A spiritually enriching course for Muslims of all ages.',
+    description: 'Explore online Seerah learning about the life of Prophet Muhammad (PBUH), including biography, key events and teachings. Contact the academy to confirm the current syllabus and suitable learner levels.',
     faqs: [
       { q: 'Why should I study Seerah?', a: 'The Prophet Muhammad (PBUH) is the ultimate role model for every Muslim. Studying his life gives us practical guidance on character, leadership, family, and faith.' },
-      { q: 'Is this course suitable for children?', a: 'Yes. We have age-appropriate versions of this course specifically tailored for younger students, making the stories of the Prophet (PBUH) engaging and inspiring.' },
+      { q: 'Is this course suitable for children?', a: 'Ask the academy whether the current Seerah course is suitable for the learner’s age and which topics and materials are included.' },
       { q: 'What time period does the Seerah course cover?', a: 'The course covers the Prophet\'s life chronologically from his birth in Makkah, through the years of revelation, migration to Madinah, and the establishment of the Islamic state.' },
     ],
     syllabus: ['Early life of the Prophet (PBUH) in Makkah', 'The beginning of revelation (Wahy)', 'Persecution and patience of early Muslims', 'Hijrah (Migration) to Madinah', 'Key battles and Islamic constitution', 'Final sermon and the Prophet\'s legacy'],
   },
   'tajweed-rules': {
     title: 'Online Tajweed Course | Learn Quran with Proper Pronunciation & Tarteel',
-    description: 'Master Tajweed and Tarteel with certified online teachers. Learn advanced Tajweed rules online, Makharij, and rhythmic recitation. Beautify your Quran today.',
+    description: 'Explore online Tajweed and Tarteel lessons covering pronunciation rules, Makharij and measured Quran recitation. Ask the academy about the current syllabus and lesson arrangements.',
     faqs: [
-      { q: 'Is learning Tajweed obligatory (Fard)?', a: 'Scholars agree that applying Tajweed to avoid changing the meaning of words is obligatory (Fard al-Ayn) for every Muslim who recites the Quran.' },
-      { q: 'I can already read Quran. Why do I need a Tajweed course?', a: 'Most self-taught reciters have pronunciation habits that need correction. A Tajweed course provides live feedback from a trained teacher to correct these errors systematically.' },
+      { q: 'Is learning Tajweed obligatory (Fard)?', a: 'The religious ruling on Tajweed and its details should be discussed with a qualified scholar you trust. Contact the academy to ask what practical recitation topics the course covers.' },
+      { q: 'I can already read Quran. Why do I need a Tajweed course?', a: 'A teacher may listen to your recitation and identify areas for pronunciation practice. Ask the academy how feedback is provided and what teacher qualifications apply.' },
       { q: 'What is the difference between Tajweed and Tarteel?', a: 'Tajweed refers to the rules of pronunciation. Tarteel refers to the measured, rhythmic, and beautiful style of recitation. Both are covered in this course.' },
     ],
     syllabus: ['Makharij al-Huroof (articulation points)', 'Sifaat (characteristics of letters)', 'Rules of Noon & Meem Sakinah', 'Madd (elongation) rules', 'Waqf (pause) and Ibtida (resumption)', 'Tarteel practice with Quranic passages'],
   },
   'islamic-scholarship': {
-    title: 'Dars e Nizami Online | Islamic Scholarship Program – Almaas Academy',
-    description: 'Study Dars e Nizami online – the classical Islamic scholarship curriculum covering Fiqh, Hadith, Tafseer, and Arabic grammar. For dedicated students of Islamic sciences.',
+    title: 'Dars e Nizami Course Enquiry | Almaas Online Quran Academy',
+    description: 'Ask about the current Dars-e-Nizami syllabus, including whether Fiqh, Hadith, Tafseer and Arabic grammar are covered, the available levels, teacher qualifications and any formal recognition.',
     faqs: [
-      { q: 'How long does the full Dars e Nizami program take?', a: 'The complete Dars e Nizami curriculum traditionally spans 7–8 years. We offer it in modular levels so students can progress at their own pace.' },
-      { q: 'What career paths does this open?', a: 'Graduates of Dars e Nizami can become qualified scholars, Imams, Qadis, teachers, and community leaders with recognized Islamic authority.' },
+      { q: 'How long does the full Dars e Nizami program take?', a: 'The structure and duration depend on the programme being offered. Contact the academy to confirm its syllabus, levels, teacher qualifications and whether it follows a recognised curriculum.' },
+      { q: 'What career paths does this open?', a: 'Career eligibility and recognition depend on the institution, curriculum, accreditation and local requirements. Ask the academy what formal recognition, if any, applies to this course.' },
       { q: 'Do I need to know Arabic before enrolling?', a: 'A strong foundation in Arabic grammar (Nahw & Sarf) is required before the advanced levels. We can help assess and build your readiness.' },
     ],
     syllabus: ['Nahw (Arabic Syntax) & Sarf (Morphology)', 'Mantiq (Islamic Logic)', 'Usul al-Fiqh (Principles of Islamic Law)', 'Fiqh (Islamic Jurisprudence)', 'Hadith studies (Sihah al-Sittah)', 'Tafseer methodology and application'],
   },
   'basic-fiqh': {
-    title: 'Short Shariah Course Online | Basic Islamic Law & Daily Rulings – Almaas',
-    description: 'Learn essential Shariah rulings for daily Muslim life. Our concise Short Shariah online course covers Salah, Zakat, fasting, Halal/Haram, and Islamic ethics. Beginner friendly.',
+    title: 'Short Shariah Course Online | Introductory Islamic Studies',
+    description: 'Explore the listed Short Shariah topics, which may include Salah, Zakat, fasting, Halal and Haram, and Islamic ethics. Confirm the current syllabus and scholarly references with the academy.',
     faqs: [
-      { q: 'Who is this Short Shariah course designed for?', a: 'This course is designed for busy Muslims who want clear, practical answers on essential Islamic rulings without committing to a long scholarly program.' },
-      { q: 'What Madhab (school of thought) do you teach?', a: 'We primarily follow the Hanafi madhab but we make students aware of other scholarly opinions where they are commonly followed.' },
-      { q: 'How quickly can I complete this course?', a: 'The course can be completed in 1–2 months with 2–3 classes per week, making it one of our most accessible programs.' },
+      { q: 'Who is this Short Shariah course designed for?', a: 'Ask the academy which topics, scholarly references and teaching approach are included in the current Short Shariah course.' },
+      { q: 'What Madhab (school of thought) do you teach?', a: 'Ask the academy which school of thought or scholarly references inform the course. For personal religious rulings, consult a qualified scholar you trust.' },
+      { q: 'How quickly can I complete this course?', a: 'The time required depends on the selected topics, learner’s starting point and lesson frequency. Ask the academy for the current study plan.' },
     ],
     syllabus: ['Fiqh of Taharah (Purification)', 'Fiqh of Salah (Prayer rules & conditions)', 'Fiqh of Zakat (Charity obligations)', 'Fiqh of Fasting (Ramadan rules)', 'Halal & Haram in food and business', 'Rights of family, neighbors & community'],
   },
   'essential-knowledge': {
-    title: 'Online Islamic Classes for Children | Learn Dua, Salah & Pillars of Islam',
-    description: 'Join our Online Islamic Classes for Children. Learn essential Islamic knowledge, how to pray Salah, basic Islamic history, and the Seerah of Prophet Muhammad (PBUH).',
+    title: 'Farz-e-Uloom Course Online | Foundational Islamic Studies',
+    description: 'Explore an introductory Farz-e-Uloom course covering selected foundational Islamic topics. Contact the academy to confirm the current syllabus, scholarly references and suitable learner level.',
     faqs: [
       { q: 'What is Farz-e-Uloom?', a: 'Farz-e-Uloom (obligatory knowledge) refers to the minimum Islamic knowledge that is an individual duty (Farz al-Ayn) upon every Muslim to learn, such as correct Aqeedah, how to pray, and basic Islamic duties.' },
-      { q: 'Is this course suitable for someone who grew up Muslim but never learned formally?', a: 'This is the most common student for this course. Many Muslims who grew up in the faith have gaps in foundational knowledge that this course addresses comprehensively.' },
+      { q: 'Is this course suitable for someone who grew up Muslim but never learned formally?', a: 'Learners can ask the academy whether the course is suitable for their current knowledge and which foundational topics are included.' },
       { q: 'How is this different from the Short Shariah course?', a: 'Farz-e-Uloom focuses specifically on the obligatory minimum knowledge, with more emphasis on Aqeedah (beliefs). Short Shariah is broader in its coverage of legal rulings.' },
     ],
     syllabus: ["Aqeedah (Islamic Beliefs) – the Six Pillars", 'Correct method of Wudu and Ghusl', 'Complete method of Salah (all 5 prayers)', 'Essentials of Fasting in Ramadan', 'Rights of parents, neighbors & Muslims', "Sins of the heart to avoid (Kibr, Hasad, etc.)"],
   },
   'urdu-language': {
     title: 'Online Urdu Language Course | Beginner to Advanced – Almaas Academy',
-    description: 'Learn Urdu online with our comprehensive language course. Master speaking, reading, writing, and grammar under expert guidance. Structured classes for kids and adults worldwide.',
+    description: 'Learn Urdu online with our comprehensive language course. Ask about the current syllabus and whether speaking, reading, writing and grammar are included. One-to-one Urdu learning options for children and adults. Contact the academy to confirm location availability, syllabus and lesson arrangements.',
     faqs: [
-      { q: 'Is this course suitable for someone who has no prior knowledge of Urdu?', a: 'Yes, our course is designed to take you from absolute basics (the alphabet and sounds) to advanced levels. No prior knowledge is required for beginners.' },
-      { q: 'Will I be able to read and write Urdu after this course?', a: 'Yes. Our curriculum emphasizes all four components of language learning: speaking, reading, writing, and comprehension, ensuring you develop full literacy.' },
-      { q: 'Does this course cover Urdu poetry and literature?', a: 'For our advanced students, we offer specialized modules focused on Urdu poetry, literature, and formal writing styles to enrich your cultural understanding.' },
+      { q: 'Is this course suitable for someone who has no prior knowledge of Urdu?', a: 'Ask the academy whether the current Urdu syllabus supports complete beginners and which speaking, reading, writing or grammar levels are offered.' },
+      { q: 'Will I be able to read and write Urdu after this course?', a: 'The course may cover speaking, reading, writing and comprehension. Ask which skills and learning materials are included; progress varies by learner.' },
+      { q: 'Does this course cover Urdu poetry and literature?', a: 'Ask the academy whether advanced Urdu poetry, literature or formal writing topics are included in the current syllabus.' },
     ],
     syllabus: [
       'Urdu alphabet & correct pronunciation',
@@ -1642,9 +1614,25 @@ const COURSE_SEO = {
       'Interactive conversation sessions',
       'Advanced Urdu (poetry & literature)',
       'Regular progress monitoring & reports',
-      'Certificate upon completion'
+      'Ask whether a completion certificate is offered for this course'
     ],
   },
+};
+
+const RELATED_COURSE_SLUGS = {
+  "qaida-basics": ["quran-reading", "tajweed-rules", "arabic-language"],
+  "quran-reading": ["qaida-basics", "tajweed-rules", "hifz-memorization"],
+  "hifz-memorization": ["quran-reading", "tajweed-rules", "quran-translation"],
+  "quran-translation": ["quran-tafseer", "arabic-language", "seerat-un-nabi"],
+  "quran-tafseer": ["quran-translation", "arabic-language", "islamic-scholarship"],
+  "arabic-language": ["qaida-basics", "quran-translation", "quran-tafseer"],
+  "new-muslim-guide": ["qaida-basics", "quran-reading", "essential-knowledge"],
+  "seerat-un-nabi": ["quran-translation", "quran-tafseer", "basic-fiqh"],
+  "tajweed-rules": ["quran-reading", "qaida-basics", "hifz-memorization"],
+  "islamic-scholarship": ["quran-tafseer", "basic-fiqh", "essential-knowledge"],
+  "basic-fiqh": ["essential-knowledge", "seerat-un-nabi", "new-muslim-guide"],
+  "essential-knowledge": ["basic-fiqh", "new-muslim-guide", "seerat-un-nabi"],
+  "urdu-language": ["arabic-language", "seerat-un-nabi", "qaida-basics"],
 };
 
 const CourseDetailPage = ({ COURSES_DETAILED, navigateTo, setShowPopup }) => {
@@ -1659,7 +1647,7 @@ const CourseDetailPage = ({ COURSES_DETAILED, navigateTo, setShowPopup }) => {
     syllabus: course.whatYouLearn,
   };
 
-  const related = COURSES_DETAILED.filter(c => c.slug !== slug).slice(0, 3);
+  const related = (RELATED_COURSE_SLUGS[slug] || []).map(relatedSlug => COURSES_DETAILED.find(c => c.slug === relatedSlug)).filter(Boolean);
 
   // JSON-LD structured data for Google
   const jsonLd = {
@@ -1722,7 +1710,7 @@ const CourseDetailPage = ({ COURSES_DETAILED, navigateTo, setShowPopup }) => {
           <div className="flex flex-wrap gap-3">
             <span className="bg-white/15 backdrop-blur text-white px-4 py-1.5 rounded-full text-sm font-semibold flex items-center gap-2"><Clock className="w-4 h-4" />{course.duration}</span>
             <span className="bg-white/15 backdrop-blur text-white px-4 py-1.5 rounded-full text-sm font-semibold flex items-center gap-2"><Award className="w-4 h-4" />{course.level}</span>
-            <span className="bg-gold text-navy px-4 py-1.5 rounded-full text-sm font-bold flex items-center gap-2"><Star className="w-4 h-4 fill-navy" />3 Free Trial Classes</span>
+            <span className="bg-gold text-navy px-4 py-1.5 rounded-full text-sm font-bold flex items-center gap-2"><Star className="w-4 h-4 fill-navy" />Introductory Lessons</span>
           </div>
         </div>
         <Link className="absolute top-6 left-6 bg-white/20 backdrop-blur text-white px-4 py-2 rounded-xl flex items-center gap-2 hover:bg-white/30 transition font-semibold text-sm" to={'/courses'}>
@@ -1763,7 +1751,7 @@ const CourseDetailPage = ({ COURSES_DETAILED, navigateTo, setShowPopup }) => {
 
         {/* Syllabus */}
         <section>
-          <h2 className="text-3xl font-black text-navy mb-8 text-center">Course Syllabus & What You'll Learn</h2>
+          <h2 className="text-3xl font-black text-navy mb-4 text-center">Course Syllabus & What You'll Learn</h2><p className="text-sm text-darkgray/80 text-center mb-8">Course topics are indicative. Confirm the current syllabus, lesson format, assigned teacher’s relevant qualifications and any certificate or formal recognition before enrolling.</p>
           <div className="grid md:grid-cols-2 gap-4">
             {(seo.syllabus || course.whatYouLearn).map((item, i) => (
               <div key={i} className="flex items-start gap-4 bg-white p-5 rounded-2xl border-2 border-navy/8 shadow-sm hover:border-gold/50 transition group">
@@ -1781,7 +1769,7 @@ const CourseDetailPage = ({ COURSES_DETAILED, navigateTo, setShowPopup }) => {
 
         {/* Benefits */}
         <section className="bg-white rounded-3xl p-8 md:p-12 shadow-lg border border-navy/5">
-          <h2 className="text-3xl font-black text-navy mb-6 flex items-center gap-3"><CheckCircle className="w-8 h-8 text-gold" />Benefits & Outcomes</h2>
+          <h2 className="text-3xl font-black text-navy mb-6 flex items-center gap-3"><CheckCircle className="w-8 h-8 text-gold" />Learning Focus</h2>
           <p className="text-darkgray leading-relaxed text-lg whitespace-pre-line">{course.benefitsExt}</p>
         </section>
 
@@ -1790,9 +1778,9 @@ const CourseDetailPage = ({ COURSES_DETAILED, navigateTo, setShowPopup }) => {
           <h2 className="text-3xl font-black text-navy mb-8 text-center">Your Teachers at Almaas Academy</h2>
           <div className="grid md:grid-cols-3 gap-6">
             {[
-              { icon: Award, title: "Ijazah Certified", desc: "All teachers hold authentic Ijazah (chain of transmission) in Quran recitation and Tajweed." },
-              { icon: Globe, title: "Global Experience", desc: "Experienced in teaching students from the USA, UK, Canada, Australia, and 30+ countries worldwide." },
-              { icon: Users, title: "Male & Female Teachers", desc: "Both male and female certified teachers available. Sisters and children can request female-only sessions." },
+              { icon: Award, title: "Teacher Credentials", desc: "Contact the academy to confirm the assigned teacher's Quranic training, Ijazah status, and teaching experience." },
+              { icon: Globe, title: "Online Learning", desc: "Lessons are delivered online. Students can enquire from their location and discuss suitable class arrangements." },
+              { icon: Users, title: "Teacher Preferences", desc: "Ask the academy about available male or female teacher options and any preferences for children or sisters." },
             ].map((item, i) => {
               const Icon = item.icon;
               return (
@@ -1832,7 +1820,7 @@ const CourseDetailPage = ({ COURSES_DETAILED, navigateTo, setShowPopup }) => {
             <p className="text-white/70 mb-8 text-lg">{course.cta}</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button onClick={() => setShowPopup(true)} className="bg-gold text-navy px-12 py-4 rounded-xl font-black text-xl hover:scale-105 transition shadow-2xl">
-                Book 3 Free Trial Classes
+                Ask About Introductory Lessons
               </button>
               <a href="https://wa.me/923350277160" target="_blank" rel="noopener noreferrer" className="bg-white/10 border-2 border-white/20 px-12 py-4 rounded-xl font-black text-xl text-white hover:bg-white/20 transition flex items-center justify-center gap-3">
                 <MessageCircle className="w-6 h-6" /> WhatsApp Us
@@ -1846,16 +1834,16 @@ const CourseDetailPage = ({ COURSES_DETAILED, navigateTo, setShowPopup }) => {
           <h2 className="text-3xl font-black text-navy mb-8 text-center">Explore More Courses</h2>
           <div className="grid md:grid-cols-3 gap-6">
             {related.map((rc, i) => (
-              <div key={i} className="bg-white rounded-2xl overflow-hidden shadow-lg border-2 border-navy/8 hover:border-gold/50 hover:shadow-xl transition group cursor-pointer" onClick={() => navigateTo(`/courses/${rc.slug}`)}>
+              <Link key={rc.slug} to={`/courses/${rc.slug}`} className="bg-white rounded-2xl overflow-hidden shadow-lg border-2 border-navy/8 hover:border-gold/50 hover:shadow-xl transition group block">
                 <div className="h-40 overflow-hidden">
-                  <img src={rc.image} alt={rc.altText} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                  <img src={rc.image} alt={rc.altText} loading="lazy" decoding="async" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="p-5">
                   <h3 className="font-black text-navy text-lg mb-2">{rc.title}</h3>
                   <p className="text-darkgray text-sm line-clamp-2 mb-4">{rc.shortDesc}</p>
                   <span className="text-gold font-bold text-sm flex items-center gap-1">Learn More <ChevronRight className="w-4 h-4" /></span>
                 </div>
-              </div>
+              </Link>
             ))}
           </div>
         </section>
@@ -1868,13 +1856,13 @@ const CourseDetailPage = ({ COURSES_DETAILED, navigateTo, setShowPopup }) => {
 const PricingPage = ({ pricingPlans, navigateTo, setShowPopup, COURSES, selectedPricingCourse, setSelectedPricingCourse }) => (
   <div className="min-h-screen bg-offwhite pt-24 pb-20 px-4">
     <Helmet>
-      <title>Affordable Quran Class Pricing | Monthly Plans & Fees</title>
-      <meta name="description" content="Check our flexible and affordable pricing plans for online Quran classes. Choose from 2 to 5 days a week schedules." />
+      <title>Quran Class Fees & Enrolment | Almaas Online Quran Academy</title>
+      <meta name="description" content="Ask Almaas Online Quran Academy about current one-to-one Quran lesson fees, available weekly schedules, course options and what is included before enrolling." />
       <link rel="canonical" href="https://www.almaasonlinequranacademy.online/pricing" />
     </Helmet>
     <div className="max-w-7xl mx-auto">
       <h1 className="text-5xl font-black text-navy text-center mb-4">Tuition Fees</h1>
-      <p className="text-darkgray text-lg text-center mb-8">Invest in your spiritual future with our flexible plans</p>
+      <p className="text-darkgray text-lg text-center mb-8">Contact the academy to confirm current fees, available lesson frequency and what is included before enrolling.</p>
 
       {/* Course Selection for Pricing */}
       <div className="max-w-md mx-auto mb-16 px-4">
@@ -2021,7 +2009,7 @@ const BlogDetailPage = ({ BLOGS, navigateTo, setShowPopup }) => {
       </Link>
       <div className="pt-8 md:pt-12 pb-20 px-2 sm:px-4 lg:px-6 w-full max-w-full">
         <article className="w-full mx-auto bg-white rounded-2xl md:rounded-3xl p-4 sm:p-8 md:p-12 shadow-2xl overflow-hidden">
-          <header className="mb-12 border-b pb-8 text-center"><span className="text-gold font-bold uppercase tracking-widest block mb-4 mx-auto">{blog.date}</span><h1 className="text-3xl md:text-5xl font-black text-navy leading-tight">{blog.title}</h1></header>
+          <header className="mb-12 border-b pb-8 text-center"><span className="text-gold font-bold uppercase tracking-widest block mb-4 mx-auto">{blog.date}</span><h1 className="text-3xl md:text-5xl font-black text-navy leading-tight">{blog.title}</h1><p className="mt-5 max-w-3xl mx-auto text-sm leading-6 text-darkgray/80">Editorial note: This article is for general learning and is not a source of religious rulings. Quranic and hadith references are provided for readers to check; consult a qualified scholar for detailed interpretation or personal religious questions.</p></header>
 
           {/* Aesthetic Image Display */}
           <div className="relative max-w-4xl mx-auto mb-16 md:mb-20 mt-8 px-4 md:px-8 flex justify-center items-center">
@@ -2061,7 +2049,7 @@ const BlogDetailPage = ({ BLOGS, navigateTo, setShowPopup }) => {
               );
               if (block.type === 'h2') return <h2 key={idx} className="text-3xl font-black text-navy mt-16 mb-6 pb-2 border-b-2 border-navy/5">{block.text}</h2>;
               if (block.type === 'h3') return <h3 key={idx} className="text-2xl font-black text-navy mt-12 mb-4">{block.text}</h3>;
-              if (block.type === 'quote') return <div key={idx} className="bg-navy/5 border-l-4 border-gold p-8 my-8 italic"><p className="text-navy text-xl font-medium mb-2">{block.text}</p><cite className="text-darkgray/70 text-sm font-bold">— {block.source}</cite></div>;
+              if (block.type === 'quote') return <div key={idx} className="bg-navy/5 border-l-4 border-gold p-8 my-8 italic"><p className="text-navy text-xl font-medium mb-2">{block.text}</p><cite className="text-darkgray/70 text-sm font-bold">— {block.url ? <a href={block.url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-navy">{block.source}</a> : block.source}</cite></div>;
               if (block.type === 'quran') return <div key={idx} className="bg-offwhite border-2 border-navy/10 rounded-2xl p-8 my-8 text-center"><p className="text-2xl font-black text-navy mb-4 italic" style={{ fontFamily: "'Amiri', serif" }}>“{block.text}”</p><p className="text-gold font-bold text-sm uppercase">{block.ref}</p></div>;
               return null;
             })}
@@ -2074,19 +2062,19 @@ const BlogDetailPage = ({ BLOGS, navigateTo, setShowPopup }) => {
   );
 };
 const ReviewsPage = ({ reviews, loadingReviews, navigateTo, handleReviewSubmit, newReview, setNewReview, reviewStatus, selectedRegion, REGION_CONFIGS }) => {
-  const currentRegion = REGION_CONFIGS[selectedRegion] || REGION_CONFIGS['USA'];
-
   return (
     <div className="min-h-screen bg-offwhite">
       <Helmet>
-        <title>Student Reviews & Testimonials | Almaas Academy Feedback</title>
-        <meta name="description" content="Read what our students and parents say about their experience learning Quran online with Almaas Academy." />
+        <title>Visitor Feedback | Almaas Online Quran Academy</title>
+        <meta name="description" content="Read visitor feedback shared about learning with Almaas Online Quran Academy." />
+        <meta name="robots" content="noindex, follow" />
         <link rel="canonical" href="https://www.almaasonlinequranacademy.online/reviews" />
       </Helmet>
       <div className="pt-24 pb-20 px-4">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-black text-navy mb-4 text-center">Public Reviews</h1>
-          <p className="text-darkgray text-lg text-center mb-12">What our students and parents say about Almaas Academy</p>
+          <h1 className="text-5xl font-black text-navy mb-4 text-center">Visitor Feedback</h1>
+          <p className="text-darkgray text-lg text-center mb-4">Visitor feedback shared about learning with Almaas Academy.</p>
+          <p className="text-darkgray/70 text-sm text-center mb-12">Submissions are reviewed before publication. Published reviews are visitor-submitted and are not independently verified.</p>
           {loadingReviews && (
             <div className="flex justify-center py-12"><div className="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-navy"></div></div>
           )}
@@ -2112,38 +2100,7 @@ const ReviewsPage = ({ reviews, loadingReviews, navigateTo, handleReviewSubmit, 
             <button onClick={() => { const element = document.getElementById('review-form'); if (element) element.scrollIntoView({ behavior: 'smooth' }); }} className="bg-gold text-navy px-8 py-4 rounded-xl font-black hover:bg-gold/90 transition shadow-xl">Write a Review</button>
           </div>
 
-          {/* Reviews Section */}
-          <section className="py-24 px-4 bg-offwhite/50 border-t border-navy/5">
-            <div className="max-w-7xl mx-auto">
-              <div className="text-center mb-16">
-                <h2 className="text-4xl md:text-5xl font-black mb-4">What Students in <span className="text-navy">{currentRegion.name}</span> Say</h2>
-                <div className="flex justify-center text-gold gap-1 mb-4">
-                  {[...Array(5)].map((_, i) => <Star key={i} className="w-6 h-6 fill-gold" />)}
-                </div>
-                <p className="text-darkgray text-lg font-medium">Real feedback from your local community</p>
-              </div>
-              <div className="grid md:grid-cols-3 gap-8 mb-12">
-                {[...reviews]
-                  .sort((a, b) => (a.location === currentRegion.name ? -1 : b.location === currentRegion.name ? 1 : 0))
-                  .slice(0, 3)
-                  .map((review) => (
-                    <div key={review.id} className="bg-white p-8 rounded-3xl shadow-xl border border-navy/5 flex flex-col hover:border-gold transition-colors duration-300">
-                      <div className="flex text-gold mb-4">
-                        {[...Array(5)].map((_, i) => <Star key={i} className={`w-4 h-4 ${i < review.rating ? 'fill-gold' : 'text-gray-300'}`} />)}
-                      </div>
-                      <p className="text-darkgray italic mb-6 flex-1 text-lg">"{review.text}"</p>
-                      <div className="flex items-center justify-between border-t border-navy/5 pt-4">
-                        <div>
-                          <span className="font-bold text-navy block">{review.name}</span>
-                          <span className="text-xs text-gold font-bold">{review.location || 'Student'}</span>
-                        </div>
-                        <span className="text-xs text-darkgray/50">{review.date}</span>
-                      </div>
-                    </div>
-                  ))}
-              </div>
-            </div>
-          </section>
+          <p className="text-sm text-darkgray/70 text-center mt-8 mb-8">New submissions are checked before publication. Published reviews are not independently verified.</p>
           {/* Review Form right here on the reviews page */}
           <ReviewForm handleReviewSubmit={handleReviewSubmit} newReview={newReview} setNewReview={setNewReview} reviewStatus={reviewStatus} />
         </div>
@@ -2155,8 +2112,8 @@ const ReviewsPage = ({ reviews, loadingReviews, navigateTo, handleReviewSubmit, 
 const ContactPage = ({ handleSubmit, formStatus, courses, navigateTo }) => (
   <div className="min-h-screen bg-offwhite">
     <Helmet>
-      <title>Contact Us | Book Your Free Quran Trial Class</title>
-      <meta name="description" content="Get in touch with us to start your Quran learning journey. Book 3 free trial classes today!" />
+      <title>Contact Almaas Online Quran Academy | Enquire About Classes</title>
+      <meta name="description" content="Contact Almaas Online Quran Academy to ask about Quran courses, introductory lessons, fees and available class arrangements." />
       <link rel="canonical" href="https://www.almaasonlinequranacademy.online/contact" />
     </Helmet>
     {/* Page Header */}
@@ -2178,7 +2135,7 @@ const ContactPage = ({ handleSubmit, formStatus, courses, navigateTo }) => (
               <Phone className="w-8 h-8 text-navy group-hover:text-gold" />
             </div>
             <h3 className="text-xl font-black text-navy mb-2">Call Us</h3>
-            <p className="text-darkgray mb-4">Available for direct inquiries 24/7.</p>
+            <p className="text-darkgray mb-4">Call us to ask about classes, schedules, and enrolment.</p>
             <span className="text-lg font-bold text-navy group-hover:text-gold transition">+92 315 2267416</span>
           </a>
 
@@ -2197,11 +2154,11 @@ const ContactPage = ({ handleSubmit, formStatus, courses, navigateTo }) => (
           <div className="bg-white p-8 md:p-12 rounded-[40px] shadow-2xl border border-navy/5">
             <div className="mb-10">
               <h2 className="text-3xl font-black text-navy mb-2">Send a Message</h2>
-              <p className="text-darkgray">Book your 3 free classes or ask any questions.</p>
+              <p className="text-darkgray">Ask about introductory lessons or send us your questions.</p>
             </div>
 
             <form onSubmit={handleSubmit} className="space-y-6">
-              <input type="text" name="_honeypot" style={{ display: 'none' }} />
+              <input type="text" name="_honey" style={{ display: 'none' }} tabIndex={-1} autoComplete="off" aria-hidden="true" />
 
               <div className="grid md:grid-cols-2 gap-6">
                 <div className="space-y-2">
@@ -2270,49 +2227,32 @@ const PrivacyPolicyPage = () => (
   <div className="min-h-screen bg-offwhite py-32 px-4">
     <div className="max-w-4xl mx-auto bg-white rounded-3xl p-8 md:p-12 shadow-xl border border-navy/5">
       <h1 className="text-4xl font-black text-navy mb-2">Privacy Policy</h1>
-      <p className="text-gold font-bold mb-8">Last Updated: February 2026</p>
+      <p className="text-gold font-bold mb-8">Last Updated: December 28, 2026</p>
 
       <div className="space-y-8 text-darkgray leading-relaxed">
         <section>
           <h2 className="text-2xl font-bold text-navy mb-4 border-b-2 border-gold/20 pb-2">1. Information We Collect</h2>
-          <p>We collect only the information necessary to provide you with the best educational experience. This includes:</p>
-          <ul className="list-disc ml-6 mt-3 space-y-2">
-            <li>Parent/Guardian Name and contact details</li>
-            <li>Student Name and Age (for age-appropriate teaching)</li>
-            <li>Email Address and WhatsApp Number for class coordination</li>
-            <li>Timezone information to ensure accurate scheduling</li>
-          </ul>
+          <p>Information may be collected when you choose to submit an enquiry or review through this website. Depending on the form, this may include your name, contact details, course interest and the message or feedback you provide. Please share only information needed to respond to your request and do not submit passwords, payment-card details or other sensitive information through website forms.</p>
         </section>
 
         <section>
           <h2 className="text-2xl font-bold text-navy mb-4 border-b-2 border-gold/20 pb-2">2. Child Safety & Protection</h2>
-          <p>As an academy catering to minors, safety is our top priority. We implement strict protocols:</p>
-          <ul className="list-disc ml-6 mt-3 space-y-2">
-            <li>All teachers undergo thorough background checks and training.</li>
-            <li>We do not share student data with any third-party marketing agencies.</li>
-            <li>We maintain a modest online environment consistent with Islamic values.</li>
-          </ul>
+          <p>Parents and guardians should confirm the assigned teacher’s identity, relevant qualifications, communication arrangements, lesson platform and supervision expectations with the academy before a child begins lessons. This website does not make a claim that every instructor has completed a particular background-check or safeguarding process.</p>
         </section>
 
         <section>
           <h2 className="text-2xl font-bold text-navy mb-4 border-b-2 border-gold/20 pb-2">3. Class Recordings</h2>
-          <p>Sessions may be recorded for quality control, teacher evaluation, and student safety. These recordings are:</p>
-          <ul className="list-disc ml-6 mt-3 space-y-2">
-            <li>Stored securely on encrypted servers.</li>
-            <li>Accessed only by authorized management personnel.</li>
-            <li>Never used for promotional purposes without written parental consent.</li>
-          </ul>
+          <p>This website does not specify whether live lessons are recorded, how any recordings are stored, who may access them or how long they are retained. Ask the academy for its current recording and consent policy before lessons begin, especially when a student is a minor.</p>
         </section>
 
         <section>
           <h2 className="text-2xl font-bold text-navy mb-4 border-b-2 border-gold/20 pb-2">4. Data Security</h2>
-          <p><strong>Payments:</strong> We use industry-standard encrypted processors (PayPal/Stripe). Your full credit card details are never stored on our servers.</p>
-          <p className="mt-4"><strong>Cookies:</strong> We use minimal functional cookies to improve your user experience and remember your preferences.</p>
+          <p>Do not enter payment-card or banking details into website enquiry or review forms. Before making any payment, confirm the payee, accepted payment method, currency, total amount and any applicable fees directly with the academy. This page does not identify or guarantee a particular payment processor or cookie technology.</p>
         </section>
 
         <section>
           <h2 className="text-2xl font-bold text-navy mb-4 border-b-2 border-gold/20 pb-2">5. Your Rights</h2>
-          <p>You have the right to access, update, or request the deletion of your personal data. Contact us at <span className="text-navy font-bold">support@almaasonlinequranacademy.online</span> for any privacy-related requests.</p>
+          <p>For a request to access, correct or delete information you submitted, contact <span className="text-navy font-bold">support@almaasonlinequranacademy.online</span>. Requests may be subject to applicable legal requirements and legitimate record-retention needs.</p>
         </section>
       </div>
     </div>
@@ -2329,30 +2269,30 @@ const TermsConditionsPage = () => (
         <section>
           <h2 className="text-2xl font-bold text-navy mb-4 border-b-2 border-gold/20 pb-2">1. Enrollment & Trial Period</h2>
           <ul className="list-disc ml-6 space-y-2">
-            <li><strong>3 Free Demo Classes:</strong> Every new student is entitled to three trial sessions to evaluate our teaching.</li>
-            <li><strong>Advance Payment:</strong> Following the trial, monthly fees must be paid in advance before the start of the billing cycle.</li>
+            <li><strong>Introductory lessons:</strong> Ask the academy whether an introductory lesson is currently available. Confirm eligibility, lesson duration and any conditions before booking.</li>
+            <li><strong>Fees:</strong> Confirm the current fee, currency, payment schedule, included lessons and payment recipient in writing before making a payment.</li>
           </ul>
         </section>
 
         <section>
           <h2 className="text-2xl font-bold text-navy mb-4 border-b-2 border-gold/20 pb-2">2. Attendance & Rescheduling</h2>
           <ul className="list-disc ml-6 space-y-3">
-            <li><strong>6-Hour Notice:</strong> Students must provide at least 6 hours' notice for rescheduling. Failure to do so will result in the class being counted as conducted.</li>
-            <li><strong>Teacher Absence:</strong> If a teacher is unavailable, a make-up class or substitute will be provided.</li>
-            <li><strong>Punctuality:</strong> Teachers will wait for 10 minutes. If the student does not join, the session is forfeited.</li>
+            <li><strong>Scheduling:</strong> Agree the class days, times, duration and time zone with the academy before enrolment.</li>
+            <li><strong>Rescheduling and missed lessons:</strong> Ask for the current notice period, missed-class rules and any make-up lesson arrangements in writing before paying.</li>
+            <li><strong>Teacher availability:</strong> Confirm the procedure for teacher absence, substitutions and make-up lessons before enrolment.</li>
           </ul>
         </section>
 
         <section>
           <h2 className="text-2xl font-bold text-navy mb-4 border-b-2 border-gold/20 pb-2">3. Refund Policy</h2>
-          <p>We offer a <strong>7-Day Money-Back Guarantee</strong>. If you are not satisfied with your experience during the first week of your paid subscription, we will issue a full refund, no questions asked.</p>
+          <p>No automatic refund guarantee is stated on this page. Before payment, obtain the refund eligibility rules, request timeframe, exclusions and process in writing from the academy.</p>
         </section>
 
         <section>
           <h2 className="text-2xl font-bold text-navy mb-4 border-b-2 border-gold/20 pb-2">4. Code of Conduct</h2>
           <ul className="list-disc ml-6 space-y-3">
-            <li><strong>Professional Boundaries:</strong> Exchanging personal contact information (WhatsApp, personal email) between teachers and students is strictly prohibited.</li>
-            <li><strong>Respect:</strong> Users must maintain a respectful environment. Any misconduct will result in immediate termination of services.</li>
+            <li><strong>Communication:</strong> Confirm the approved communication channels for students, parents and teachers with the academy.</li>
+            <li><strong>Respect:</strong> Students, parents and teachers are expected to communicate respectfully. Ask the academy to provide its current conduct and complaint-handling process.</li>
           </ul>
         </section>
       </div>
@@ -2364,11 +2304,10 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
   const currentRegion = REGION_CONFIGS[selectedRegion] || REGION_CONFIGS['USA'];
   const regionalReviews = reviews.filter(review => review.location && review.location.toLowerCase() === currentRegion.name.toLowerCase());
 
-  const tierRates = TIER_PRICES_GBP[1];
   const pricingPlans = [
-    { id: "2-days", name: "2 Days/Week", price: getRegionalPrice(tierRates["2 Days/Week"], selectedRegion, exchangeRates, REGION_CONFIGS), tag: "Weekday Lite", features: ["2 classes/week", "30 min each", "One-on-One"] },
-    { id: "3-days", name: "3 Days/Week", price: getRegionalPrice(tierRates["3 Days/Week"], selectedRegion, exchangeRates, REGION_CONFIGS), tag: "Weekday Standard", popular: true, features: ["3 classes/week", "30 min each", "Regular Feedback"] },
-    { id: "4-days", name: "4 Days/Week", price: getRegionalPrice(tierRates["4 Days/Week"], selectedRegion, exchangeRates, REGION_CONFIGS), tag: "Weekday Intensive", features: ["4 classes/week", "30 min each", "Flexible Timing"] }
+    { id: "2-days", name: "2 Days/Week", price: "Contact for fees", tag: "Weekday Lite", features: ["Ask about 2 lessons per week", "One-to-one lesson format"] },
+    { id: "3-days", name: "3 Days/Week", price: "Contact for fees", tag: "Weekday Standard", popular: true, features: ["Ask about 3 lessons per week", "One-to-one lesson format"] },
+    { id: "4-days", name: "4 Days/Week", price: "Contact for fees", tag: "Weekday Intensive", features: ["Ask about 4 lessons per week", "One-to-one lesson format"] }
   ];
 
   const regionalSchema = {
@@ -2387,7 +2326,7 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
     <div className="min-h-screen bg-offwhite">
       <Helmet>
         <title>{currentRegion.seoTitle || `Online Quran Classes in ${currentRegion.name} | Almaas Academy`}</title>
-        <meta name="description" content={currentRegion.seoDesc || `Join Almaas Academy for online Quran classes in ${currentRegion.name}. Flexible timings and expert teachers.`} />
+        <meta name="description" content={currentRegion.seoDesc || `Join Almaas Academy for online Quran classes in ${currentRegion.name}. Contact the academy to confirm current course and class arrangements.`} />
         <link rel="canonical" href={`https://www.almaasonlinequranacademy.online/${currentRegion.slug}/`} />
 
         {/* Advanced Hreflang Implementation */}
@@ -2407,19 +2346,19 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="md:flex items-center gap-12">
             <div className="md:w-3/5">
-              <div className="inline-block bg-gold text-navy px-4 py-1 rounded-full text-sm font-bold mb-6">Expert Quran Teachers available in {currentRegion.name}</div>
+              <div className="inline-block bg-gold text-navy px-4 py-1 rounded-full text-sm font-bold mb-6">One-to-one Quran learning for students in {currentRegion.name}</div>
               <h1 className="text-4xl md:text-6xl font-black mb-6 leading-tight">
                 {currentRegion.h1 || `Online Quran Classes in ${currentRegion.name}`}
               </h1>
               <p className="text-xl mb-8 opacity-80 leading-relaxed max-w-2xl">
-                Classes are scheduled according to your local <strong>{currentRegion.timezones}</strong> time zone. One-on-one sessions with affordable pricing in {currentRegion.currency}.
+                Explore one-to-one online Quran lessons for students in {currentRegion.name}. Share your time zone and preferred schedule so the academy can confirm whether suitable class times are available.
               </p>
               <div className="flex flex-wrap gap-4 mb-10">
-                <div className="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-xl backdrop-blur-sm border border-white/10"><Globe className="w-5 h-5 text-gold" /> <span>Local Time: {currentRegion.timezones}</span></div>
-                <div className="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-xl backdrop-blur-sm border border-white/10"><CreditCard className="w-5 h-5 text-gold" /> <span>Payment via {currentRegion.paymentMethods}</span></div>
+                <div className="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-xl backdrop-blur-sm border border-white/10"><Globe className="w-5 h-5 text-gold" /> <span>Share your time zone when enquiring</span></div>
+                <div className="flex items-center gap-2 bg-white/10 px-4 py-2 rounded-xl backdrop-blur-sm border border-white/10"><CreditCard className="w-5 h-5 text-gold" /> <span>Ask about available payment options</span></div>
               </div>
               <div className="flex flex-col sm:flex-row gap-4">
-                <button onClick={() => setShowPopup(true)} className="bg-gold text-navy px-8 py-4 rounded-xl font-black text-xl hover:scale-105 transition shadow-2xl">Start Your 3-Day Free Trial</button>
+                <button onClick={() => setShowPopup(true)} className="bg-gold text-navy px-8 py-4 rounded-xl font-black text-xl hover:scale-105 transition shadow-2xl">Ask About Introductory Lessons</button>
                 <a href="https://wa.me/923350277160" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 bg-green-600 text-white px-8 py-4 rounded-xl font-black text-xl hover:scale-105 transition shadow-2xl">
                   <MessageCircle className="w-6 h-6" /> WhatsApp Us
                 </a>
@@ -2478,20 +2417,20 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
       <div className="py-24 px-4 bg-offwhite">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-5xl font-black text-navy mb-4">Affordable Pricing for {currentRegion.name}</h2>
-            <p className="text-darkgray text-lg">Premium Quran education at competitive rates in {currentRegion.currency}</p>
+            <h2 className="text-3xl md:text-5xl font-black text-navy mb-4">Online Quran Class Plans for {currentRegion.name}</h2>
+            <p className="text-darkgray text-lg">Lesson frequency options are shown for enquiry purposes. Confirm current fees, currency, class duration and availability directly with the academy before payment.</p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {pricingPlans.slice(0, 3).map((plan, idx) => (
               <div key={idx} className="bg-white p-8 rounded-3xl shadow-xl border border-navy/5 relative hover:border-gold transition flex flex-col h-full transform hover:-translate-y-2 duration-300">
-                {plan.popular && <span className="absolute -top-4 left-1/2 -translate-x-1/2 bg-navy text-white px-4 py-1 rounded-full text-sm font-bold">Best Value</span>}
+                {plan.popular && <span className="absolute -top-4 left-1/2 -translate-x-1/2 bg-navy text-white px-4 py-1 rounded-full text-sm font-bold" >Featured Plan</span>}
                 <h3 className="text-xl font-black text-navy mb-4">{plan.name}</h3>
                 <div className="text-4xl font-black text-navy mb-6">{plan.price}<span className="text-sm opacity-60">/mo</span></div>
                 <ul className="space-y-3 mb-8 flex-1">
                   {plan.features.map((f, i) => <li key={i} className="flex items-center gap-2 text-darkgray text-sm"><CheckCircle className="w-4 h-4 text-gold" /> {f}</li>)}
-                  <li className="flex items-center gap-2 text-darkgray text-sm font-bold"><Clock className="w-4 h-4 text-navy" /> {currentRegion.timezones} Adjusted</li>
+                  <li className="flex items-center gap-2 text-darkgray text-sm font-bold"><Clock className="w-4 h-4 text-navy" /> Confirm available time slots</li>
                 </ul>
-                <button onClick={() => setShowPopup(true)} className="w-full py-4 rounded-xl font-black bg-navy text-white mt-auto hover:bg-gold hover:text-navy transition-colors">Start Free Trial in {currentRegion.name}</button>
+                <button onClick={() => setShowPopup(true)} className="w-full py-4 rounded-xl font-black bg-navy text-white mt-auto hover:bg-gold hover:text-navy transition-colors">Ask About Introductory Lessons</button>
               </div>
             ))}
           </div>
@@ -2546,7 +2485,7 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
                 </button>
                 {activeFaq === idx && (
                   <div className="p-6 bg-navy/5 border-t-2 border-white text-darkgray leading-relaxed">
-                    {faq.a.replace('available worldwide', `available in ${currentRegion.name}`).replace('local time zone', `${currentRegion.timezones} time zone`)}
+                    {faq.a}
                   </div>
                 )}
               </div>
@@ -2559,16 +2498,16 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
             <h2 className="text-3xl font-black text-navy mb-12 text-center underline decoration-gold/30">Common Questions from Parents & Students</h2>
             <div className="grid md:grid-cols-2 gap-8">
               <div className="bg-white p-8 rounded-2xl shadow-sm border border-navy/5">
-                <h3 className="text-xl font-bold text-navy mb-4">What are the best online Quran classes for kids in the {currentRegion.name}?</h3>
-                <p className="text-darkgray leading-relaxed text-sm">Almaas Academy offers online Quran lessons for children in the {currentRegion.name}, with one-to-one learning and an approach designed for younger students.</p>
+                <h3 className="text-xl font-bold text-navy mb-4">What can children learn in one-to-one online Quran classes in {currentRegion.name}?</h3>
+                <p className="text-darkgray leading-relaxed text-sm">Children can ask about beginner Qaida, Quran reading, Tajweed and memorization lessons. The academy can discuss the learner’s current level and suitable course before enrollment.</p>
               </div>
               <div className="bg-white p-8 rounded-2xl shadow-sm border border-navy/5">
-                <h3 className="text-xl font-bold text-navy mb-4">How do I schedule Quran lessons around school hours in {currentRegion.timezones}?</h3>
-                <p className="text-darkgray leading-relaxed text-sm">Our academy operates 24/7, allowing you to book classes precisely during the evening or weekends in the {currentRegion.timezones} time zone, ensuring zero conflict with school or work.</p>
+                <h3 className="text-xl font-bold text-navy mb-4">How can I ask about Quran lesson times in my local time zone?</h3>
+                <p className="text-darkgray leading-relaxed text-sm">Contact the academy with your preferred days and local time zone to confirm whether suitable class times are currently available.</p>
               </div>
               <div className="bg-white p-8 rounded-2xl shadow-sm border border-navy/5">
-                <h3 className="text-xl font-bold text-navy mb-4">Can adults start learning Quran from the basics in the {currentRegion.name}?</h3>
-                <p className="text-darkgray leading-relaxed text-sm">Yes, we have specialized 'New Muslim' and beginner courses designed specifically for adults in the {currentRegion.name} who wish to start their journey from Noorani Qaida.</p>
+                <h3 className="text-xl font-bold text-navy mb-4">Can adults start learning Quran from the basics in {currentRegion.name}?</h3>
+                <p className="text-darkgray leading-relaxed text-sm">Adults can enquire about beginner Qaida and Quran reading lessons. The academy can discuss the learner’s starting level, learning goals and suitable class arrangement.</p>
               </div>
             </div>
           </div>
@@ -2580,7 +2519,7 @@ const RegionalLandingPage = ({ selectedRegion, REGION_CONFIGS, pricingPlans: glo
             onClick={() => setShowPopup(true)}
             className="w-full bg-gold text-navy py-4 rounded-xl font-black text-lg shadow-2xl flex items-center justify-center gap-2 animate-bounce border-2 border-navy/10"
           >
-            <Star className="w-5 h-5 fill-current" /> Start 3-Day Free Trial
+            <Star className="w-5 h-5 fill-current" /> Ask About Introductory Lessons
           </button>
         </div>
       </div>
@@ -2605,14 +2544,14 @@ const RamadanPage = ({ navigateTo, setShowPopup }) => {
           <p className="text-xl text-white/80 mb-12 max-w-2xl mx-auto italic font-medium">Build a consistent Quran learning routine during Ramadan with focused lessons in recitation, memorization and understanding.</p>
 
           <button onClick={() => setShowPopup(true)} className="bg-gold text-navy px-8 py-4 md:px-12 md:py-5 rounded-xl font-black text-xl md:text-2xl hover:scale-105 transition shadow-2xl flex items-center gap-3 mx-auto">
-            Book Ramadan Free Trial
+            Enquire About Ramadan Lessons
           </button>
         </div>
 
         <div className="grid md:grid-cols-2 gap-8 text-left">
           <div className="bg-white p-8 rounded-2xl border border-navy/5 shadow-sm">
             <h3 className="text-2xl font-black text-navy mb-4">Intensive Ramadan Courses</h3>
-            <p className="text-darkgray mb-6">Fast-track your Quran journey with daily sessions designed for spiritual growth during the holy month.</p>
+            <p className="text-darkgray mb-6">Ask about Quran learning options during Ramadan and confirm the current lesson format, schedule and availability.</p>
             <ul className="space-y-4">
               <li className="flex items-center gap-3 text-sm font-medium"><CheckCircle className="w-5 h-5 text-gold flex-shrink-0" /> Daily Recitation Practice</li>
               <li className="flex items-center gap-3 text-sm font-medium"><CheckCircle className="w-5 h-5 text-gold flex-shrink-0" /> Focus on Taraweeh Surahs</li>
@@ -2620,12 +2559,10 @@ const RamadanPage = ({ navigateTo, setShowPopup }) => {
             </ul>
           </div>
           <div className="bg-white p-8 rounded-2xl border border-navy/5 shadow-sm">
-            <h3 className="text-2xl font-black text-navy mb-4">Eid Quran Competitions</h3>
-            <p className="text-darkgray mb-6">Showcase your progress and win prizes in our annual Quran competition held towards the end of Ramadan.</p>
+            <h3 className="text-2xl font-black text-navy mb-4">Community Learning Activities</h3>
+            <p className="text-darkgray mb-6">Contact the academy to ask whether any Quran learning activities or community events are planned during Ramadan or Eid.</p>
             <ul className="space-y-4">
               <li className="flex items-center gap-3 text-sm font-medium"><CheckCircle className="w-5 h-5 text-gold flex-shrink-0" /> Categories for all age groups</li>
-              <li className="flex items-center gap-3 text-sm font-medium"><CheckCircle className="w-5 h-5 text-gold flex-shrink-0" /> Certified judge evaluations</li>
-              <li className="flex items-center gap-3 text-sm font-medium"><CheckCircle className="w-5 h-5 text-gold flex-shrink-0" /> Achievement Certificates</li>
             </ul>
           </div>
         </div>
@@ -2641,7 +2578,7 @@ const QuickChat = ({ navigateTo, setShowPopup, isOpen, onToggle }) => {
   const [isTyping, setIsTyping] = useState(false);
 
   const quickActions = [
-    { label: 'Book Free Demo', action: () => { setShowPopup(true); onToggle(); } },
+    { label: 'Ask About Introductory Lessons', action: () => { setShowPopup(true); onToggle(); } },
     { label: 'View Courses', action: () => { navigateTo('/courses'); onToggle(); } },
     { label: 'Check Pricing', action: () => { navigateTo('/pricing'); onToggle(); } }
   ];
@@ -2664,32 +2601,32 @@ const QuickChat = ({ navigateTo, setShowPopup, isOpen, onToggle }) => {
         {
           category: 'demo',
           patterns: ['demo', 'trial', 'free', 'test', 'how to join', 'how to start', 'register', 'enroll'],
-          response: "Starting is easy! We offer **3 Free Demo Classes** with no commitment. You can click the 'Book Free Demo' button at the top of the chat, fill out our contact form, or message us on WhatsApp to schedule your first session today."
+          response: "To get started, contact the academy through the enquiry form or WhatsApp. Ask whether an introductory lesson is currently available, and confirm its duration, eligibility and scheduling before booking."
         },
         {
           category: 'pricing',
           patterns: ['price', 'fee', 'charge', 'cost', 'pay', 'package', 'monthly', 'dollar'],
-          response: "Our pricing is very affordable. Standard plans start from **$25/month** (2 days/week). We also have plans for 3 days ($35/mo) and 5 days ($50/mo). We offer special discounts for multiple family members! Would you like me to guide you to the Pricing page?"
+          response: "Fees depend on the selected course and lesson arrangement. Please visit the Pricing page or contact the academy for current fees, currency, lesson frequency and payment terms before making a payment."
         },
         {
           category: 'courses',
           patterns: ['course', 'subject', 'what you teach', 'curriculum', 'qaida', 'reading', 'translation', 'tafseer', 'hadith', 'grammar', 'arabic'],
-          response: "We offer 12+ specialized courses: Noorani Qaida (Beginners), Quran Reading (Fluent), Hifz (Memorization), Tajweed, Quran Translation, Tafseer, Arabic Grammar, Hadith, and Essential Islamic Knowledge for kids and adults."
+          response: "The academy lists 13 course options, including Qaida, Quran Reading, Hifz, Tajweed, Translation, Tafseer, Arabic, Seerah, Dars-e-Nizami, Urdu and foundational Islamic studies. Contact the academy to confirm the current syllabus and availability for a specific course."
         },
         {
           category: 'gender',
           patterns: ['female', 'lady', 'woman', 'girl', 'sister', 'male', 'man', 'boy', 'shaikh', 'teacher gender'],
-          response: "Yes! We have both highly qualified **Male and Female teachers**. Sisters can specifically request female teachers for their comfort, and we also provide female staff for children."
+          response: "Teacher availability and preferences can vary. Contact the academy to confirm whether a male or female teacher is currently available for the learner and course."
         },
         {
           category: 'timing',
           patterns: ['time', 'schedule', 'when', 'hour', 'duration', 'available', 'holiday', 'weekend'],
-          response: "We are **available 24/7**! Since we have students and teachers globally, you can choose any time slot that suits your local timezone. Classes are typically 30 minutes long, but can be adjusted."
+          response: "Please contact the academy to confirm available class times in your time zone and the lesson duration offered for your selected course."
         },
         {
           category: 'hifz',
           patterns: ['hifz', 'memorize', 'hafiz', 'retention', 'memory'],
-          response: "Our Hifz program is one of our most popular. We follow a proven 3-step method: Sabaq (New Lesson), Sabqi (Recent Revision), and Manzil (Old Revision) to ensure 100% retention. Our teachers track daily progress."
+          response: "The Hifz course can use a three-part revision structure: Sabaq (new lesson), Sabqi (recent revision), and Manzil (previous revision). Contact the academy to discuss the approach and progress tracking for your classes."
         },
         {
           category: 'tajweed',
@@ -2709,7 +2646,7 @@ const QuickChat = ({ navigateTo, setShowPopup, isOpen, onToggle }) => {
         {
           category: 'contact',
           patterns: ['contact', 'whatsapp', 'phone', 'call', 'number', 'email', 'talk to human', 'support'],
-          response: "To speak with a human representative, you can call us at **+92 315 2267416** or message us on WhatsApp at **+92 335 0277160**. We are here to help you 24/7!"
+          response: "To speak with a team member, call **+92 315 2267416** or message WhatsApp at **+92 335 0277160**. Please contact the academy to confirm support availability."
         },
         {
           category: 'thank_you',
@@ -2936,6 +2873,7 @@ const AlmaasQuranAcademy = () => {
           const country = ipData.country_name;
 
           if (country === 'United Kingdom') setSelectedRegion('UK');
+          else if (country === 'United Arab Emirates') setSelectedRegion('UAE');
           else if (country === 'Canada') setSelectedRegion('Canada');
           else if (country === 'Australia') setSelectedRegion('Australia');
           else if (ipData.continent_code === 'EU') setSelectedRegion('Europe');
@@ -2956,7 +2894,8 @@ const AlmaasQuranAcademy = () => {
         // Fallback: Timezone-based detection
         const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
         if (tz.includes('London') || tz.includes('Europe/London')) setSelectedRegion('UK');
-        else if (tz.includes('Dubai') || tz.includes('Riyadh') || tz.includes('Qatar') || tz.includes('Asia/Dubai')) setSelectedRegion('Europe'); // Middle East often grouped or uses USD/EUR pricing patterns
+        else if (tz.includes('Dubai') || tz.includes('Asia/Dubai')) setSelectedRegion('UAE');
+        else if (tz.includes('Riyadh') || tz.includes('Qatar')) setSelectedRegion('UAE');
         else if (tz.includes('America/New_York') || tz.includes('America/Chicago') || tz.includes('America/Los_Angeles')) setSelectedRegion('USA');
         else if (tz.includes('America/Toronto') || tz.includes('America/Vancouver')) setSelectedRegion('Canada');
         else if (tz.includes('Australia')) setSelectedRegion('Australia');
@@ -2980,7 +2919,7 @@ const AlmaasQuranAcademy = () => {
   // SEO & Meta Title Management
   useEffect(() => {
     let title = "Online Quran Academy | One-to-One Quran Lessons with Tajweed";
-    let description = "Join Almaas Online Quran Academy for one-to-one online Quran lessons with Tajweed for children and adults. Explore Quran reading, Hifz, Islamic studies and Arabic learning, with flexible online sessions.";
+    let description = "Join Almaas Online Quran Academy for one-to-one online Quran lessons with Tajweed for children and adults. Explore Quran reading, Hifz, Islamic studies and Arabic learning, Contact the academy to confirm available class arrangements.";
 
     const path = location.pathname;
 
@@ -3003,8 +2942,8 @@ const AlmaasQuranAcademy = () => {
         description = course.shortDesc;
       }
     } else if (path === '/pricing') {
-      title = "Affordable Quran Class Pricing | Monthly Plans & Fees";
-      description = "Check our flexible and affordable pricing plans for online Quran classes. Choose from 2 to 5 days a week schedules.";
+      title = "Quran Class Fees & Enrolment | Almaas Online Quran Academy";
+      description = "Ask Almaas Online Quran Academy about current one-to-one Quran lesson fees, available weekly schedules, course options and what is included before enrolling.";
     } else if (path === '/faq') {
       title = "Frequently Asked Questions | Almaas Online Quran Academy";
       description = "Find answers to common questions about our online Quran classes, teaching methods, and enrollment process.";
@@ -3013,10 +2952,10 @@ const AlmaasQuranAcademy = () => {
       description = "Read our latest articles on Quran memorization, Tajweed tips, and the benefits of Islamic education.";
     } else if (path === '/reviews') {
       title = "Student Reviews & Testimonials | Almaas Academy Feedback";
-      description = "Read what our students and parents say about their experience learning Quran online with Almaas Academy.";
+      description = "Read visitor-submitted feedback about Almaas Online Quran Academy. Reviews are displayed as submitted and are not independently verified.";
     } else if (path === '/contact') {
-      title = "Contact Us | Book Your Free Quran Trial Class";
-      description = "Get in touch with us to start your Quran learning journey. Book 3 free trial classes today!";
+      title = "Contact Almaas Online Quran Academy | Enquire About Lessons";
+      description = "Contact Almaas Online Quran Academy to ask about one-to-one Quran lessons, course options, current fees and whether introductory lessons are available.";
     } else if (path.startsWith('/quran-classes-canada')) {
       title = REGION_CONFIGS.Canada.seoTitle;
       description = REGION_CONFIGS.Canada.seoDesc;
@@ -3060,35 +2999,21 @@ const AlmaasQuranAcademy = () => {
     const formData = new FormData(currentForm);
     const data = Object.fromEntries(formData.entries());
 
-    // FormSubmit Configuration
-    data["_captcha"] = "false";
-    data["_template"] = "table";
-    data["_subject"] = "New Inquiry from Almaas Quran Academy";
-    data["_honeypot"] = ""; // Anti-spam hidden field
-
     try {
-      const response = await fetch("https://formsubmit.co/ajax/d8b53fee453ff25c680b3c26371f4346", {
-        method: "POST",
-        headers: {
-          'Content-Type': 'application/json',
-          'Accept': 'application/json'
-        },
-        body: JSON.stringify(data)
-      });
+      if (!supabase) throw new Error('Enquiry service is temporarily unavailable. Please try again later.');
 
-      if (response.ok) {
-        setFormStatus({ submitting: false, success: true, error: null });
-        setTimeout(() => {
-          setFormStatus(prev => ({ ...prev, success: false }));
-          setShowPopup(false);
-        }, 5000);
-        currentForm.reset();
-      } else {
-        const result = await response.json();
-        setFormStatus({ submitting: false, success: false, error: result.message || 'Submission failed' });
-      }
+      // The Edge Function validates input and silently discards honeypot submissions.
+      const { error } = await supabase.functions.invoke('send-enquiry', { body: data });
+      if (error) throw error;
+
+      setFormStatus({ submitting: false, success: true, error: null });
+      setTimeout(() => {
+        setFormStatus(prev => ({ ...prev, success: false }));
+        setShowPopup(false);
+      }, 5000);
+      currentForm.reset();
     } catch (error) {
-      setFormStatus({ submitting: false, success: false, error: error.message });
+      setFormStatus({ submitting: false, success: false, error: error.message || 'Submission failed. Please try again.' });
     }
   };
 
@@ -3129,12 +3054,7 @@ const AlmaasQuranAcademy = () => {
     { id: "weekend", name: "Weekend Special", price: getPrice(tierRates["Weekend Special"]), tag: "Sat & Sun Only", features: ["2 classes/week", "Extended sessions", "Perfect for kids"] }
   ];
 
-  const initialReviews = [
-    { id: 1, name: "Ahmed Khan", location: "UK", rating: 5, text: "Excellent teaching style for kids in London. My kids have learned Qaida very quickly here.", date: "Feb 5, 2026" },
-    { id: 2, name: "Sara Malik", location: "USA", rating: 5, text: "The female teachers are very patient with my daughters here in Texas. Highly recommended.", date: "Feb 12, 2026" },
-    { id: 3, name: "Dr Junaid", location: "UAE", rating: 5, text: "Very flexible timings that fit my busy Dubai hospital schedule. Perfect Quran academy.", date: "Feb 20, 2026" },
-    { id: 4, name: "Fatima Zahra", location: "UK", rating: 5, text: "Found the best female Quran teacher in Manchester for my online classes. Excellent Tajweed.", date: "Feb 25, 2026" }
-  ];
+  const initialReviews = [];
 
   const [reviews, setReviews] = useState(initialReviews);
   const [loadingReviews, setLoadingReviews] = useState(false);
@@ -3149,12 +3069,11 @@ const AlmaasQuranAcademy = () => {
         const { data, error } = await supabase
           .from('reviews')
           .select('*')
+          .eq('status', 'approved')
           .order('id', { ascending: false });
 
         if (error) throw error;
-        if (data && data.length > 0) {
-          setReviews(data);
-        }
+        setReviews(data || []);
       } catch (err) {
         console.error('Error fetching reviews:', err.message);
       } finally {
@@ -3173,35 +3092,24 @@ const AlmaasQuranAcademy = () => {
     setReviewStatus({ submitting: true, success: false });
 
     const reviewToAdd = {
-      name: newReview.name,
-      rating: newReview.rating,
-      text: newReview.text,
-      date: new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
+      name: newReview.name.trim(),
+      rating: Number(newReview.rating),
+      text: newReview.text.trim(),
+      date: new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }),
+      status: 'pending'
     };
 
     try {
-      if (supabase) {
-        // Save to Database
-        const { data, error } = await supabase
-          .from('reviews')
-          .insert([reviewToAdd])
-          .select();
-
-        if (error) throw error;
-
-        // Add to local state
-        if (data) {
-          setReviews(prev => [data[0], ...prev]);
-        }
-      } else {
-        // Fallback to local state + localStorage if no database configured
-        const localReview = { ...reviewToAdd, id: Date.now() };
-        setReviews(prev => {
-          const updated = [localReview, ...prev];
-          localStorage.setItem('almaas_reviews', JSON.stringify(updated));
-          return updated;
-        });
+      if (!supabase) {
+        throw new Error('Review submissions are temporarily unavailable. Please try again later.');
       }
+
+      // Public submissions stay pending until an administrator approves them.
+      const { error } = await supabase
+        .from('reviews')
+        .insert([reviewToAdd]);
+
+      if (error) throw error;
 
       setNewReview({ name: '', rating: 5, text: '' });
       setReviewStatus({ submitting: false, success: true });

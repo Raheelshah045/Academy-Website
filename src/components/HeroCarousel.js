@@ -8,9 +8,9 @@ const SLIDES = [
         image: '/images/hero-slide-1-student-v3.webp',
         alt: 'A young Muslim student learning Quran online with a tablet – Almaas Online Quran Academy',
         label: 'For Every Child',
-        heading: 'Leading Online Quran Academy\nfor Kids and Adults',
-        subtext: 'One-on-one live classes for kids as young as 4. Patient, qualified teachers with structured, engaging lessons.',
-        ctaPrimary: { text: 'Start Free Trial', action: 'popup' },
+        heading: 'Online Quran Lessons\nfor Kids and Adults',
+        subtext: 'One-on-one online Quran lessons for children and adults, with structured lessons and class arrangements discussed before enrollment.',
+        ctaPrimary: { text: 'Ask About Introductory Lessons', action: 'popup' },
         ctaSecondary: { text: 'View Courses', action: 'courses' },
         lazy: false,
     },
@@ -20,7 +20,7 @@ const SLIDES = [
         alt: 'Happy Muslim children learning Quran together with tablets – Almaas Online Quran Academy',
         label: 'Growing With Quran',
         heading: 'Where Every Child\nGrows in Faith\n& Knowledge',
-        subtext: 'Fun, structured classes that keep kids engaged. Qualified teachers for every age group, from 4 years and above.',
+        subtext: 'Structured online Quran lessons for children aged 4 and above. Parents can discuss learning needs and class arrangements before enrollment.',
         ctaPrimary: { text: 'Enroll Your Child', action: 'popup' },
         ctaSecondary: { text: 'View Courses', action: 'courses' },
         lazy: true,
@@ -30,9 +30,9 @@ const SLIDES = [
         image: '/images/hero-slide-3-quran.webp',
         alt: 'Holy Quran resting on a wooden Rehal with soft golden light – spiritual online Quran learning',
         label: 'Connect With Quran',
-        heading: 'Recite the Word of Allah\nWith Beauty & Precision',
-        subtext: 'Master Tajweed. Memorize Quran. Understand its meaning. Begin your spiritual journey today.',
-        ctaPrimary: { text: 'Get 3 Free Classes', action: 'popup' },
+        heading: 'Improve Your Quran Recitation\nWith Tajweed',
+        subtext: 'Explore Tajweed, Quran memorisation and understanding courses. Ask the academy about the current syllabus and lesson arrangements.',
+        ctaPrimary: { text: 'Ask About Three Free Lessons', action: 'popup' },
         ctaSecondary: { text: 'Our Courses', action: 'courses' },
         lazy: true,
     },
@@ -42,8 +42,8 @@ const SLIDES = [
         alt: 'A Muslim family learning Quran together online – Almaas Online Quran Academy',
         label: 'For the Whole Family',
         heading: 'Learn Together,\nGrow Together\nin Faith',
-        subtext: 'Group and family packages available. Make Quran learning a beautiful family habit for kids and adults alike.',
-        ctaPrimary: { text: 'Enroll Your Family', action: 'popup' },
+        subtext: 'Ask the academy about lesson formats and availability for different family members.',
+        ctaPrimary: { text: 'Enquire About Family Lessons', action: 'popup' },
         ctaSecondary: { text: 'View Pricing', action: 'pricing' },
         lazy: true,
     },
@@ -52,8 +52,8 @@ const SLIDES = [
         image: '/images/hero-slide-5-calligraphy.webp',
         alt: 'Illuminated Islamic Quran manuscript with gold calligraphy – spiritual Quran education',
         label: 'Divine Knowledge',
-        heading: 'Carry the Light of\nthe Quran in\nYour Heart',
-        subtext: 'From Qaida to Hifz — every step of your Quran journey guided by expert teachers with love and sincerity.',
+        heading: 'Explore Quran Learning\nFrom Qaida to Hifz',
+        subtext: 'Explore course options from Qaida to Hifz. Contact the academy to confirm the current syllabus and availability.',
         ctaPrimary: { text: 'Start Learning Today', action: 'popup' },
         ctaSecondary: { text: 'Explore Courses', action: 'courses' },
         lazy: true,
@@ -63,8 +63,8 @@ const SLIDES = [
         image: '/images/hero-slide-6-age.webp',
         alt: 'Elderly man and young boy learning Quran together – Almaas Online Quran Academy',
         label: 'Lifelong Learning',
-        heading: 'From 6 to 60:\nFaith Knows No Age Limit',
-        subtext: 'The path of the Quran is open to every heart, at every stage of life. Start your journey today, regardless of where you are in life.',
+        heading: 'Quran Learning\nAt Every Age',
+        subtext: 'Adults and older learners can discuss their starting level and suitable course options with the academy.',
         ctaPrimary: { text: 'Start Learning Now', action: 'popup' },
         ctaSecondary: { text: 'What We Offer', action: 'courses' },
         lazy: true,
@@ -74,8 +74,8 @@ const SLIDES = [
         image: '/images/urdu-language-course-banner.webp',
         alt: 'Happy child learning Urdu with a digital tablet – Urdu Language Course at Almaas Online Quran Academy',
         label: 'New Course Available',
-        heading: 'Master Urdu Language\nFrom Basics to\nAdvanced Fluency',
-        subtext: 'Comprehensive 1-on-1 Urdu classes for kids and adults. Learn speaking, reading, and writing with expert native teachers.',
+        heading: 'Learn Urdu\nStep by Step',
+        subtext: 'Ask about the current Urdu syllabus and whether speaking, reading and writing are included.',
         ctaPrimary: { text: 'Start Learning Urdu', action: 'popup' },
         ctaSecondary: { text: 'Course Details', action: 'courses' },
         lazy: true,
@@ -349,11 +349,10 @@ export default function HeroCarousel({ setShowPopup, navigateTo }) {
                                 </button>
                             </div>
 
-                            {/* Trust badge */}
+                            {/* Service summary */}
                             <div style={{ display: 'flex', alignItems: 'center', gap: '10px', justifyContent: 'center' }}>
-                                <span style={{ color: '#C5A059', fontSize: '1.05rem', letterSpacing: '-1px' }}>★★★★★</span>
                                 <span style={{ color: 'rgba(253,251,247,0.60)', fontSize: '0.78rem', fontWeight: 600 }}>
-                                    One-to-one Quran lessons &nbsp;•&nbsp; Flexible timings &nbsp;•&nbsp; Worldwide online learning
+                                    One-to-one Quran lessons &nbsp;•&nbsp; Discuss available class times &nbsp;•&nbsp; Online learning
                                 </span>
                             </div>
                         </div>
