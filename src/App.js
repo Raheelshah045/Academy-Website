@@ -890,12 +890,12 @@ const ReviewForm = ({ handleReviewSubmit, newReview, setNewReview, reviewStatus 
       <p className="text-white/70 text-center mb-8">Your feedback helps us improve our service</p>
       <form onSubmit={handleReviewSubmit} className="space-y-4">
         <div className="grid grid-cols-2 gap-4">
-          <input type="text" placeholder="Your Name" className="bg-white/10 border border-white/20 rounded-xl px-6 py-4 text-white placeholder-white/50 focus:outline-none focus:border-gold" value={newReview.name} onChange={(e) => setNewReview({ ...newReview, name: e.target.value })} required />
+          <input type="text" placeholder="Your Name" maxLength={80} className="bg-white/10 border border-white/20 rounded-xl px-6 py-4 text-white placeholder-white/50 focus:outline-none focus:border-gold" value={newReview.name} onChange={(e) => setNewReview({ ...newReview, name: e.target.value })} required />
           <div className="bg-white/10 border border-white/20 rounded-xl px-6 py-4 flex items-center justify-between"><span className="text-white/50 text-sm">Rating:</span><select className="bg-transparent text-gold font-bold focus:outline-none cursor-pointer" value={newReview.rating} onChange={(e) => setNewReview({ ...newReview, rating: parseInt(e.target.value) })}>{[5, 4, 3, 2, 1].map(n => <option key={n} value={n} className="bg-navy text-gold">{n} Stars</option>)}</select></div>
         </div>
-        <textarea placeholder="Tell us about your experience..." rows="4" className="w-full bg-white/10 border border-white/20 rounded-xl px-6 py-4 text-white placeholder-white/50 focus:outline-none focus:border-gold resize-none" value={newReview.text} onChange={(e) => setNewReview({ ...newReview, text: e.target.value })} required></textarea>
-        <button type="submit" disabled={reviewStatus.submitting} className="w-full bg-gold text-navy py-5 rounded-xl font-black text-xl hover:bg-gold/90 transition transform hover:-translate-y-1 shadow-2xl disabled:opacity-50">{reviewStatus.submitting ? 'Posting...' : 'Post My Review'}</button>
-        {reviewStatus.success && <div className="p-4 bg-green-500/20 text-green-200 rounded-xl text-center font-bold">Thank you! Your review has been posted successfully.</div>}
+        <textarea placeholder="Tell us about your experience..." rows="4" maxLength={1500} minLength={10} className="w-full bg-white/10 border border-white/20 rounded-xl px-6 py-4 text-white placeholder-white/50 focus:outline-none focus:border-gold resize-none" value={newReview.text} onChange={(e) => setNewReview({ ...newReview, text: e.target.value })} required></textarea>
+        <button type="submit" disabled={reviewStatus.submitting} className="w-full bg-gold text-navy py-5 rounded-xl font-black text-xl hover:bg-gold/90 transition transform hover:-translate-y-1 shadow-2xl disabled:opacity-50">{reviewStatus.submitting ? 'Submitting...' : 'Submit for Review'}</button>
+        {reviewStatus.success && <div className="p-4 bg-green-500/20 text-green-200 rounded-xl text-center font-bold">Thank you. Your review has been submitted and will appear after moderation.</div>}
       </form>
     </div>
   </div>
@@ -2072,8 +2072,8 @@ const ReviewsPage = ({ reviews, loadingReviews, navigateTo, handleReviewSubmit, 
       <div className="pt-24 pb-20 px-4">
         <div className="max-w-4xl mx-auto">
           <h1 className="text-5xl font-black text-navy mb-4 text-center">Public Reviews</h1>
-          <p className="text-darkgray text-lg text-center mb-4">Feedback submitted by visitors about their experience with Almaas Academy.</p>
-          <p className="text-darkgray/70 text-sm text-center mb-12">Names and experiences are displayed as submitted and are not independently verified.</p>
+          <p className="text-darkgray text-lg text-center mb-4">Visitor feedback shared about learning with Almaas Academy.</p>
+          <p className="text-darkgray/70 text-sm text-center mb-12">Submissions are reviewed before publication. Published reviews are visitor-submitted and are not independently verified.</p>
           {loadingReviews && (
             <div className="flex justify-center py-12"><div className="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-navy"></div></div>
           )}
@@ -2099,7 +2099,7 @@ const ReviewsPage = ({ reviews, loadingReviews, navigateTo, handleReviewSubmit, 
             <button onClick={() => { const element = document.getElementById('review-form'); if (element) element.scrollIntoView({ behavior: 'smooth' }); }} className="bg-gold text-navy px-8 py-4 rounded-xl font-black hover:bg-gold/90 transition shadow-xl">Write a Review</button>
           </div>
 
-          <p className="text-sm text-darkgray/70 text-center mt-8 mb-8">Reviews are submitted by visitors. Names and experiences are displayed as submitted and are not independently verified.</p>
+          <p className="text-sm text-darkgray/70 text-center mt-8 mb-8">New submissions are checked before publication. Published reviews are not independently verified.</p>
           {/* Review Form right here on the reviews page */}
           <ReviewForm handleReviewSubmit={handleReviewSubmit} newReview={newReview} setNewReview={setNewReview} reviewStatus={reviewStatus} />
         </div>
@@ -3082,6 +3082,7 @@ const AlmaasQuranAcademy = () => {
         const { data, error } = await supabase
           .from('reviews')
           .select('*')
+          .eq('status', 'approved')
           .order('id', { ascending: false });
 
         if (error) throw error;
@@ -3104,35 +3105,24 @@ const AlmaasQuranAcademy = () => {
     setReviewStatus({ submitting: true, success: false });
 
     const reviewToAdd = {
-      name: newReview.name,
-      rating: newReview.rating,
-      text: newReview.text,
-      date: new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
+      name: newReview.name.trim(),
+      rating: Number(newReview.rating),
+      text: newReview.text.trim(),
+      date: new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }),
+      status: 'pending'
     };
 
     try {
-      if (supabase) {
-        // Save to Database
-        const { data, error } = await supabase
-          .from('reviews')
-          .insert([reviewToAdd])
-          .select();
-
-        if (error) throw error;
-
-        // Add to local state
-        if (data) {
-          setReviews(prev => [data[0], ...prev]);
-        }
-      } else {
-        // Fallback to local state + localStorage if no database configured
-        const localReview = { ...reviewToAdd, id: Date.now() };
-        setReviews(prev => {
-          const updated = [localReview, ...prev];
-          localStorage.setItem('almaas_reviews', JSON.stringify(updated));
-          return updated;
-        });
+      if (!supabase) {
+        throw new Error('Review submissions are temporarily unavailable. Please try again later.');
       }
+
+      // Public submissions stay pending until an administrator approves them.
+      const { error } = await supabase
+        .from('reviews')
+        .insert([reviewToAdd]);
+
+      if (error) throw error;
 
       setNewReview({ name: '', rating: 5, text: '' });
       setReviewStatus({ submitting: false, success: true });
