@@ -1499,7 +1499,7 @@ const COURSE_SEO = {
     syllabus: ['Review of Qaida fundamentals', 'Juz Amma – short Surahs for fluency', 'Pause (Waqf) and continuation rules', 'Basic Tajweed as applied in text', 'Confidence building in recitation', 'Consistent reading speed (Tarteel)'],
   },
   'hifz-memorization': {
-    title: 'Online Hifz Program | Memorize Quran at Home with Private Hifz Tutor',
+    title: 'Online Quran Memorization (Hifz) Classes | Almaas Academy',
     description: 'Explore online Quran memorization lessons for learners who want to work on memorisation, revision and recitation. Ask the academy about the teacher, lesson structure and available study plan.',
     faqs: [
       { q: 'Can adults memorize the Quran online?', a: 'Adults can discuss Quran memorisation as a learning goal. Contact the academy to confirm whether an appropriate teacher, lesson structure and revision plan are currently available.' },
@@ -1509,7 +1509,7 @@ const COURSE_SEO = {
     syllabus: ['Tajweed correction before starting Hifz', 'New memorisation lesson (Sabaq), paced according to the learner’s level', 'Recent revision (Sabqi), according to the agreed revision plan', 'Long-term revision (Manzil), according to the agreed revision plan', 'Teacher-supervised recitation testing', 'Discuss how completion and progress are recorded with the academy'],
   },
   'quran-translation': {
-    title: 'Online Quran Translation Course | Word-by-Word Meaning – Almaas Academy',
+    title: 'Online Quran Translation Course | Meaning & Vocabulary – Almaas',
     description: 'Explore Quran translation lessons and ask whether word-by-word study, selected Surahs and supporting explanations are included in the current syllabus. Confirm learner suitability and availability with the academy.',
     faqs: [
       { q: 'What language is the translation taught in?', a: 'Ask the academy which teaching-language options are currently available for Quran translation lessons.' },
@@ -1519,7 +1519,7 @@ const COURSE_SEO = {
     syllabus: ['Common Quranic vocabulary and frequently occurring words', 'Word-by-word breakdown of Juz Amma', 'Understanding Quranic sentence structure', 'Reflection exercises on key verses', 'Contextual meaning (Tafseer lite)', 'Application of meanings in daily Salah'],
   },
   'quran-tafseer': {
-    title: 'Online Quran Tafseer Course | In-Depth Quranic Commentary – Almaas Academy',
+    title: 'Online Quran Tafseer Course | Selected Surahs & Themes – Almaas',
     description: 'Explore online Quran Tafseer learning and ask about the selected Surahs, teaching references, expected starting level and whether this course is currently available.',
     faqs: [
       { q: 'Which Tafseer sources do you use?', a: 'Ask the academy which Tafseer references and teaching materials are used for the selected course and level.' },
@@ -1569,7 +1569,7 @@ const COURSE_SEO = {
     syllabus: ['Makharij al-Huroof (articulation points)', 'Sifaat (characteristics of letters)', 'Rules of Noon & Meem Sakinah', 'Madd (elongation) rules', 'Waqf (pause) and Ibtida (resumption)', 'Tarteel practice with Quranic passages'],
   },
   'islamic-scholarship': {
-    title: 'Dars e Nizami Online | Islamic Scholarship Program – Almaas Academy',
+    title: 'Dars e Nizami Course Enquiry | Almaas Online Quran Academy',
     description: 'Ask about the current Dars-e-Nizami syllabus, including whether Fiqh, Hadith, Tafseer and Arabic grammar are covered, the available levels, teacher qualifications and any formal recognition.',
     faqs: [
       { q: 'How long does the full Dars e Nizami program take?', a: 'The structure and duration depend on the programme being offered. Contact the academy to confirm its syllabus, levels, teacher qualifications and whether it follows a recognised curriculum.' },
@@ -1579,7 +1579,7 @@ const COURSE_SEO = {
     syllabus: ['Nahw (Arabic Syntax) & Sarf (Morphology)', 'Mantiq (Islamic Logic)', 'Usul al-Fiqh (Principles of Islamic Law)', 'Fiqh (Islamic Jurisprudence)', 'Hadith studies (Sihah al-Sittah)', 'Tafseer methodology and application'],
   },
   'basic-fiqh': {
-    title: 'Short Shariah Course Online | Basic Islamic Law & Daily Rulings – Almaas',
+    title: 'Short Shariah Course Online | Introductory Islamic Studies',
     description: 'Explore the listed Short Shariah topics, which may include Salah, Zakat, fasting, Halal and Haram, and Islamic ethics. Confirm the current syllabus and scholarly references with the academy.',
     faqs: [
       { q: 'Who is this Short Shariah course designed for?', a: 'Ask the academy which topics, scholarly references and teaching approach are included in the current Short Shariah course.' },
