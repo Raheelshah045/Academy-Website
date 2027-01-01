@@ -23,13 +23,14 @@ function buildRouteMetadata() {
   const app = fs.readFileSync(APP_SOURCE, "utf8");
   const blogsSource = fs.readFileSync(BLOG_SOURCE, "utf8");
   const routes = new Map();
-  function add(route, title, description, heading, content, bullets) {
+  function add(route, title, description, heading, content, bullets, robots) {
     routes.set(route, {
       title: title,
       description: description,
       heading: heading || title,
       content: content || description,
-      bullets: Array.isArray(bullets) ? bullets : []
+      bullets: Array.isArray(bullets) ? bullets : [],
+      robots: robots || "index, follow"
     });
   }
 
@@ -50,7 +51,7 @@ function buildRouteMetadata() {
     "Quran Learning Articles and Guides", "Browse educational articles about Quran reading, Tajweed, memorisation, adult learning and balancing study with other responsibilities. Religious references are provided for learning and are not a substitute for qualified scholarly guidance.");
   add("/reviews", "Visitor Feedback | Almaas Online Quran Academy",
     "Read feedback shared by students and parents about their learning experience with Almaas Online Quran Academy.",
-    "Visitor Feedback", "Feedback on this page is submitted by visitors and is not independently verified. Reviews are shown only when feedback has been submitted; the academy does not use fabricated sample testimonials.");
+    "Visitor Feedback", "New visitor submissions are reviewed before publication. Published reviews are visitor-submitted and are not independently verified.", [], "noindex, follow");
   add("/contact", "Contact Almaas Online Quran Academy | Enquire About Classes",
     "Contact Almaas Online Quran Academy to ask about one-to-one Quran lessons, course options, class schedules and trial lessons.",
     "Contact Almaas Online Quran Academy", "Use the enquiry form to share the course you are interested in, the learner’s current level and your preferred days and time zone. Ask the academy to confirm available lesson times, fees and teaching arrangements.");
@@ -268,6 +269,7 @@ function main() {
     let html = template;
     html = html.replace(/<title>[\s\S]*?<\/title>/i, "<title>" + escapeHtml(page.title) + "</title>");
     html = replaceMeta(html, "description", page.description);
+    html = replaceMeta(html, "robots", page.robots);
     html = replaceMeta(html, "twitter:title", page.title);
     html = replaceMeta(html, "twitter:description", page.description);
     html = replaceMeta(html, "twitter:url", canonical);
