@@ -2999,34 +2999,21 @@ const AlmaasQuranAcademy = () => {
     const formData = new FormData(currentForm);
     const data = Object.fromEntries(formData.entries());
 
-    // FormSubmit Configuration: keep provider CAPTCHA enabled and use its documented honeypot field.
-    data["_template"] = "table";
-    data["_subject"] = "New Inquiry from Almaas Quran Academy";
-    data["_honey"] = "";
-
     try {
-      const response = await fetch("https://formsubmit.co/ajax/d8b53fee453ff25c680b3c26371f4346", {
-        method: "POST",
-        headers: {
-          'Content-Type': 'application/json',
-          'Accept': 'application/json'
-        },
-        body: JSON.stringify(data)
-      });
+      if (!supabase) throw new Error('Enquiry service is temporarily unavailable. Please try again later.');
 
-      if (response.ok) {
-        setFormStatus({ submitting: false, success: true, error: null });
-        setTimeout(() => {
-          setFormStatus(prev => ({ ...prev, success: false }));
-          setShowPopup(false);
-        }, 5000);
-        currentForm.reset();
-      } else {
-        const result = await response.json();
-        setFormStatus({ submitting: false, success: false, error: result.message || 'Submission failed' });
-      }
+      // The Edge Function validates input and silently discards honeypot submissions.
+      const { error } = await supabase.functions.invoke('send-enquiry', { body: data });
+      if (error) throw error;
+
+      setFormStatus({ submitting: false, success: true, error: null });
+      setTimeout(() => {
+        setFormStatus(prev => ({ ...prev, success: false }));
+        setShowPopup(false);
+      }, 5000);
+      currentForm.reset();
     } catch (error) {
-      setFormStatus({ submitting: false, success: false, error: error.message });
+      setFormStatus({ submitting: false, success: false, error: error.message || 'Submission failed. Please try again.' });
     }
   };
 
