@@ -293,7 +293,7 @@ function main() {
 
   // Keep non-indexable support routes statically rendered without listing them in the sitemap.
   const sitemapRoutes = new Set(urls.map(function (url) {
-    return new URL(url).pathname.replace(/\\/+$/, "") || "/";
+    return new URL(url).pathname.replace(/\/+$/, "") || "/";
   }));
   let supportGenerated = 0;
   for (const [route, page] of routeMetadata.entries()) {
@@ -301,7 +301,7 @@ function main() {
 
     const canonical = SITE + (route === "/" ? "/" : route);
     let html = template;
-    html = html.replace(/<title>[\\s\\S]*?<\\/title>/i, "<title>" + escapeHtml(page.title) + "</title>");
+    html = html.replace(/<title>[\s\S]*?<\/title>/i, "<title>" + escapeHtml(page.title) + "</title>");
     html = replaceMeta(html, "description", page.description);
     html = replaceMeta(html, "robots", page.robots);
     html = replaceMeta(html, "twitter:title", page.title);
@@ -312,14 +312,14 @@ function main() {
     html = replaceProperty(html, "og:url", canonical);
 
     const canonicalTag = '<link rel="canonical" href="' + canonical + '" />';
-    if (/<link\\s+rel="canonical"[^>]*>/i.test(html)) {
-      html = html.replace(/<link\\s+rel="canonical"[^>]*>/i, canonicalTag);
+    if (/<link\s+rel="canonical"[^>]*>/i.test(html)) {
+      html = html.replace(/<link\s+rel="canonical"[^>]*>/i, canonicalTag);
     } else {
-      html = html.replace("</head>", "  " + canonicalTag + "\\n</head>");
+      html = html.replace("</head>", "  " + canonicalTag + "\n</head>");
     }
 
     html = html.replace('<div id="root"></div>', '<div id="root">' + renderFallback(page, route, routeMetadata) + "</div>");
-    const outputDir = path.join(BUILD_DIR, route.replace(/^\\/+/, ""));
+    const outputDir = path.join(BUILD_DIR, route.replace(/^\/+/, ""));
     fs.mkdirSync(outputDir, { recursive: true });
     fs.writeFileSync(path.join(outputDir, "index.html"), html, "utf8");
     supportGenerated += 1;
