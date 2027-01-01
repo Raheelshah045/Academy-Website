@@ -1619,6 +1619,22 @@ const COURSE_SEO = {
   },
 };
 
+const RELATED_COURSE_SLUGS = {
+  "qaida-basics": ["quran-reading", "tajweed-rules", "arabic-language"],
+  "quran-reading": ["qaida-basics", "tajweed-rules", "hifz-memorization"],
+  "hifz-memorization": ["quran-reading", "tajweed-rules", "quran-translation"],
+  "quran-translation": ["quran-tafseer", "arabic-language", "seerat-un-nabi"],
+  "quran-tafseer": ["quran-translation", "arabic-language", "islamic-scholarship"],
+  "arabic-language": ["qaida-basics", "quran-translation", "quran-tafseer"],
+  "new-muslim-guide": ["qaida-basics", "quran-reading", "essential-knowledge"],
+  "seerat-un-nabi": ["quran-translation", "quran-tafseer", "basic-fiqh"],
+  "tajweed-rules": ["quran-reading", "qaida-basics", "hifz-memorization"],
+  "islamic-scholarship": ["quran-tafseer", "basic-fiqh", "essential-knowledge"],
+  "basic-fiqh": ["essential-knowledge", "seerat-un-nabi", "new-muslim-guide"],
+  "essential-knowledge": ["basic-fiqh", "new-muslim-guide", "seerat-un-nabi"],
+  "urdu-language": ["arabic-language", "seerat-un-nabi", "qaida-basics"],
+};
+
 const CourseDetailPage = ({ COURSES_DETAILED, navigateTo, setShowPopup }) => {
   const { slug } = useParams();
   const course = COURSES_DETAILED.find(c => c.slug === slug);
@@ -1631,7 +1647,7 @@ const CourseDetailPage = ({ COURSES_DETAILED, navigateTo, setShowPopup }) => {
     syllabus: course.whatYouLearn,
   };
 
-  const related = COURSES_DETAILED.filter(c => c.slug !== slug).slice(0, 3);
+  const related = (RELATED_COURSE_SLUGS[slug] || []).map(relatedSlug => COURSES_DETAILED.find(c => c.slug === relatedSlug)).filter(Boolean);
 
   // JSON-LD structured data for Google
   const jsonLd = {
@@ -1818,16 +1834,16 @@ const CourseDetailPage = ({ COURSES_DETAILED, navigateTo, setShowPopup }) => {
           <h2 className="text-3xl font-black text-navy mb-8 text-center">Explore More Courses</h2>
           <div className="grid md:grid-cols-3 gap-6">
             {related.map((rc, i) => (
-              <div key={i} className="bg-white rounded-2xl overflow-hidden shadow-lg border-2 border-navy/8 hover:border-gold/50 hover:shadow-xl transition group cursor-pointer" onClick={() => navigateTo(`/courses/${rc.slug}`)}>
+              <Link key={rc.slug} to={`/courses/${rc.slug}`} className="bg-white rounded-2xl overflow-hidden shadow-lg border-2 border-navy/8 hover:border-gold/50 hover:shadow-xl transition group block">
                 <div className="h-40 overflow-hidden">
-                  <img src={rc.image} alt={rc.altText} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                  <img src={rc.image} alt={rc.altText} loading="lazy" decoding="async" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
                 </div>
                 <div className="p-5">
                   <h3 className="font-black text-navy text-lg mb-2">{rc.title}</h3>
                   <p className="text-darkgray text-sm line-clamp-2 mb-4">{rc.shortDesc}</p>
                   <span className="text-gold font-bold text-sm flex items-center gap-1">Learn More <ChevronRight className="w-4 h-4" /></span>
                 </div>
-              </div>
+              </Link>
             ))}
           </div>
         </section>
