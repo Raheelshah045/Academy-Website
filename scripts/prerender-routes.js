@@ -291,7 +291,41 @@ function main() {
     generated += 1;
   }
 
-  console.log("[seo-prerender] Generated " + generated + " route HTML files from sitemap.");
+  // Keep non-indexable support routes statically rendered without listing them in the sitemap.
+  const sitemapRoutes = new Set(urls.map(function (url) {
+    return new URL(url).pathname.replace(/\\/+$/, "") || "/";
+  }));
+  let supportGenerated = 0;
+  for (const [route, page] of routeMetadata.entries()) {
+    if (page.robots === "index, follow" || sitemapRoutes.has(route)) continue;
+
+    const canonical = SITE + (route === "/" ? "/" : route);
+    let html = template;
+    html = html.replace(/<title>[\\s\\S]*?<\\/title>/i, "<title>" + escapeHtml(page.title) + "</title>");
+    html = replaceMeta(html, "description", page.description);
+    html = replaceMeta(html, "robots", page.robots);
+    html = replaceMeta(html, "twitter:title", page.title);
+    html = replaceMeta(html, "twitter:description", page.description);
+    html = replaceMeta(html, "twitter:url", canonical);
+    html = replaceProperty(html, "og:title", page.title);
+    html = replaceProperty(html, "og:description", page.description);
+    html = replaceProperty(html, "og:url", canonical);
+
+    const canonicalTag = '<link rel="canonical" href="' + canonical + '" />';
+    if (/<link\\s+rel="canonical"[^>]*>/i.test(html)) {
+      html = html.replace(/<link\\s+rel="canonical"[^>]*>/i, canonicalTag);
+    } else {
+      html = html.replace("</head>", "  " + canonicalTag + "\\n</head>");
+    }
+
+    html = html.replace('<div id="root"></div>', '<div id="root">' + renderFallback(page, route, routeMetadata) + "</div>");
+    const outputDir = path.join(BUILD_DIR, route.replace(/^\\/+/, ""));
+    fs.mkdirSync(outputDir, { recursive: true });
+    fs.writeFileSync(path.join(outputDir, "index.html"), html, "utf8");
+    supportGenerated += 1;
+  }
+
+  console.log("[seo-prerender] Generated " + generated + " indexable route HTML files and " + supportGenerated + " non-indexable support routes.");
   if (missing.length) {
     console.error("[seo-prerender] Missing metadata for: " + missing.join(", "));
     process.exitCode = 1;
