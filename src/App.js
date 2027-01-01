@@ -661,7 +661,7 @@ const EnrollPopup = ({ showPopup, setShowPopup, handleSubmit, formStatus, COURSE
           <p className="text-white/60">Fill the form to enquire about introductory lessons</p>
         </div>
         <form onSubmit={handleSubmit} className="space-y-4">
-          <input type="text" name="_honeypot" style={{ display: 'none' }} />
+          <input type="text" name="_honey" style={{ display: 'none' }} tabIndex={-1} autoComplete="off" aria-hidden="true" />
           <div className="grid grid-cols-2 gap-4">
             <input type="text" name="firstName" placeholder="First Name" className="px-4 py-3 rounded-lg bg-offwhite/10 border border-white/20 text-white placeholder-white/60 focus:outline-none" required />
             <input type="text" name="lastName" placeholder="Last Name" className="px-4 py-3 rounded-lg bg-offwhite/10 border border-white/20 text-white placeholder-white/60 focus:outline-none" required />
@@ -2158,7 +2158,7 @@ const ContactPage = ({ handleSubmit, formStatus, courses, navigateTo }) => (
             </div>
 
             <form onSubmit={handleSubmit} className="space-y-6">
-              <input type="text" name="_honeypot" style={{ display: 'none' }} />
+              <input type="text" name="_honey" style={{ display: 'none' }} tabIndex={-1} autoComplete="off" aria-hidden="true" />
 
               <div className="grid md:grid-cols-2 gap-6">
                 <div className="space-y-2">
@@ -2999,11 +2999,10 @@ const AlmaasQuranAcademy = () => {
     const formData = new FormData(currentForm);
     const data = Object.fromEntries(formData.entries());
 
-    // FormSubmit Configuration
-    data["_captcha"] = "false";
+    // FormSubmit Configuration: keep provider CAPTCHA enabled and use its documented honeypot field.
     data["_template"] = "table";
     data["_subject"] = "New Inquiry from Almaas Quran Academy";
-    data["_honeypot"] = ""; // Anti-spam hidden field
+    data["_honey"] = "";
 
     try {
       const response = await fetch("https://formsubmit.co/ajax/d8b53fee453ff25c680b3c26371f4346", {
