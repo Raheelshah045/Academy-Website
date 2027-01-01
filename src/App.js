@@ -2065,13 +2065,14 @@ const ReviewsPage = ({ reviews, loadingReviews, navigateTo, handleReviewSubmit, 
   return (
     <div className="min-h-screen bg-offwhite">
       <Helmet>
-        <title>Student Reviews & Testimonials | Almaas Academy Feedback</title>
-        <meta name="description" content="Read what our students and parents say about their experience learning Quran online with Almaas Academy." />
+        <title>Visitor Feedback | Almaas Online Quran Academy</title>
+        <meta name="description" content="Read visitor feedback shared about learning with Almaas Online Quran Academy." />
+        <meta name="robots" content="noindex, follow" />
         <link rel="canonical" href="https://www.almaasonlinequranacademy.online/reviews" />
       </Helmet>
       <div className="pt-24 pb-20 px-4">
         <div className="max-w-4xl mx-auto">
-          <h1 className="text-5xl font-black text-navy mb-4 text-center">Public Reviews</h1>
+          <h1 className="text-5xl font-black text-navy mb-4 text-center">Visitor Feedback</h1>
           <p className="text-darkgray text-lg text-center mb-4">Visitor feedback shared about learning with Almaas Academy.</p>
           <p className="text-darkgray/70 text-sm text-center mb-12">Submissions are reviewed before publication. Published reviews are visitor-submitted and are not independently verified.</p>
           {loadingReviews && (
