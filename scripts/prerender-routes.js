@@ -180,6 +180,7 @@ function renderFallback(page, route, routeMetadata) {
       "/courses/quran-tafseer": ["/courses/quran-translation", "/courses/arabic-language", "/courses/islamic-scholarship"],
       "/courses/arabic-language": ["/courses/qaida-basics", "/courses/quran-translation", "/courses/quran-tafseer"],
       "/courses/new-muslim-guide": ["/courses/qaida-basics", "/courses/quran-reading", "/courses/essential-knowledge"],
+      "/courses/new-muslim-guide": ["/courses/qaida-basics", "/courses/quran-reading", "/courses/essential-knowledge"],
       "/courses/seerat-un-nabi": ["/courses/quran-translation", "/courses/quran-tafseer", "/courses/basic-fiqh"],
       "/courses/tajweed-rules": ["/courses/quran-reading", "/courses/qaida-basics", "/courses/hifz-memorization"],
       "/courses/islamic-scholarship": ["/courses/quran-tafseer", "/courses/basic-fiqh", "/courses/essential-knowledge"],
