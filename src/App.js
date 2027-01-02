@@ -640,7 +640,7 @@ const Footer = ({ navigateTo }) => (
           <CheckCircle className="w-4 h-4" />
         </div>
         <p className="text-[10px] font-bold uppercase tracking-[0.4em] text-white/20">
-          © 2026 ALMAAS ONLINE QURAN ACADEMY. SECURED BY SSL.
+          © {new Date().getFullYear()} ALMAAS ONLINE QURAN ACADEMY. SECURED BY SSL.
         </p>
       </div>
     </div>
